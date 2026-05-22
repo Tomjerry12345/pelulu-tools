@@ -25,7 +25,10 @@
         "monster": "Grandanbit (Lv 341)",
         "map": "Wizka Forest : Inner Area"
       }
-    ]
+    ],
+    "usedFor": {
+      "upgradeFor": ["Jiva"]
+    }
   },
   {
     "name": "Baratok",
@@ -559,7 +562,11 @@
         "monster": "Jiva (Lv 293)",
         "map": "Little Shrine of Grace: Area 2"
       }
-    ]
+    ],
+    "usedFor": {
+      "upgradeFor": ["Altoblepas"],
+      "upgradeInto": ["Grandanbit"]
+    }
   },
   {
     "name": "Giant Pelulu",
@@ -2259,7 +2266,10 @@
         "monster": "Altoblepas (Lv 174)",
         "map": "Rokoko Plains"
       }
-    ]
+    ],
+    "usedFor": {
+      "upgradeInto": ["Jiva"]
+    }
   },
   {
     "name": "Yashiro Azuki's Mom",
