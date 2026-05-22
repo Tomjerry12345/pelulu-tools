@@ -1,0 +1,3006 @@
+[
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 50
+      },
+      {
+        "stat": "ASPD",
+        "amount": 100
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box I",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Arrow II",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 101
+      },
+      {
+        "stat": "ASPD",
+        "amount": 200
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -12
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box III",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Arrow III",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 146
+      },
+      {
+        "stat": "ASPD",
+        "amount": 300
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -14
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box V",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Arrow IV",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 194
+      },
+      {
+        "stat": "ASPD",
+        "amount": 400
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -16
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box VII",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Apple Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 92
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      },
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Coryn (Lv 154)",
+        "map": "Dikkit Sector"
+      },
+      {
+        "monster": "Coryn (Lv 156)",
+        "map": "Dikkit Sector"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Aquamirror Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 37
+      },
+      {
+        "stat": "CSPD",
+        "amount": 100
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Arrow of Penetration",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 64
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pond Snake (Lv 115)",
+        "map": "Copia Reservoir"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Artisan Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 30
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 24
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Bat Fang Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 136
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Accuracy",
+        "amount": -20
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Kuffa (Lv 181)",
+        "map": "Risus Valley: Area 2"
+      },
+      {
+        "monster": "Kuffa (Lv 180)",
+        "map": "Risus Valley: Area 1"
+      },
+      {
+        "monster": "Kuffa (Lv 182)",
+        "map": "Risus Valley: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Blade Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 22
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 3
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Blazing Tail Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 152
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Tailgon (Lv 213)",
+        "map": "Tunnel of Trials"
+      },
+      {
+        "monster": "Tailgon (Lv 216)",
+        "map": "Tunnel of Trials"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Cacao Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 50
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 3
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -6
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Candle Arrow (Blue Flame)",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 247
+      },
+      {
+        "stat": "INT %",
+        "amount": 1
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Candy Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 56
+      },
+      {
+        "stat": "MDEF %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Caravan Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 2
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 2
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ceramic Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 22
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chimera Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 67
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": -9
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 6
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Mozto Machina (Lv 114)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      },
+      {
+        "monster": "Mozto Machina (Lv 124)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      },
+      {
+        "monster": "Mozto Machina (Lv 134)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      },
+      {
+        "monster": "Mozto Machina (Lv 144)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      },
+      {
+        "monster": "Mozto Machina (Lv 164)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chromatic Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 169
+      },
+      {
+        "stat": "% stronger against Fire",
+        "amount": 5
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Crystal Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 70
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -20
+      },
+      {
+        "stat": "Weapon ATK",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Aeternus (Lv 130)",
+        "map": "Barbaros Corridor"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Curvy Horn Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 206
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 25
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Demon Empress Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 120
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -15
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Venena Metacoenubia (Lv 185)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 195)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 205)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 215)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 235)",
+        "map": "Neo Plastida"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Devil's Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 130
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 8
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 2
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 4
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Skullpion (Lv 198)",
+        "map": "Vulcani Underground Passage"
+      },
+      {
+        "monster": "Skullpion (Lv 200)",
+        "map": "Vulcani Underground Passage"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dragon Guard Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 187
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": -5
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Guard Golem (Megiston 2022) (Lv 250)",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dragon Palace Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 200
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 25
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 25
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "% stronger against Neutral",
+        "amount": -25
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Stun Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sea Ghost Wooden Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dreamy Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 136
+      },
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -20
+      },
+      {
+        "stat": "% stronger against Neutral",
+        "amount": 5
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Dreamy Scarlet Sakura (Nightmare) (Lv 220)",
+        "map": "Lush Falls : Upstream"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Drill Bolt",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 120
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 2
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Mine Digger (Lv 113)",
+        "map": "Ultimea Sewer: South"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Driver Bolt",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 200
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -75
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Inspector Golem (Lv 122)",
+        "map": "Joulu House: Depot (Lv 100)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Driver Bolt",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 200
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -50
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 2
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Inspector Golem (Lv 143)",
+        "map": "Joulu House: Depot (Lv 130)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Driver Bolt",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 200
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -25
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Inspector Golem (Lv 164)",
+        "map": "Joulu House: Depot (Lv 150)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dry Water Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 206
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Coofer (Lv 255)",
+        "map": "Umidus Valley: Area 1"
+      },
+      {
+        "monster": "Coofer (Lv 256)",
+        "map": "Umidus Valley: Area 2"
+      },
+      {
+        "monster": "Coofer (Lv 257)",
+        "map": "Umidus Valley: Cliff Path"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Eerie Bird Piercing Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 254
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Elven Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 96
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 20
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Lazulligator (Lv 160)",
+        "map": "Old Lufenas Mansion Ruins"
+      },
+      {
+        "monster": "Lazulligator (Lv 163)",
+        "map": "Old Lufenas Mansion Ruins"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Eumano Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 226
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 25
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Evil Beast Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 100
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Bow only:"
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Memecoleous (Lv 100)",
+        "map": "Dark Castle: Area 2"
+      },
+      {
+        "monster": "Memecoleous (Lv 90)",
+        "map": "Dark Castle: Area 2"
+      },
+      {
+        "monster": "Memecoleous (Lv 110)",
+        "map": "Dark Castle: Area 2"
+      },
+      {
+        "monster": "Memecoleous (Lv 120)",
+        "map": "Dark Castle: Area 2"
+      },
+      {
+        "monster": "Memecoleous (Lv 140)",
+        "map": "Dark Castle: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Evil Gaze Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 190
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 30
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Corey (Lv 232)",
+        "map": "Tower of Clamor: Area 1 (230-234)"
+      },
+      {
+        "monster": "Corey (Lv 233)",
+        "map": "Tower of Clamor: Area 2 (230-234)"
+      },
+      {
+        "monster": "Corey (Lv 234)",
+        "map": "Tower of Clamor: Area 3 (230-234)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Fire Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 5
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Flame Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 34
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sunion (Lv 73)",
+        "map": "Dark Mirror"
+      },
+      {
+        "monster": "Sunion (Lv 76)",
+        "map": "Dark Mirror"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Flash Volt",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 3
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 10
+      },
+      {
+        "stat": "% stronger against Light",
+        "amount": -50
+      },
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 15
+      },
+      {
+        "stat": "Bowgun only:"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Guardian Forest Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 163
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 50
+      },
+      {
+        "stat": "% stronger against Fire",
+        "amount": -10
+      },
+      {
+        "stat": "% stronger against Light",
+        "amount": -20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arbogazella (Lv 236)",
+        "map": "Guardian Forest: Lost Woods"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Hardwood Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 6
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pomum (Lv 7)",
+        "map": "Reug Salt Plains: Wanderers Camp"
+      },
+      {
+        "monster": "Pomum (Lv 7)",
+        "map": "A\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Hardwood Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 6
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Heavy Bolt",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 32
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 3
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -25
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Bowgun only:"
+      },
+      {
+        "stat": "Weapon ATK",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Herb Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 125
+      },
+      {
+        "stat": "Dodge",
+        "amount": 40
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "High-Quality Wood Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 18
+      },
+      {
+        "stat": "DEX",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 50
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 4
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arborgon (Lv 39)",
+        "map": "Harde Hill"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Holy Tree Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 100
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Santaby (Lv 159)",
+        "map": "Tomte Pavillion (150-170)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Hunter's Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 13
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Beak (Lv 32)",
+        "map": "Scaro Town: Area 1"
+      },
+      {
+        "monster": "Beak (Lv 33)",
+        "map": "Scaro Town: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Hunter's Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 13
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 1
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ice Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 17
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 2
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Iron Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 24
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Joyful Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 100
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Crestollar (Lv 253)",
+        "map": "Latum Wetlands"
+      },
+      {
+        "monster": "Crestollar (Lv 256)",
+        "map": "Latum Wetlands"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Kijimu's Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 106
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Kijimu (Lv 124)",
+        "map": "Creme Cliff (Valentine's Day Event)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Lil Empress Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 83
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "DEF %",
+        "amount": -30
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Venena Coenubia (Lv 140)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 150)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 160)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 170)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 190)",
+        "map": "Ultimea Palace: Throne"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Love Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 71
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Lovely Autumn Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 142
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 2000
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 3
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 30
+      },
+      {
+        "stat": "Bow only:"
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 100
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": -10
+      },
+      {
+        "stat": "% stronger against Neutral",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Cursed Clock (Lv 71)",
+        "map": "Magic Waste Site: Area 2"
+      },
+      {
+        "monster": "Cursed Clock (Lv 71)",
+        "map": "Magic Waste Site: Area 3"
+      },
+      {
+        "monster": "Dirty Antique",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Maple Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 158
+      },
+      {
+        "stat": "DEX %",
+        "amount": 1
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Honey Insector (Lv 221)",
+        "map": "Anglaise Forest"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Mithril Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 32
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 1
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Bow only:"
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Moonlight Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 181
+      },
+      {
+        "stat": "MATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Mushroom Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 20
+      },
+      {
+        "stat": "Accuracy",
+        "amount": -10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 5
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 2
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Kinote (Lv 27)",
+        "map": "Nehelo Swamp"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ocean Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 110
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": -3
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Pearl Sakura Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 160
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Bow only:"
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Phantom Melody Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 292
+      },
+      {
+        "stat": "DEX %",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 5
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Pointed Ore Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 43
+      },
+      {
+        "stat": "DEF",
+        "amount": 50
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 3
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -1
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Cavern Rat (Lv 99)",
+        "map": "Singolare Ruins: 1st Floor"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Poison Needle",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 106
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -3
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "1-Handed Sword only:"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Weltacle (Lv 168)",
+        "map": "Recetacula Sector: Area 1"
+      },
+      {
+        "monster": "Weltacle (Lv 170)",
+        "map": "Recetacula Sector: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Quartz Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 115
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Rollitida (Lv 191)",
+        "map": "Fugitive Lake Swamp: Area 2"
+      },
+      {
+        "monster": "Rollitida (Lv 193)",
+        "map": "Fugitive Lake Swamp: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Queen Bee Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 150
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Reefy Coast Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 213
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 10
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anemona (Lv 240)",
+        "map": "Pirates' Hideout: Area 1"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sakura Princess Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 88
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1000
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Mimesia (Easy) (Lv 120)",
+        "map": "Sakura Castle Donjon: Top"
+      },
+      {
+        "monster": "Mimesia (Normal) (Lv 140)",
+        "map": "Sakura Castle Donjon: Top"
+      },
+      {
+        "monster": "Mimesia (Hard) (Lv 160)",
+        "map": "Sakura Castle Donjon: Top"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sakura Wind Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 206
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": -5
+      },
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Plantara (Lv 262)",
+        "map": "Mt. White Peach: Outskirts"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Serein Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 84
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      },
+      {
+        "stat": "Absolute Accuracy %",
+        "amount": 1
+      },
+      {
+        "stat": "Bowgun,Bow only:"
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Floragonet (Lv 159)",
+        "map": "Fractum Sector: Area 1"
+      },
+      {
+        "monster": "Floragonet (Lv 160)",
+        "map": "Fractum Sector: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sharp Wood Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 40
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 6
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 3
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Maple Fox (Lv 91)",
+        "map": "Navida City: Crossroad (80-100)"
+      },
+      {
+        "monster": "Maple Fox (Lv 91)",
+        "map": "Navida City: East (80-100)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Shooting Star Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 58
+      },
+      {
+        "stat": "Stability %",
+        "amount": -50
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 25
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 1
+      },
+      {
+        "stat": "Bowgun only:"
+      },
+      {
+        "stat": "ASPD",
+        "amount": 250
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Nurethoth (Lv 76)",
+        "map": "Gate to Another World: Front"
+      },
+      {
+        "monster": "Nurethoth (Lv 66)",
+        "map": "Gate to Another World: Front"
+      },
+      {
+        "monster": "Nurethoth (Lv 86)",
+        "map": "Gate to Another World: Front"
+      },
+      {
+        "monster": "Nurethoth (Lv 96)",
+        "map": "Gate to Another World: Front"
+      },
+      {
+        "monster": "Nurethoth (Lv 116)",
+        "map": "Gate to Another World: Front"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Specter Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 120
+      },
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 50
+      },
+      {
+        "stat": "Invincible Aid (sec)",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Manomare (Lv 169)",
+        "map": "Phasma Forest: Area 1"
+      },
+      {
+        "monster": "Manomare (Lv 170)",
+        "map": "Phasma Forest: Area 2"
+      },
+      {
+        "monster": "Manomare (Lv 171)",
+        "map": "Phasma Forest: Area 3"
+      },
+      {
+        "monster": "Manomare (Lv 172)",
+        "map": "Phasma Forest: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Spiky Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 79
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ivy (Lv 150)",
+        "map": "Dark Dragon Shrine: Lower"
+      },
+      {
+        "monster": "Ivy (Lv 151)",
+        "map": "Dark Dragon Shrine: Middle"
+      },
+      {
+        "monster": "Ivy (Lv 152)",
+        "map": "Dark Dragon Shrine: Upper"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Spiny Leaf Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 110
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 10
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ghilly (Lv 182)",
+        "map": "Sable Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Spiral Shell Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 163
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Spirulida (Lv 243)",
+        "map": "Deep Sea: Zone 1"
+      },
+      {
+        "monster": "Spirulida (Lv 244)",
+        "map": "Deep Sea: Zone 2"
+      },
+      {
+        "monster": "Spirulida (Lv 245)",
+        "map": "Deep Sea: Zone 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Split Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 40
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Bow only:"
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 100
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stardust Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 307
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Light Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -15
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Starhammer Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 187
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -10
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      },
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Spectern (Lv 226)",
+        "map": "Deusania's Lab"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sunny Spring Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 181
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Tempest Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 15
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Forestia (Lv 49)",
+        "map": "Land Of Chaos"
+      },
+      {
+        "monster": "Forestia (Lv 39)",
+        "map": "Land Of Chaos"
+      },
+      {
+        "monster": "Forestia (Lv 59)",
+        "map": "Land Of Chaos"
+      },
+      {
+        "monster": "Forestia (Lv 69)",
+        "map": "Land Of Chaos"
+      },
+      {
+        "monster": "Forestia (Lv 89)",
+        "map": "Land Of Chaos"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Tempest Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Thin Sharp Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 12
+      },
+      {
+        "stat": "ASPD",
+        "amount": 30
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Treat Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 77
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 1
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Zarth (Lv 175)",
+        "map": "Zarth's Mansion: Back"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Twilight Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 40
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": -10
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Twilight Dragon (Lv 100)",
+        "map": "Fort Solfini: Roof"
+      },
+      {
+        "monster": "Twilight Dragon (Lv 90)",
+        "map": "Fort Solfini: Roof"
+      },
+      {
+        "monster": "Twilight Dragon (Lv 110)",
+        "map": "Fort Solfini: Roof"
+      },
+      {
+        "monster": "Twilight Dragon (Lv 120)",
+        "map": "Fort Solfini: Roof"
+      },
+      {
+        "monster": "Twilight Dragon (Lv 140)",
+        "map": "Fort Solfini: Roof"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Twilight Sakura Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 100
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Amalgam (Lv 140)",
+        "map": "Twilight Sakura Castle: Top"
+      },
+      {
+        "monster": "Amalgam (Lv 160)",
+        "map": "Twilight Sakura Castle: Top"
+      },
+      {
+        "monster": "Amalgam (Lv 180)",
+        "map": "Twilight Sakura Castle: Top"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Wind Slash Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 10
+      },
+      {
+        "stat": "DEX",
+        "amount": 1
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Wooden Arrow",
+    "type": "Arrow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 4
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  }
+]

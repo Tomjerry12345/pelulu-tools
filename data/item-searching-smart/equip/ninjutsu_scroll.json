@@ -1,0 +1,136 @@
+[
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Fire Ninjustsu Scroll",
+    "type": "Ninjutsu Scroll",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 0
+      },
+      {
+        "stat": "MATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Staff only:"
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Ninjutsu Scroll",
+    "type": "Ninjutsu Scroll",
+    "stats": [
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Wind Ninjutsu Scroll",
+    "type": "Ninjutsu Scroll",
+    "stats": [
+      {
+        "stat": "ASPD",
+        "amount": 250
+      },
+      {
+        "stat": "Katana only:"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Earth Ninjutsu Scroll",
+    "type": "Ninjutsu Scroll",
+    "stats": [
+      {
+        "stat": "MaxHP %",
+        "amount": 10
+      },
+      {
+        "stat": "1-Handed Sword only:"
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Water Ninjutsu Scroll",
+    "type": "Ninjutsu Scroll",
+    "stats": [
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Magic Device only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Lightning Ninjutsu Scroll",
+    "type": "Ninjutsu Scroll",
+    "stats": [
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "Katana only:"
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Fire Ninjutsu Scroll",
+    "type": "Ninjutsu Scroll",
+    "stats": [
+      {
+        "stat": "MATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Staff only:"
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Metal Ninjutsu Scroll",
+    "type": "Ninjutsu Scroll",
+    "stats": [
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      }
+    ]
+  }
+]

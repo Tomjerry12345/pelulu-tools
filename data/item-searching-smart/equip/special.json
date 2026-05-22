@@ -1,0 +1,6003 @@
+[
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Adamantite Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 5000
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Adamantite Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 5000
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 25
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Additional Magic Book",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 3
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 30
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Additional Melee Book",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 3
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 30
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Adroit Mage's Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "INT",
+        "amount": 3
+      },
+      {
+        "stat": "DEX",
+        "amount": 3
+      },
+      {
+        "stat": "MATK %",
+        "amount": 1
+      },
+      {
+        "stat": "CSPD",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Adroit Warrior's Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 3
+      },
+      {
+        "stat": "DEX",
+        "amount": 3
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "ASPD",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ancient Shell Necklace",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      },
+      {
+        "stat": "Flinch Unavailable",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ankh of Resurrection",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 3
+      },
+      {
+        "stat": "Invincible Aid (sec)",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Golden Casket",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box II",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Bangle II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box IV",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Bangle III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 3
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box VI",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box II",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Ring II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box IV",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Ring III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 3
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      },
+      {
+        "stat": "EXP Gain %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box VI",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anti Melee System",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Magic Resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "Physical Barrier",
+        "amount": 2000
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Aristocrat Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "ATK %",
+        "amount": -10
+      },
+      {
+        "stat": "MATK %",
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Aromatic Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 10
+      },
+      {
+        "stat": "Natural MP Regen %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Berry Pomum (Lv 38)",
+        "map": "Harde Hill"
+      },
+      {
+        "monster": "Berry Pomum (Lv 40)",
+        "map": "Harde Hill"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Astral Lamp",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Natural MP Regen %",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Galamp (Lv 121)",
+        "map": "Phantom Wisp's Hideout"
+      },
+      {
+        "monster": "Galamp (Lv 124)",
+        "map": "Phantom Wisp's Hideout"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Bear Warrior Obi",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 2
+      },
+      {
+        "stat": "Knuckle only:"
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 5
+      },
+      {
+        "stat": "2-Handed Sword only:"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Beast Fang Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Mech Little Boar (Lv 97)",
+        "map": "Sykea Deep Valley"
+      },
+      {
+        "monster": "Mech Little Boar (Lv 99)",
+        "map": "Sykea Deep Valley"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Beast Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 20
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": 4
+      },
+      {
+        "stat": "ATK UP (VIT %)",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Proto Leon (Lv 115)",
+        "map": "Singolare Ruins: 3rd Floor"
+      },
+      {
+        "monster": "Proto Leon (Lv 105)",
+        "map": "Singolare Ruins: 3rd Floor"
+      },
+      {
+        "monster": "Proto Leon (Lv 125)",
+        "map": "Singolare Ruins: 3rd Floor"
+      },
+      {
+        "monster": "Proto Leon (Lv 135)",
+        "map": "Singolare Ruins: 3rd Floor"
+      },
+      {
+        "monster": "Proto Leon (Lv 155)",
+        "map": "Singolare Ruins: 3rd Floor"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Beastlord Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Dodge",
+        "amount": 50
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": -50
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Big Tree Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 10
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Bitter Pumpkin Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 3
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      },
+      {
+        "stat": "1-Handed Sword only:"
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": -3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Calabari (Lv 180)",
+        "map": "Risus Valley: Area 3"
+      },
+      {
+        "monster": "Calabari (Lv 178)",
+        "map": "Risus Valley: Area 1"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Bitter Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 7
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Blue Pearl Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "STR %",
+        "amount": 1
+      },
+      {
+        "stat": "INT %",
+        "amount": 1
+      },
+      {
+        "stat": "AGI %",
+        "amount": 1
+      },
+      {
+        "stat": "DEX %",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Water City Jewel Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Booster Cast",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": -10
+      },
+      {
+        "stat": "EXP Gain %",
+        "amount": 10
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": -10
+      },
+      {
+        "stat": "EXP Gain %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Momia (Lv 225)",
+        "map": "Deusania's Lab"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Bow Thimble",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 30
+      },
+      {
+        "stat": "Bow only:"
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Bow Thimble ZC",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 15
+      },
+      {
+        "stat": "Bow only:"
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Broken Watch",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": -6
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": -6
+      },
+      {
+        "stat": "ASPD",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Cursed Clock (Lv 71)",
+        "map": "Magic Waste Site: Area 2"
+      },
+      {
+        "monster": "Cursed Clock (Lv 71)",
+        "map": "Magic Waste Site: Area 3"
+      },
+      {
+        "monster": "Dirty Antique",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Broker's Insignia",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Stability %",
+        "amount": -20
+      },
+      {
+        "stat": "Dodge %",
+        "amount": -20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Bangrudom (Coffee) (Lv 290)",
+        "map": "El Scaro: Back Alley"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Buzz Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 10
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": -5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Honeybee (Lv 128)",
+        "map": "Cookie Road"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Caravan Cord",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Katana only:"
+      },
+      {
+        "stat": "Weapon ATK",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Caravan Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Knuckle only:"
+      },
+      {
+        "stat": "Dodge",
+        "amount": 4
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chefiluro Charm",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 2
+      },
+      {
+        "stat": "DEX %",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chocolate Charm",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chocolate Charm II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chocolate Charm III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 700
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chocolate Leaf Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 1200
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Shell Mask (Lv 75)",
+        "map": "Sweet Hades"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chocolate Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 350
+      },
+      {
+        "stat": "ATK",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chocolate Ring II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 450
+      },
+      {
+        "stat": "ATK",
+        "amount": 20
+      },
+      {
+        "stat": "ASPD",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chocolate Ring III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 550
+      },
+      {
+        "stat": "ATK",
+        "amount": 40
+      },
+      {
+        "stat": "ASPD",
+        "amount": 400
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Cookie Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 350
+      },
+      {
+        "stat": "MATK",
+        "amount": 10
+      },
+      {
+        "stat": "CSPD",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Cookie Ring II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 450
+      },
+      {
+        "stat": "MATK",
+        "amount": 20
+      },
+      {
+        "stat": "CSPD",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Cookie Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Cookie Talisman II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 1800
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Coral Peach Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Atoble (Lv 226)",
+        "map": "Labrum Atoll"
+      },
+      {
+        "monster": "Atoble (Lv 228)",
+        "map": "Labrum Atoll"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Crimson Onyx Necklace",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Natural MP Regen %",
+        "amount": 20
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Crimson Onyx Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Crocodile Leather Strap",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 6
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Cursed Gold Coin",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Drop Rate %",
+        "amount": -100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sea Ghost Wooden Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Fighter Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 3
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Controlled Fighter (Lv 95)",
+        "map": "Dark Castle: Area 1"
+      },
+      {
+        "monster": "Controlled Fighter (Lv 95)",
+        "map": "Dark Castle: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Ice Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 5
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Ice Ring (Magic)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "MATK %",
+        "amount": 3
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 50
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 7
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Ice Ring (Power)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "ATK %",
+        "amount": 3
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 50
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 7
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Knight Amulet",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Dodge",
+        "amount": 3
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Controlled Knight (Lv 93)",
+        "map": "Dark Castle: Area 1"
+      },
+      {
+        "monster": "Controlled Knight (Lv 93)",
+        "map": "Dark Castle: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Night Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Earustica (Lv 158)",
+        "map": "Pupalov Sector"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Shaman Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 800
+      },
+      {
+        "stat": "CSPD",
+        "amount": 200
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sibylares (Very Hard) (Lv 250)",
+        "map": "Phasma Forest: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Talisman (Flash)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 900
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Suspicious Old Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Talisman (Magic)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 900
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "MATK %",
+        "amount": 3
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Suspicious Old Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Talisman (Power)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 900
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "ATK %",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Suspicious Old Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Talisman (Resist)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 900
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Suspicious Old Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dark Talisman (Unknown)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 900
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "ASPD",
+        "amount": -1000
+      },
+      {
+        "stat": "CSPD",
+        "amount": -1000
+      },
+      {
+        "stat": "Item Cooldown",
+        "amount": -1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Suspicious Old Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Day Sakura Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "ASPD",
+        "amount": 750
+      },
+      {
+        "stat": "CSPD",
+        "amount": 250
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -4
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dexterity Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "DEX",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dexterity Talisman II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "DEX",
+        "amount": 4
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dexterity Talisman III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "DEX",
+        "amount": 6
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dexterity Talisman IV",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "DEX",
+        "amount": 8
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dexterity Talisman V",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "DEX",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dexterity Talisman VI",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "DEX",
+        "amount": 12
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 700
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dragon Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 3000
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Plodocus (Lv 211)",
+        "map": "Stairway to Vital Point"
+      },
+      {
+        "monster": "Plodocus (Lv 213)",
+        "map": "Stairway to Vital Point"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dragonfly Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "AGI",
+        "amount": 10
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Venofly (Lv 246)",
+        "map": "Perdida Wasteland"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Duo Additional Book",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 15
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Enlightened Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "STR %",
+        "amount": 3
+      },
+      {
+        "stat": "INT %",
+        "amount": 3
+      },
+      {
+        "stat": "VIT %",
+        "amount": 3
+      },
+      {
+        "stat": "AGI %",
+        "amount": 3
+      },
+      {
+        "stat": "DEX %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Meditating Potum (Lv 132)",
+        "map": "Heresy Corridor"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Fabric Bunny Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "AGI %",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "ASPD",
+        "amount": 300
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Falling Star Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Mesoside (Lv 247)",
+        "map": "Menabra Plains"
+      },
+      {
+        "monster": "Mesoside (Lv 245)",
+        "map": "Menabra Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Fragrant Fox Furnace",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "% stronger against Wind",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Maple Fox (Lv 201)",
+        "map": "Madeleine Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Full Blossom Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "ASPD",
+        "amount": 750
+      },
+      {
+        "stat": "CSPD",
+        "amount": 750
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -8
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Gapapa!",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 588
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 588
+      },
+      {
+        "stat": "Physical Barrier",
+        "amount": 588
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 588
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ghilly Sheet",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Dodge",
+        "amount": 8
+      },
+      {
+        "stat": "ASPD %",
+        "amount": -20
+      },
+      {
+        "stat": "CSPD",
+        "amount": -20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ghilly (Lv 53)",
+        "map": "Maia Diela"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ghost Telescope",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 5
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": -15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sea Ghost Wooden Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Gleeful Vine Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "ATK %",
+        "amount": -20
+      },
+      {
+        "stat": "MATK %",
+        "amount": -20
+      },
+      {
+        "stat": "Stability %",
+        "amount": 10
+      },
+      {
+        "stat": "Pet EXP %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Tulin (Lv 160)",
+        "map": "Sugar Plain"
+      },
+      {
+        "monster": "Tulin (Lv 164)",
+        "map": "Sugar Plain"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Glory Ring (Indirect)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Orb Shop]\t\t\t\t\t\t\t\t\tGlory Ring Case",
+        "map": "Sofya City: Government Office"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Glory Ring (Magic Sword)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "ATK %",
+        "amount": 3
+      },
+      {
+        "stat": "MATK %",
+        "amount": 3
+      },
+      {
+        "stat": "Magic Device only:"
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 25
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Orb Shop]\t\t\t\t\t\t\t\t\tGlory Ring Case",
+        "map": "Sofya City: Government Office"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Glory Ring (Melee)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Orb Shop]\t\t\t\t\t\t\t\t\tGlory Ring Case",
+        "map": "Sofya City: Government Office"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Glory Ring (Memory)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 10
+      },
+      {
+        "stat": "EXP Gain %",
+        "amount": 10
+      },
+      {
+        "stat": "Pet EXP %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Orb Shop]\t\t\t\t\t\t\t\t\tGlory Ring Case",
+        "map": "Sofya City: Government Office"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Glory Ring (Restore)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 10
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Orb Shop]\t\t\t\t\t\t\t\t\tGlory Ring Case",
+        "map": "Sofya City: Government Office"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Glowing Sea Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Stability %",
+        "amount": 10
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Pet EXP %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Amiya (Lv 171)",
+        "map": "Underwater Canyon: Area 1"
+      },
+      {
+        "monster": "Amiya (Lv 172)",
+        "map": "Underwater Canyon: Area 2"
+      },
+      {
+        "monster": "Amiya (Lv 173)",
+        "map": "Underwater Canyon: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Gorilla Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 3500
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Stability %",
+        "amount": -2
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 25
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Gospel Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 350
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 25
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Great Nature Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 2000
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      },
+      {
+        "stat": "Revive Time %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Treemit (Lv 191)",
+        "map": "Flumen Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Green Pearl Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "STR %",
+        "amount": 1
+      },
+      {
+        "stat": "INT %",
+        "amount": 1
+      },
+      {
+        "stat": "AGI %",
+        "amount": 1
+      },
+      {
+        "stat": "DEX %",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Water City Jewel Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Guidance Lantern",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "ASPD %",
+        "amount": -10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Light Angler (Lv 131)",
+        "map": "Turnus Mine: Area 1"
+      },
+      {
+        "monster": "Light Angler (Lv 132)",
+        "map": "Turnus Mine: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Hallucination Spore",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Solopy (Lv 169)",
+        "map": "Turnus Mine: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Handless Watch",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": -3
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": -3
+      },
+      {
+        "stat": "ASPD",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Cursed Clock (Lv 71)",
+        "map": "Magic Waste Site: Area 2"
+      },
+      {
+        "monster": "Cursed Clock (Lv 71)",
+        "map": "Magic Waste Site: Area 3"
+      },
+      {
+        "monster": "Dirty Antique",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Happiness Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Pet EXP %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Tylul (Lv 123)",
+        "map": "Mt. Mithurna: Entrance"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Hard Arm Guard",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 400
+      },
+      {
+        "stat": "ASPD %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Hard Shell Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 21
+      },
+      {
+        "stat": "DEF %",
+        "amount": 10
+      },
+      {
+        "stat": "MDEF %",
+        "amount": -30
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Barrier",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Squnail (Lv 111)",
+        "map": "Ultimea Sewer: South"
+      },
+      {
+        "monster": "Squnail (Lv 115)",
+        "map": "Ultimea Sewer: South"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ice Bird Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Glafur (Lv 222)",
+        "map": "Algid Passage"
+      },
+      {
+        "monster": "Glafur (Lv 225)",
+        "map": "Algid Passage"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ice Crystal Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "% stronger against Fire",
+        "amount": 5
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": -5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Flying Quartz (Lv 44)",
+        "map": "Ethos Fortress"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Inverted Tree Crest",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": -15
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 2
+      },
+      {
+        "stat": "Shield only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Gegner (Lv 210)",
+        "map": "Tower of Clamor: Rooftop"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Inverted Tree Crest",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": -20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      },
+      {
+        "stat": "Shield only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Gegner (Lv 230)",
+        "map": "Tower of Clamor: Rooftop"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Inverted Tree Crest",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": -25
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 4
+      },
+      {
+        "stat": "Shield only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Gegner (Lv 250)",
+        "map": "Tower of Clamor: Rooftop"
+      },
+      {
+        "monster": "Gegner (Lv 400)",
+        "map": "Tower of Clamor: Rooftop"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Knight's Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 250
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Lost Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MDEF %",
+        "amount": -15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 5
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Duston (Lv 88)",
+        "map": "Klaspe Slum"
+      },
+      {
+        "monster": "Duston (Lv 91)",
+        "map": "Klaspe Slum"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Lovely Ocean Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Maringer (Lv 233)",
+        "map": "Seabed"
+      },
+      {
+        "monster": "Maringer (Lv 235)",
+        "map": "Seabed"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Machina Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ultimate Machina (Lv 129)",
+        "map": "Droma Square"
+      },
+      {
+        "monster": "Ultimate Machina (Lv 139)",
+        "map": "Droma Square"
+      },
+      {
+        "monster": "Ultimate Machina (Lv 149)",
+        "map": "Droma Square"
+      },
+      {
+        "monster": "Ultimate Machina (Lv 159)",
+        "map": "Droma Square"
+      },
+      {
+        "monster": "Ultimate Machina (Lv 179)",
+        "map": "Droma Square"
+      },
+      {
+        "monster": "Ultimate Machina (Megiston 2018) (Lv 160)",
+        "map": "Event"
+      },
+      {
+        "monster": "Zahhak Machina (Megiston 2019) (Lv 165)",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Swordsman's Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "ATK %",
+        "amount": -25
+      },
+      {
+        "stat": "MATK %",
+        "amount": -25
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "INT",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Talisman II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "INT",
+        "amount": 4
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Talisman III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "INT",
+        "amount": 6
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Talisman IV",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "INT",
+        "amount": 8
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Talisman V",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "INT",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Talisman VI",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "INT",
+        "amount": 12
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 700
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magician's Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magician's Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 1000
+      },
+      {
+        "stat": "ATK %",
+        "amount": -25
+      },
+      {
+        "stat": "MATK %",
+        "amount": -25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Misanga",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Mischievous Pocket Watch",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": -90
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": -90
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Manshadow (Lv 160)",
+        "map": "Manor of Surprises"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Mistletoe Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 6
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 6
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 4
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 4
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pova (Lv 32)",
+        "map": "Lonogo Canyon"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Moxiz Strap",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": -3
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": -3
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": -3
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": -3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Moxiz (Lv 91)",
+        "map": "Cradle of Soldier: Inside"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Muscle Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Muscle Talisman II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 4
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Muscle Talisman III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 6
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Muscle Talisman IV",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 8
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Muscle Talisman V",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Muscle Talisman VI",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 12
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 700
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Navida Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 2
+      },
+      {
+        "stat": "INT",
+        "amount": 2
+      },
+      {
+        "stat": "AGI",
+        "amount": 2
+      },
+      {
+        "stat": "DEX",
+        "amount": 2
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": -2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Snowman (Lv 139)",
+        "map": "Noeliel Castle 2F (120-140)"
+      },
+      {
+        "monster": "Snowman (Lv 99)",
+        "map": "Noeliel Castle: 2F (80-100)"
+      },
+      {
+        "monster": "Snowman (Lv 119)",
+        "map": "Noeliel Castle: 2F (100-120)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Night Sakura Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "ASPD",
+        "amount": 250
+      },
+      {
+        "stat": "CSPD",
+        "amount": 750
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -4
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Noeliel Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 1000
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": -1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Nymon's Presence",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "% stronger against Earth",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Painless Left Arm",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Coofer (Lv 178)",
+        "map": "Nezim Wetlands"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Pearl Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "STR %",
+        "amount": 1
+      },
+      {
+        "stat": "INT %",
+        "amount": 1
+      },
+      {
+        "stat": "AGI %",
+        "amount": 1
+      },
+      {
+        "stat": "DEX %",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Water City Jewel Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Pendulum",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Philosopher's Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "INT %",
+        "amount": 3
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Owl (Lv 53)",
+        "map": "Land Under Cultivation: Area 1"
+      },
+      {
+        "monster": "Owl (Lv 54)",
+        "map": "Land Under Cultivation: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Pico Cream Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pico (Lv 125)",
+        "map": "Creme Cliff (Valentine's Day Event)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Potum Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Dodge %",
+        "amount": 12
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": -6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ghost Potum (Lv 66)",
+        "map": "Calle mort"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Powered Gear",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "DEF %",
+        "amount": -3
+      },
+      {
+        "stat": "MDEF %",
+        "amount": -3
+      },
+      {
+        "stat": "Dodge %",
+        "amount": -3
+      },
+      {
+        "stat": "Critical Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Prajna Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "INT %",
+        "amount": 3
+      },
+      {
+        "stat": "MATK %",
+        "amount": 4
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Proof of Resistance",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Proof of Victory",
+    "type": "Special",
+    "stats": []
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Pumpkin Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "CSPD",
+        "amount": 300
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Purple Pearl Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "STR %",
+        "amount": 1
+      },
+      {
+        "stat": "INT %",
+        "amount": 1
+      },
+      {
+        "stat": "DEX %",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "AGI %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Water City Jewel Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Pyroxene Nugget",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "% stronger against Dark",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pojo (Lv 249)",
+        "map": "Siccus Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Red Pearl Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "STR %",
+        "amount": 1
+      },
+      {
+        "stat": "INT %",
+        "amount": 1
+      },
+      {
+        "stat": "AGI %",
+        "amount": 1
+      },
+      {
+        "stat": "DEX %",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Water City Jewel Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ring of Greed",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "ATK %",
+        "amount": -25
+      },
+      {
+        "stat": "MATK %",
+        "amount": -25
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Ring of Universe",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR",
+        "amount": 1
+      },
+      {
+        "stat": "INT",
+        "amount": 1
+      },
+      {
+        "stat": "VIT",
+        "amount": 1
+      },
+      {
+        "stat": "AGI",
+        "amount": 1
+      },
+      {
+        "stat": "DEX",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Road Sheep Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "Natural MP Regen %",
+        "amount": 5
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Bo Peep (Lv 187)",
+        "map": "Country Road"
+      },
+      {
+        "monster": "Bo Peep (Lv 185)",
+        "map": "Country Road"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Robust Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "ATK %",
+        "amount": 4
+      },
+      {
+        "stat": "Stability %",
+        "amount": 3
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Rock Horn Beast Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 5
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Petraceras (Lv 217)",
+        "map": "Kabla Jabali"
+      },
+      {
+        "monster": "Petraceras (Lv 219)",
+        "map": "Kabla Jabali"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Rosetta Shard",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Physical Resistance %",
+        "amount": -2
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": -2
+      },
+      {
+        "stat": "CSPD",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Golden Casket",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Rosetta Stone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Physical Resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "CSPD",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Golden Casket",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sable Bracelet",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "DEF %",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Flying Egg (Lv 181)",
+        "map": "Sable Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sacred Bell Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 500
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sentreast (Lv 180)",
+        "map": "Tomte Pavillion (170-190)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sailor's Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 500
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 250
+      },
+      {
+        "stat": "% stronger against Water",
+        "amount": 2
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 4
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sakura Bear Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "DEF %",
+        "amount": 10
+      },
+      {
+        "stat": "MDEF %",
+        "amount": 10
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sakura Charmstone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "ASPD",
+        "amount": 250
+      },
+      {
+        "stat": "CSPD",
+        "amount": 250
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -2
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Salmon Jerky Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Stability %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sand Veil Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Earth resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 1
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sand Frosch (Lv 46)",
+        "map": "Centerio Highlands"
+      },
+      {
+        "monster": "Sand Frosch (Lv 47)",
+        "map": "Centerio Highlands"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Scarecrow Marker",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 15
+      },
+      {
+        "stat": "Shield only:"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Crow Killer (Lv 130)",
+        "map": "Cookie Road"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Scary Face Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Fangs (Lv 236)",
+        "map": "Path to the Deep Sea"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Scorching Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Bombermeow (Lv 149)",
+        "map": "Fabriska Sector"
+      },
+      {
+        "monster": "Bombermeow (Lv 151)",
+        "map": "Fabriska Sector"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sea Foam Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Serpean (Lv 242)",
+        "map": "Pirates' Hideout: Area 1"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sea Fog Compass",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 10000
+      },
+      {
+        "stat": "CSPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -50
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sea Ghost Wooden Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Seahorse Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Famarin (Lv 239)",
+        "map": "Espuma Dome: Area 1"
+      },
+      {
+        "monster": "Famarin (Lv 240)",
+        "map": "Espuma Dome: Area 2"
+      },
+      {
+        "monster": "Famarin (Lv 241)",
+        "map": "Espuma Dome: Area 3"
+      },
+      {
+        "monster": "Bangrudom (Coffee) (Lv 290)",
+        "map": "El Scaro: Back Alley"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sealing Bandage",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR %",
+        "amount": -50
+      },
+      {
+        "stat": "INT %",
+        "amount": -50
+      },
+      {
+        "stat": "VIT %",
+        "amount": -50
+      },
+      {
+        "stat": "AGI %",
+        "amount": -50
+      },
+      {
+        "stat": "DEX %",
+        "amount": -50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Golden Casket",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Seashell Choco Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "CSPD",
+        "amount": 300
+      },
+      {
+        "stat": "Flinch Unavailable",
+        "amount": 1
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Shell Kraken (Lv 74)",
+        "map": "Sweet Hades"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Shield Plus",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Smart Puppy Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 11
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Malum (Lv 220)",
+        "map": "Day Sakura Garden: Mountains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Snow Potum Doll",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 300
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 12
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": -6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Milk Potum (Lv 67)",
+        "map": "Polde Ice Valley"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Snowland Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Acernix (Lv 135)",
+        "map": "Garden of Ice & Snow"
+      },
+      {
+        "monster": "Acernix (Lv 138)",
+        "map": "Garden of Ice & Snow"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sofys Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sofys Talisman II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1000
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Solar Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Rainy Season Event",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Specistida",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 15
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 5
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Juvestida (Lv 186)",
+        "map": "Nov Diela Area 1"
+      },
+      {
+        "monster": "Juvestida (Lv 187)",
+        "map": "Nov Diela Area 2"
+      },
+      {
+        "monster": "Juvestida (Lv 188)",
+        "map": "Nov Diela Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Speed Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "AGI",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Speed Talisman II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "AGI",
+        "amount": 4
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Speed Talisman III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "AGI",
+        "amount": 6
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Speed Talisman IV",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "AGI",
+        "amount": 8
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Speed Talisman V",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "AGI",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Speed Talisman VI",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "AGI",
+        "amount": 12
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 700
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Spirit Tree Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 5
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Kodama (Lv 85)",
+        "map": "Garden of Sublimation: Area 1"
+      },
+      {
+        "monster": "Kodama (Lv 85)",
+        "map": "Garden of Sublimation: Area 2"
+      },
+      {
+        "monster": "Kodama (Lv 88)",
+        "map": "Garden of Sublimation: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Spring Breeze Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ovinymon (Lv 169)",
+        "map": "Celarra Plateau"
+      },
+      {
+        "monster": "Ovinymon (Lv 172)",
+        "map": "Celarra Plateau"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Spy's Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Wooly (Lv 22)",
+        "map": "Douce Hamlet"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Spy's Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 250
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stamina Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "VIT",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stamina Talisman II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "VIT",
+        "amount": 4
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stamina Talisman III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "VIT",
+        "amount": 6
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stamina Talisman IV",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "VIT",
+        "amount": 8
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stamina Talisman V",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "VIT",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stamina Talisman VI",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "VIT",
+        "amount": 12
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 700
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Starfish Shuriken",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Stability %",
+        "amount": -10
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      },
+      {
+        "stat": "Ninjutsu Scroll only:"
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Coraxic (Lv 225)",
+        "map": "Labrum Atoll"
+      },
+      {
+        "monster": "Coraxic (Lv 227)",
+        "map": "Labrum Atoll"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Steel Ring (Flash)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1500
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 60
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Vintage Iron Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Steel Ring (Magic)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1500
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "MATK %",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Vintage Iron Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Steel Ring (Power)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1500
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "ATK %",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Vintage Iron Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Steel Ring (Resist)",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1500
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Vintage Iron Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Steeplejack Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "VIT",
+        "amount": 1
+      },
+      {
+        "stat": "AGI",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stoodie's Ring I",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Gem Dust Drop Amount %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stoodie's Ring II",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "ATK %",
+        "amount": -10
+      },
+      {
+        "stat": "MATK %",
+        "amount": -10
+      },
+      {
+        "stat": "Gem Dust Drop Amount %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stoodie's Ring III",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "ATK %",
+        "amount": -20
+      },
+      {
+        "stat": "MATK %",
+        "amount": -20
+      },
+      {
+        "stat": "Gem Dust Drop Amount %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Stump Drum",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 25
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 25
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Bombor (Lv 205)",
+        "map": "Nebula Plain"
+      },
+      {
+        "monster": "Bombor (Lv 208)",
+        "map": "Nebula Plain"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sunshine Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Climber Potum (Lv 166)",
+        "map": "Inje Village"
+      },
+      {
+        "monster": "Climber Potum (Lv 169)",
+        "map": "Inje Village"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Supple Ring",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 5
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Strange Tentacle (Lv 166)",
+        "map": "Avant Plastida: Area 1"
+      },
+      {
+        "monster": "Strange Tentacle (Lv 167)",
+        "map": "Avant Plastida: Area 2"
+      },
+      {
+        "monster": "Strange Tentacle (Lv 168)",
+        "map": "Avant Plastida: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tGeneral Store: Mutoto",
+        "map": "El Scaro"
+      },
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tGeneral Store: Adala",
+        "map": "Hora Diomedea"
+      },
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tGeneral Store: Litoa",
+        "map": "Nov Saterica"
+      },
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tGeneral Store: Kifa",
+        "map": "Draco Town"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Talisman of Deep Silence",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Doridi (Lv 244)",
+        "map": "Carretera Mar"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Tanuki Drum Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 450
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 35
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sckiri (Lv 261)",
+        "map": "Mt. White Peach: Outskirts"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Terrestrial Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 3000
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 20
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Invincible Aid (sec)",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Time Warp Watch",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Physical Resistance %",
+        "amount": -9
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": -9
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Dirty Antique",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Toe Beans Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Pet EXP %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pond Snake (Lv 171)",
+        "map": "Chocolate Reservoir"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Toughness Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP %",
+        "amount": 20
+      },
+      {
+        "stat": "Critical Damage %",
+        "amount": -5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Corroded Fighter (Lv 81)",
+        "map": "Spring of Rebirth: Lower"
+      },
+      {
+        "monster": "Corroded Fighter (Lv 81)",
+        "map": "Spring of Rebirth: Middle"
+      },
+      {
+        "monster": "Corroded Fighter (Lv 85)",
+        "map": "Spring of Rebirth: Upper"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Tree Spirit Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "CSPD",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Dendro (Lv 292)",
+        "map": "Wizka Forest"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Tree Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Monstletoe (Lv 152)",
+        "map": "Altoale Sector"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Twin-Head Dragon Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "ATK %",
+        "amount": -3
+      },
+      {
+        "stat": "MATK %",
+        "amount": -3
+      },
+      {
+        "stat": "Flinch Unavailable",
+        "amount": 1
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      },
+      {
+        "stat": "Stun Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Zahhak Machina (Lv 130)",
+        "map": "Lufenas Mansion: Hall"
+      },
+      {
+        "monster": "Zahhak Machina (Lv 140)",
+        "map": "Lufenas Mansion: Hall"
+      },
+      {
+        "monster": "Zahhak Machina (Lv 150)",
+        "map": "Lufenas Mansion: Hall"
+      },
+      {
+        "monster": "Zahhak Machina (Lv 170)",
+        "map": "Lufenas Mansion: Hall"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Unsheathe Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "AGI",
+        "amount": 3
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 3
+      },
+      {
+        "stat": "Unsheathe Attack",
+        "amount": 30
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Valley Guardian Stone",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 7
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 6
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Acamia (Lv 195)",
+        "map": "Vulcani Crater Base"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Warm Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Cream Alpoca (Lv 222)",
+        "map": "Anglaise Forest"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Warrior's Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 100
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Calron (Lv 16)",
+        "map": "Witeka Scorched Plains"
+      },
+      {
+        "monster": "Calron (Lv 17)",
+        "map": "Witeka Scorched Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Warrior's Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 200
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Weaken Talisman",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "STR %",
+        "amount": -100
+      },
+      {
+        "stat": "INT %",
+        "amount": -100
+      },
+      {
+        "stat": "VIT %",
+        "amount": -100
+      },
+      {
+        "stat": "AGI %",
+        "amount": -100
+      },
+      {
+        "stat": "DEX %",
+        "amount": -100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Yozakura Bangle",
+    "type": "Special",
+    "stats": [
+      {
+        "stat": "Physical Barrier",
+        "amount": 1000
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1000
+      },
+      {
+        "stat": "Barrier Cooldown %",
+        "amount": -150
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Cerabes (Hanami 2017) (Lv 60)",
+        "map": "Hanami Venue: Summit"
+      },
+      {
+        "monster": "Cerabes (Hanami 2017) (Lv 80)",
+        "map": "Hanami Venue: Summit"
+      },
+      {
+        "monster": "Cerabes (Hanami 2017) (Lv 100)",
+        "map": "Hanami Venue: Summit"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-family-nunito: var(--font-nunito);
+  --font-family-rajdhani: var(--font-rajdhani);
+}
+
+html,
+body,
+#__next {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}

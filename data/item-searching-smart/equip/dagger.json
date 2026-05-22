@@ -1,0 +1,2662 @@
+[
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anger Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 219
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 80
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anchorsea (Lv 232)",
+        "map": "Seabed"
+      },
+      {
+        "monster": "Anchorsea (Lv 234)",
+        "map": "Seabed"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 62
+      },
+      {
+        "stat": "CSPD",
+        "amount": 100
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box I",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Dagger II",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 126
+      },
+      {
+        "stat": "CSPD",
+        "amount": 200
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 12
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box III",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Dagger III",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 183
+      },
+      {
+        "stat": "CSPD",
+        "amount": 300
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box V",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Anniv Festive Dagger IV",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 242
+      },
+      {
+        "stat": "CSPD",
+        "amount": 400
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 16
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Anniv Equipment Box VII",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Antique Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Cursed Clock (Lv 71)",
+        "map": "Magic Waste Site: Area 2"
+      },
+      {
+        "monster": "Cursed Clock (Lv 71)",
+        "map": "Magic Waste Site: Area 3"
+      },
+      {
+        "monster": "Dirty Antique",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Apple Branch Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 126
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 5
+      },
+      {
+        "stat": "% stronger against Wind",
+        "amount": 5
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Coryn (Lv 161)",
+        "map": "Sugar Plain"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Army Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 27
+      },
+      {
+        "stat": "DEX",
+        "amount": 2
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Battle Cadence Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 365
+      },
+      {
+        "stat": "AGI %",
+        "amount": 2
+      },
+      {
+        "stat": "ATK %",
+        "amount": 2
+      },
+      {
+        "stat": "Stability %",
+        "amount": 4
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": -16
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 4
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Beak Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 157
+      },
+      {
+        "stat": "STR %",
+        "amount": 1
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Stability %",
+        "amount": -3
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Dodos (Lv 192)",
+        "map": "Vulcani Foothills"
+      },
+      {
+        "monster": "Dodos (Lv 195)",
+        "map": "Vulcani Foothills"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Biscuit Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 70
+      },
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Blood Drain Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 40
+      },
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 5
+      },
+      {
+        "stat": "Stability %",
+        "amount": -10
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Bush Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 54
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 6
+      },
+      {
+        "stat": "ASPD %",
+        "amount": -2
+      },
+      {
+        "stat": "Weapon ATK",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Caravan Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 4
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chaos Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 84
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1000
+      },
+      {
+        "stat": "MaxMP",
+        "amount": -100
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Mozto Machina (Lv 114)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      },
+      {
+        "monster": "Mozto Machina (Lv 124)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      },
+      {
+        "monster": "Mozto Machina (Lv 134)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      },
+      {
+        "monster": "Mozto Machina (Lv 144)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      },
+      {
+        "monster": "Mozto Machina (Lv 164)",
+        "map": "Large Demi Machina Factory: Deepest Part"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Chocolate Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 60
+      },
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 15
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 5
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Corroded Dragon Claw Sword",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 183
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 10
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Corroded Dragist (Lv 212)",
+        "map": "Stairway to Vital Point"
+      },
+      {
+        "monster": "Corroded Dragist (Lv 214)",
+        "map": "Stairway to Vital Point"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Cursed Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 60
+      },
+      {
+        "stat": "MaxHP",
+        "amount": -200
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -5
+      },
+      {
+        "stat": "Weapon ATK",
+        "amount": 13
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Death Zombeast (Lv 42)",
+        "map": "Ethos Fortress"
+      },
+      {
+        "monster": "Death Zombeast (Lv 45)",
+        "map": "Ethos Fortress"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 12
+      },
+      {
+        "stat": "Dodge",
+        "amount": 3
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dagger of Grace",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 242
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1000
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Apapat (Lv 246)",
+        "map": "Little Shrine of Grace: Area 1"
+      },
+      {
+        "monster": "Apapat (Lv 247)",
+        "map": "Little Shrine of Grace: Area 2"
+      },
+      {
+        "monster": "Apapat (Lv 248)",
+        "map": "Little Shrine of Grace: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Demi Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 54
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 150
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": -30
+      },
+      {
+        "stat": "Flinch Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Demi Machina (Lv 86)",
+        "map": "Artillery Defense Line"
+      },
+      {
+        "monster": "Demi Marchina (Lv 87)",
+        "map": "Artillery Defense Line"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Demon Empress Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 150
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Venena Metacoenubia (Lv 185)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 195)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 205)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 215)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 235)",
+        "map": "Neo Plastida"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dewclaw Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 236
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Damage %",
+        "amount": -1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ragus (Lv 158)",
+        "map": "Manor of Surprises"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dive Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 70
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 12
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": -9
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Dully Glowing Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 54
+      },
+      {
+        "stat": "AGI",
+        "amount": 2
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 4
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Fallen Angel Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 150
+      },
+      {
+        "stat": "ATK %",
+        "amount": 3
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 3
+      },
+      {
+        "stat": "Recoil %",
+        "amount": 0.01
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Bubble Bogey (Lv 177)",
+        "map": "Barbaros Corridor"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Fin Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 47
+      },
+      {
+        "stat": "Stability %",
+        "amount": -10
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 5
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": -20
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Finpen (Lv 83)",
+        "map": "Spring of Rebirth: Lower"
+      },
+      {
+        "monster": "Finpen (Lv 83)",
+        "map": "Spring of Rebirth: Middle"
+      },
+      {
+        "monster": "Finpen (Lv 85)",
+        "map": "Spring of Rebirth: Upper"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Flower Bud Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 15
+      },
+      {
+        "stat": "MATK %",
+        "amount": 1
+      },
+      {
+        "stat": "CSPD",
+        "amount": 300
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Floragonet (Lv 129)",
+        "map": "Cookie Road"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Frog Warrior Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 250
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      },
+      {
+        "stat": "Bowgun only:"
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 20
+      },
+      {
+        "stat": "1-Handed Sword only:"
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Zapo (Lv 246)",
+        "map": "Puerta Islands: Adit"
+      },
+      {
+        "monster": "Zapo (Lv 256)",
+        "map": "Puerta Islands: Adit"
+      },
+      {
+        "monster": "Zapo (Lv 266)",
+        "map": "Puerta Islands: Adit"
+      },
+      {
+        "monster": "Zapo (Lv 276)",
+        "map": "Puerta Islands: Adit"
+      },
+      {
+        "monster": "Zapo (Lv 296)",
+        "map": "Puerta Islands: Adit"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Fruit Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 212
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Goddess's Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 1
+      },
+      {
+        "stat": "INT",
+        "amount": 5
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Imitacia (Lv 109)",
+        "map": "Dark Castle: Grand Hall"
+      },
+      {
+        "monster": "Imitacia (Lv 99)",
+        "map": "Dark Castle: Grand Hall"
+      },
+      {
+        "monster": "Imitacia (Lv 119)",
+        "map": "Dark Castle: Grand Hall"
+      },
+      {
+        "monster": "Imitacia (Lv 129)",
+        "map": "Dark Castle: Grand Hall"
+      },
+      {
+        "monster": "Imitacia (Lv 149)",
+        "map": "Dark Castle: Grand Hall"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Guardian Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 80
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Galdon (Lv 129)",
+        "map": "Buried Tower: Collapsed Top"
+      },
+      {
+        "monster": "Galdon (Lv 131)",
+        "map": "Buried Tower: Inside"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Heavy Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 17
+      },
+      {
+        "stat": "STR",
+        "amount": 3
+      },
+      {
+        "stat": "Accuracy",
+        "amount": -3
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Hefty Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 138
+      },
+      {
+        "stat": "STR",
+        "amount": 4
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 4
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 4
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Hunky Chocogato (Lv 172)",
+        "map": "Chocolate Reservoir"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Holy Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 100
+      },
+      {
+        "stat": "MATK %",
+        "amount": 2
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Destiny Cube (Lv 146)",
+        "map": "Hall of Special Gods"
+      },
+      {
+        "monster": "Destiny Cube (Lv 147)",
+        "map": "Hall of Construction Gods"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Honeybee Sting Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 183
+      },
+      {
+        "stat": "AGI %",
+        "amount": 1
+      },
+      {
+        "stat": "Dodge %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Floral Bee (Lv 200)",
+        "map": "Madeleine Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Icy Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 110
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      },
+      {
+        "stat": "1-Handed Sword only:"
+      },
+      {
+        "stat": "% stronger against Fire",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Acernix (Lv 141)",
+        "map": "Tomte Pavillion (130-150)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Insect Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 110
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 30
+      },
+      {
+        "stat": "ASPD",
+        "amount": 200
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Insector (Lv 162)",
+        "map": "Labilans Sector: Area 1"
+      },
+      {
+        "monster": "Insector (Lv 163)",
+        "map": "Labilans Sector: Area 2"
+      },
+      {
+        "monster": "Insector (Lv 164)",
+        "map": "Labilans Sector: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Kitchen Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 150
+      },
+      {
+        "stat": "% stronger against Earth",
+        "amount": 5
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Tomaton (Lv 170)",
+        "map": "Phasma Forest: Area 1"
+      },
+      {
+        "monster": "Tomaton (Lv 171)",
+        "map": "Phasma Forest: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Knife Shaft",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 20
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 1
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      },
+      {
+        "stat": "Bowgun only:"
+      },
+      {
+        "stat": "Weapon ATK",
+        "amount": 30
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Kukri",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 50
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 7
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Corroded Knight (Lv 78)",
+        "map": "Trace of Dark River"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Kukri",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 50
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 10
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Life Branch Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 150
+      },
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 10
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 20
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arigazella (Lv 180)",
+        "map": "Movere Specula"
+      },
+      {
+        "monster": "Arigazella (Lv 183)",
+        "map": "Movere Specula"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Lightweight Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 33
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "ASPD",
+        "amount": 100
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Lil Empress Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 104
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": -15
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Venena Coenubia (Lv 140)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 150)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 160)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 170)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 190)",
+        "map": "Ultimea Palace: Throne"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magic Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 15
+      },
+      {
+        "stat": "CSPD",
+        "amount": 50
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 5
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Magical Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 30
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 70
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Marshmallow Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 45
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 10
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Bowgun only:"
+      },
+      {
+        "stat": "Stability %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Medical Messer",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 295
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 20
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      },
+      {
+        "stat": "Invincible Aid (sec)",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Bemoz (Lv 300)",
+        "map": "Deusania's Lab Innermost Chambers"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Melting Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 234
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": -15
+      },
+      {
+        "stat": "% stronger against Neutral",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Magmanus (Lv 248)",
+        "map": "Perdida Wasteland"
+      },
+      {
+        "monster": "Magmanus (Lv 250)",
+        "map": "Perdida Wasteland"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Moonlight Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 227
+      },
+      {
+        "stat": "DEX %",
+        "amount": 2
+      },
+      {
+        "stat": "MATK %",
+        "amount": 4
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 2
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Odd-Shaped Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 72
+      },
+      {
+        "stat": "MDEF %",
+        "amount": -33
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 3
+      },
+      {
+        "stat": "Critical Damage %",
+        "amount": 3
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Nurethoth (Lv 76)",
+        "map": "Gate to Another World: Front"
+      },
+      {
+        "monster": "Nurethoth (Lv 66)",
+        "map": "Gate to Another World: Front"
+      },
+      {
+        "monster": "Nurethoth (Lv 86)",
+        "map": "Gate to Another World: Front"
+      },
+      {
+        "monster": "Nurethoth (Lv 96)",
+        "map": "Gate to Another World: Front"
+      },
+      {
+        "monster": "Nurethoth (Lv 116)",
+        "map": "Gate to Another World: Front"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Palette Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 227
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "% stronger against Fire",
+        "amount": 5
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Parrying Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 22
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Parrying Dagger ZC",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 22
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Bowgun only:"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Pearl Sakura Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 200
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 250
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Power Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 8
+      },
+      {
+        "stat": "STR",
+        "amount": 2
+      },
+      {
+        "stat": "Weapon ATK",
+        "amount": 4
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Rat Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 71
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "ASPD",
+        "amount": 250
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Soldier Rat (Lv 107)",
+        "map": "Ultimea Sewer: East"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Rebellious Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 266
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "% stronger against Light",
+        "amount": 5
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Rock Fang Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 179
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Stone (Lv 139)",
+        "map": "Forgotten Cave"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sailor's Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 30
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "MATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": -3
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sakura Branch Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 300
+      },
+      {
+        "stat": "DEX %",
+        "amount": 1
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 2
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ivy (Lv 222)",
+        "map": "Day Sakura Garden: Mountains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sakura Princess Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 110
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Mimesia (Easy) (Lv 120)",
+        "map": "Sakura Castle Donjon: Top"
+      },
+      {
+        "monster": "Mimesia (Normal) (Lv 140)",
+        "map": "Sakura Castle Donjon: Top"
+      },
+      {
+        "monster": "Mimesia (Hard) (Lv 160)",
+        "map": "Sakura Castle Donjon: Top"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sashimi Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 130
+      },
+      {
+        "stat": "% stronger against Water",
+        "amount": 5
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Porgy (Lv 163)",
+        "map": "Lunagent Cliff Base"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Scarlet Sakura Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 170
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 7
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 14
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Dreamy Scarlet Sakura (Nightmare) (Lv 220)",
+        "map": "Lush Falls : Upstream"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Scratch Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 170
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 8
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 50
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Nix (Lv 200)",
+        "map": "Illuminare City: Route 1 (190-210)"
+      },
+      {
+        "monster": "Nix (Lv 200)",
+        "map": "Illuminare City: Route 2 (190-210)"
+      },
+      {
+        "monster": "Nix (Lv 200)",
+        "map": "Illuminare City: Route 3 (190-210)"
+      },
+      {
+        "monster": "Nix (Lv 202)",
+        "map": "Illuminare City: Route 3 (190-210)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sealing Talisman",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 72
+      },
+      {
+        "stat": "MATK %",
+        "amount": 3
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 10
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": -30
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      },
+      {
+        "stat": "Staff only:"
+      },
+      {
+        "stat": "Light Resistance",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Besy (Lv 182)",
+        "map": "Arche Valley: Area 1"
+      },
+      {
+        "monster": "Besy (Lv 183)",
+        "map": "Arche Valley: Area 2"
+      },
+      {
+        "monster": "Besy (Lv 184)",
+        "map": "Arche Valley: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sorting Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 60
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": -5
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sorter Golem (Lv 125)",
+        "map": "Joulu House: Gift Room (Lv 100)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sorting Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 60
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sorter Golem (Lv 146)",
+        "map": "Joulu House: Gift Room (Lv 130)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Sorting Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 60
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": -15
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sorter Golem (Lv 167)",
+        "map": "Joulu House: Gift Room (Lv 150)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Steel Leaf Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 178
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Storm Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 20
+      },
+      {
+        "stat": "Dodge %",
+        "amount": 7
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 7
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 7
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Forestia (Lv 49)",
+        "map": "Land Of Chaos"
+      },
+      {
+        "monster": "Forestia (Lv 39)",
+        "map": "Land Of Chaos"
+      },
+      {
+        "monster": "Forestia (Lv 59)",
+        "map": "Land Of Chaos"
+      },
+      {
+        "monster": "Forestia (Lv 69)",
+        "map": "Land Of Chaos"
+      },
+      {
+        "monster": "Forestia (Lv 89)",
+        "map": "Land Of Chaos"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Thorny Twig",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 14
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 1
+      },
+      {
+        "stat": "Bowgun only:"
+      },
+      {
+        "stat": "Stability %",
+        "amount": 7
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Shell Mask (Lv 23)",
+        "map": "Nisel Mountain"
+      },
+      {
+        "monster": "Shell Mask (Lv 27)",
+        "map": "Nisel Mountain: Mountainside"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Throwing Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 1
+      },
+      {
+        "stat": "INT",
+        "amount": 1
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Tree Spirit Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 212
+      },
+      {
+        "stat": "STR",
+        "amount": 3
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Trench Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 60
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "DEF",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Coronella (Lv 162)",
+        "map": "Inanis Wilderness"
+      },
+      {
+        "monster": "Coronella (Lv 166)",
+        "map": "Inanis Wilderness"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Trick Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 121
+      },
+      {
+        "stat": "CSPD",
+        "amount": 150
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 75
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Zarth (Lv 175)",
+        "map": "Zarth's Mansion: Back"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Tuning Knife",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 222
+      },
+      {
+        "stat": "Stability %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Base Stability %",
+        "amount": 0
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Metaccio (Lv 240)",
+        "map": "Leafy Sakura Village"
+      },
+      {
+        "monster": "Metaccio (Lv 240)",
+        "map": "Mt. White Peach"
+      },
+      {
+        "monster": "Metaccio (Lv 240)",
+        "map": "Mt. Black Peach"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Twilight Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 10
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 10
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 10
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Twilight Dragon (Lv 100)",
+        "map": "Fort Solfini: Roof"
+      },
+      {
+        "monster": "Twilight Dragon (Lv 90)",
+        "map": "Fort Solfini: Roof"
+      },
+      {
+        "monster": "Twilight Dragon (Lv 110)",
+        "map": "Fort Solfini: Roof"
+      },
+      {
+        "monster": "Twilight Dragon (Lv 120)",
+        "map": "Fort Solfini: Roof"
+      },
+      {
+        "monster": "Twilight Dragon (Lv 140)",
+        "map": "Fort Solfini: Roof"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Twilight Sakura Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 130
+      },
+      {
+        "stat": "ASPD",
+        "amount": 400
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Amalgam (Lv 140)",
+        "map": "Twilight Sakura Castle: Top"
+      },
+      {
+        "monster": "Amalgam (Lv 160)",
+        "map": "Twilight Sakura Castle: Top"
+      },
+      {
+        "monster": "Amalgam (Lv 180)",
+        "map": "Twilight Sakura Castle: Top"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Tyrant Dagger",
+    "type": "Dagger",
+    "stats": [],
+    "sources": [
+      {
+        "monster": "Shrivian (Lv 261)",
+        "map": "Early Sakura Shrine: Big Cherry Blossom Tree"
+      },
+      {
+        "monster": "Shrivian (Lv 261)",
+        "map": "Early Sakura Shrine: Fortress Path"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "White Beast Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 180
+      },
+      {
+        "stat": "Dodge",
+        "amount": 20
+      },
+      {
+        "stat": "% stronger against Dark",
+        "amount": 5
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Wood Choco Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 82
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 4
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 4
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Gramp (Lv 76)",
+        "map": "Sweet Hades"
+      }
+    ]
+  }
+]

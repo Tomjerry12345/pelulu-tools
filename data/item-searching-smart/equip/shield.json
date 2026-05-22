@@ -1,0 +1,7578 @@
+[
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "10th Anniv Shield VI",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 150
+      },
+      {
+        "stat": "VIT %",
+        "amount": 11
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 16
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 16
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 46
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 18
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 32
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Light Armor only:"
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-1st Anniv Shield.jpg?v=1741034500",
+    "name": "1st Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "VIT %",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 24
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 8
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Anniv Equipment Box I",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-1st Anniv Shield.jpg?v=1741034500",
+    "name": "1st Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "VIT %",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 27
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 9
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-1st Anniv Shield.jpg?v=1741034500",
+    "name": "1st Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "VIT %",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 9
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
+    "name": "2nd Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "VIT %",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 24
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 8
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Anniv Equipment Box II",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
+    "name": "2nd Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "VIT %",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 27
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 9
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
+    "name": "2nd Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "VIT %",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 9
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
+    "name": "2nd Anniv Shield IV",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 16
+      },
+      {
+        "stat": "VIT %",
+        "amount": 4
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 33
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 11
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 12
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
+    "name": "2nd Anniv Shield V",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 22
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 36
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 12
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
+    "name": "3rd Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "VIT %",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 24
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 8
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Anniv Equipment Box III",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
+    "name": "3rd Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "VIT %",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 27
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 9
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
+    "name": "3rd Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "VIT %",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 9
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
+    "name": "3rd Anniv Shield IV",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 16
+      },
+      {
+        "stat": "VIT %",
+        "amount": 4
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 33
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 11
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 12
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
+    "name": "3rd Anniv Shield V",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 22
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 36
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 12
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
+    "name": "3rd Anniv Shield VI",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 38
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 18
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
+    "name": "3rd Anniv Shield VII",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 36
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 38
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 21
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 4
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "VIT %",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 24
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 8
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Anniv Equipment Box IV",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "VIT %",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 27
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 9
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "VIT %",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 9
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield IV",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 16
+      },
+      {
+        "stat": "VIT %",
+        "amount": 4
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 33
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 11
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 12
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield IX",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 39
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 27
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 8
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield V",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 22
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 36
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 12
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield VI",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 38
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 18
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield VII",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 36
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 38
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 21
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 4
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
+    "name": "4th Anniv Shield VIII",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 45
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 38
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
+    "name": "5th Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 3
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 3
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Anniv Equipment Box V",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
+    "name": "5th Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 22
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 5
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 36
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 12
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
+    "name": "5th Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 36
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 7
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 7
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 38
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
+    "name": "5th Anniv Shield IV",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 45
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 8
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 8
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 8
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 38
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
+    "name": "5th Anniv Shield V",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 9
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 9
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 9
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 39
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
+    "name": "5th Anniv Shield VI",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 60
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 39
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
+    "name": "5th Anniv Shield VII",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 66
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 11
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 39
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
+    "name": "6th Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 12
+      },
+      {
+        "stat": "VIT %",
+        "amount": 4
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 7
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 7
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Anniv Equipment Box VI",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
+    "name": "6th Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 26
+      },
+      {
+        "stat": "VIT %",
+        "amount": 5
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 8
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 8
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 36
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 12
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
+    "name": "6th Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 39
+      },
+      {
+        "stat": "VIT %",
+        "amount": 6
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 9
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 9
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 39
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
+    "name": "6th Anniv Shield IV",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
+    "name": "6th Anniv Shield V",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 66
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
+    "name": "6th Anniv Shield VI",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 76
+      },
+      {
+        "stat": "VIT %",
+        "amount": 8
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 41
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
+    "name": "7th Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 26
+      },
+      {
+        "stat": "VIT %",
+        "amount": 4
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 8
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 8
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 39
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 13
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 16
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 16
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Anniv Equipment Box VII",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
+    "name": "7th Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 39
+      },
+      {
+        "stat": "VIT %",
+        "amount": 6
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 9
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 9
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 39
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 18
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 18
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
+    "name": "7th Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
+    "name": "7th Anniv Shield IV",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 66
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 22
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 22
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
+    "name": "7th Anniv Shield V",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 76
+      },
+      {
+        "stat": "VIT %",
+        "amount": 8
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 41
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
+    "name": "7th Anniv Shield VI",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 92
+      },
+      {
+        "stat": "VIT %",
+        "amount": 9
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 41
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 16
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 26
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 26
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
+    "name": "8th Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 39
+      },
+      {
+        "stat": "VIT %",
+        "amount": 6
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 9
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 9
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 39
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 18
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 18
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
+    "name": "8th Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
+    "name": "8th Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 66
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 22
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 22
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
+    "name": "8th Anniv Shield IV",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 76
+      },
+      {
+        "stat": "VIT %",
+        "amount": 8
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 41
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
+    "name": "8th Anniv Shield V",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 92
+      },
+      {
+        "stat": "VIT %",
+        "amount": 9
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 41
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 16
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 26
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 26
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
+    "name": "8th Anniv Shield VI",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "VIT %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 14
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 14
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 42
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 16
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 28
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 28
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "9th Anniv Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "VIT %",
+        "amount": 6
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "9th Anniv Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 66
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 11
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 22
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 22
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "9th Anniv Shield III",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 76
+      },
+      {
+        "stat": "VIT %",
+        "amount": 8
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 41
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "9th Anniv Shield IV",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 92
+      },
+      {
+        "stat": "VIT %",
+        "amount": 9
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 41
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 16
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 26
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 26
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "9th Anniv Shield V",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "VIT %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 14
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 14
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 42
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 16
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 28
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 28
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "9th Anniv Shield VI",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 130
+      },
+      {
+        "stat": "VIT %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 42
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 17
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Heavy Armor only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Aeria Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 76
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 3
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 29
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 29
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Boma Owl (Lv 219)",
+        "map": "Boma Konda: Entrance"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Aeria Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 76
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 4
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 29
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 29
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Albero Shield.jpg?v=1741034501",
+    "name": "Albero Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 7
+      },
+      {
+        "stat": "VIT %",
+        "amount": 2
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 200
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 18
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 18
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Jelfy (Lv 69)",
+        "map": "Teaus Hill"
+      },
+      {
+        "monster": "Jelfy (Lv 67)",
+        "map": "Teaus Hill"
+      },
+      {
+        "monster": "Jelfy (Lv 70)",
+        "map": "Teaus Hill: Marshland"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Albero Shield.jpg?v=1741034501",
+    "name": "Albero Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 7
+      },
+      {
+        "stat": "VIT %",
+        "amount": 3
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 300
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 18
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 18
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Beastlord Shield.jpg?v=1741034501",
+    "name": "Beastlord Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 76
+      },
+      {
+        "stat": "VIT %",
+        "amount": 8
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 41
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Zega (Megiston 2021) (Lv 240)",
+        "map": "Event"
+      },
+      {
+        "monster": "Zega (Megiston 2022) (Lv 260)",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Beastlord Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 175
+      },
+      {
+        "stat": "VIT %",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 46
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 19
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 35
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Black Shield of Delusion.jpg?v=1741034501",
+    "name": "Black Shield of Delusion",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 11
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 4
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 32
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Black Knight of Delusion (Lv 88)",
+        "map": "Abyss of No Return: Deepest Area"
+      },
+      {
+        "monster": "Black Knight of Delusion (Lv 78)",
+        "map": "Abyss of No Return: Deepest Area"
+      },
+      {
+        "monster": "Black Knight of Delusion (Lv 98)",
+        "map": "Abyss of No Return: Deepest Area"
+      },
+      {
+        "monster": "Black Knight of Delusion (Lv 108)",
+        "map": "Abyss of No Return: Deepest Area"
+      },
+      {
+        "monster": "Black Knight of Delusion (Lv 128)",
+        "map": "Abyss of No Return: Deepest Area"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Black Shield of Delusion.jpg?v=1741034501",
+    "name": "Black Shield Of Delusion",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 11
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 32
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Blue Rose Wristband",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 75
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 15
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Buckler.jpg?v=1741034501",
+    "name": "Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Shell Mask (Lv 4)",
+        "map": "Land Under Development"
+      },
+      {
+        "monster": "Shell Mask (Lv 5)",
+        "map": "Land Under Development"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Buckler.jpg?v=1741034501",
+    "name": "Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Bullet Shield.jpg?v=1741034501",
+    "name": "Bullet Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 19
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 10
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Death Media (Lv 112)",
+        "map": "Ultimea City: Roof"
+      },
+      {
+        "monster": "Death Media (Lv 114)",
+        "map": "Ultimea City: Roof"
+      },
+      {
+        "monster": "Death Media (Lv 125)",
+        "map": "Suburb of Droma Square: Area 1"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Bullet Shield.jpg?v=1741034501",
+    "name": "Bullet Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 19
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 12
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 12
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Cake Shield.jpg?v=1741034501",
+    "name": "Cake Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 250
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Catafnia Shield.jpg?v=1741034501",
+    "name": "Catafnia Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 51
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 34
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Guard Colon (Lv 173)",
+        "map": "Rokoko City Ruins"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Catafnia Shield.jpg?v=1741034501",
+    "name": "Catafnia Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 51
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 34
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Coffin Shield.jpg?v=1741034501",
+    "name": "Coffin Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "MATK",
+        "amount": 30
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Coryn Memorial Shield.jpg?v=1741034501",
+    "name": "Coryn Memorial Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 30
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Couverture Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 175
+      },
+      {
+        "stat": "MATK %",
+        "amount": 2
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 4
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Cross Shield.jpg?v=1741034501",
+    "name": "Cross Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 3
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 19
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 19
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Corroded Knight (Lv 72)",
+        "map": "Dark Wasteland"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Cross Shield.jpg?v=1741034501",
+    "name": "Cross Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 6
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 19
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 19
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Cuddle Shark Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 140
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Shark Potum (Lv 290)",
+        "map": "Pirates' Hideout: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Dark General's Shield.jpg?v=1741034501",
+    "name": "Dark General's Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "VIT %",
+        "amount": 2
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Imitator (Lv 106)",
+        "map": "Plastida: Deepest Part"
+      },
+      {
+        "monster": "Imitator (Lv 96)",
+        "map": "Plastida: Deepest Part"
+      },
+      {
+        "monster": "Imitator (Lv 116)",
+        "map": "Plastida: Deepest Part"
+      },
+      {
+        "monster": "Imitator (Lv 126)",
+        "map": "Plastida: Deepest Part"
+      },
+      {
+        "monster": "Imitator (Lv 146)",
+        "map": "Plastida: Deepest Part"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Dark General's Shield.jpg?v=1741034501",
+    "name": "Dark General's Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "VIT %",
+        "amount": 3
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Demon Empress Shield.jpg?v=1741034501",
+    "name": "Demon Empress Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 66
+      },
+      {
+        "stat": "MDEF %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 28
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 28
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Venena Metacoenubia (Lv 185)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 195)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 205)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 215)",
+        "map": "Neo Plastida"
+      },
+      {
+        "monster": "Venena Metacoenubia (Lv 235)",
+        "map": "Neo Plastida"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Don Shield.jpg?v=1741034501",
+    "name": "Don Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 112
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 10000
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 36
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Light Armor only:"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Don Profundo (Lv 252)",
+        "map": "Abandoned District: Ruins Summit"
+      },
+      {
+        "monster": "Don Profundo (Lv 262)",
+        "map": "Abandoned District: Ruins Summit"
+      },
+      {
+        "monster": "Don Profundo (Lv 272)",
+        "map": "Abandoned District: Ruins Summit"
+      },
+      {
+        "monster": "Don Profundo (Lv 282)",
+        "map": "Abandoned District: Ruins Summit"
+      },
+      {
+        "monster": "Don Profundo (Lv 302)",
+        "map": "Abandoned District: Ruins Summit"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Don Shield.jpg?v=1741034501",
+    "name": "Don Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 112
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 5000
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 36
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Light Armor only:"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Eerie Bird Feather Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 150
+      },
+      {
+        "stat": "Stability %",
+        "amount": 10
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 50
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 33
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 33
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 30
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Elfin Shield.jpg?v=1741034501",
+    "name": "Elfin Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "Dodge %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Molemet (Lv 117)",
+        "map": "Tolbas GrassLand"
+      },
+      {
+        "monster": "Molemet (Lv 129)",
+        "map": "Turnus Mine: Area 1"
+      },
+      {
+        "monster": "Molemet (Lv 131)",
+        "map": "Turnus Mine: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Elfin Shield.jpg?v=1741034501",
+    "name": "Elfin Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "Dodge %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Eradicator Shield.jpg?v=1741034501",
+    "name": "Eradicator Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 84
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 17
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 25
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Velum (Lv 213)",
+        "map": "Arstida: Depth"
+      },
+      {
+        "monster": "Velum (Lv 223)",
+        "map": "Arstida: Depth"
+      },
+      {
+        "monster": "Velum (Lv 233)",
+        "map": "Arstida: Depth"
+      },
+      {
+        "monster": "Velum (Lv 243)",
+        "map": "Arstida: Depth"
+      },
+      {
+        "monster": "Velum (Lv 263)",
+        "map": "Arstida: Depth"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Eradicator Shield.jpg?v=1741034501",
+    "name": "Eradicator Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 84
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 17
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 15
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Erde Shield.jpg?v=1741034501",
+    "name": "Erde Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 21
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Romyzon (Lv 252)",
+        "map": "Latum Wetlands"
+      },
+      {
+        "monster": "Romyzon (Lv 255)",
+        "map": "Latum Wetlands"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Esca Shield.jpg?v=1741034501",
+    "name": "Esca Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 34
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 31
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Straight Line) %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Hermit Doll (Lv 133)",
+        "map": "Heresy Corridor"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Esca Shield.jpg?v=1741034501",
+    "name": "Esca Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 34
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 31
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Straight Line) %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Evil Aristo Defense Shackles.jpg?v=1741034501",
+    "name": "Evil Aristo Defense Shackles",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 5
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "CSPD",
+        "amount": 500
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 50
+      },
+      {
+        "stat": "Staff only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Wicked Dragon Fazzino (Lv 234)",
+        "map": "Propulsion System Room"
+      },
+      {
+        "monster": "Wicked Dragon Fazzino (Lv 244)",
+        "map": "Propulsion System Room"
+      },
+      {
+        "monster": "Wicked Dragon Fazzino (Lv 254)",
+        "map": "Propulsion System Room"
+      },
+      {
+        "monster": "Wicked Dragon Fazzino (Lv 264)",
+        "map": "Propulsion System Room"
+      },
+      {
+        "monster": "Wicked Dragon Fazzino (Lv 284)",
+        "map": "Propulsion System Room"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Evil Aristo Defense Shackles.jpg?v=1741034501",
+    "name": "Evil Aristo Defense Shackles",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "CSPD",
+        "amount": 750
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Ghoulfish Buckler.jpg?v=1741034501",
+    "name": "Ghoulfish Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 120
+      },
+      {
+        "stat": "DEX %",
+        "amount": 3
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 6
+      },
+      {
+        "stat": "ASPD",
+        "amount": 600
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Staff only:"
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pisteus (Lv 183)",
+        "map": "Ducia Coast: Depths"
+      },
+      {
+        "monster": "Pisteus (Lv 193)",
+        "map": "Ducia Coast: Depths"
+      },
+      {
+        "monster": "Pisteus (Lv 203)",
+        "map": "Ducia Coast: Depths"
+      },
+      {
+        "monster": "Pisteus (Lv 213)",
+        "map": "Ducia Coast: Depths"
+      },
+      {
+        "monster": "Pisteus (Lv 233)",
+        "map": "Ducia Coast: Depths"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Ghoulfish Buckler.jpg?v=1741034501",
+    "name": "Ghoulfish Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 120
+      },
+      {
+        "stat": "DEX %",
+        "amount": 3
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 6
+      },
+      {
+        "stat": "ASPD",
+        "amount": 300
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Gingerbread Man Shield.jpg?v=1741034501",
+    "name": "Gingerbread Man Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 72
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -20
+      },
+      {
+        "stat": "Revive Time %",
+        "amount": -20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Gloomy Tree Shield.jpg?v=1741034501",
+    "name": "Gloomy Tree Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 130
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 31
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 31
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 31
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 40
+      },
+      {
+        "stat": "Knuckle only:"
+      },
+      {
+        "stat": "CSPD %",
+        "amount": -75
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Hagoita.jpg?v=1741034501",
+    "name": "Hagoita",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 2000
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Hard Buckler.jpg?v=1741034501",
+    "name": "Hard Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 3
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 17
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 17
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ratia (Lv 42)",
+        "map": "Korda Basin"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Hard Buckler.jpg?v=1741034501",
+    "name": "Hard Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 3
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 4
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 17
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 17
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Harmony Shield.jpg?v=1741034501",
+    "name": "Harmony Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 41
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 26
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 26
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Roca (Lv 155)",
+        "map": "Eryldan Street: Area 1"
+      },
+      {
+        "monster": "Roca (Lv 156)",
+        "map": "Eryldan Street: Area 2"
+      },
+      {
+        "monster": "Roca (Lv 156)",
+        "map": "Eryldan Street: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Harmony Shield.jpg?v=1741034501",
+    "name": "Harmony Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 39
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 26
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 26
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Heart Cookie Shield.jpg?v=1741034501",
+    "name": "Heart Cookie Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 57
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 40
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Hero Shield (Pom).jpg?v=1741034501",
+    "name": "Hero Shield (Pom)",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Hero Potum (10M DL) (Lv 150)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum Party (12M DL) (Lv 180)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum Party (12M DL) (Lv 190)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum Party (12M DL) (Lv 200)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum Party (12M DL) (Lv 220)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum Party (13M DL) (Lv 190)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum Party (13M DL) (Lv 200)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum Party (13M DL) (Lv 210)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum Party (13M DL) (Lv 220)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum Party (12M DL) (Lv 170)",
+        "map": "Archfiend's Throne"
+      },
+      {
+        "monster": "Hero Potum (11M DL) (Lv 220)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum (10M DL) (Lv 160)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum (10M DL) (Lv 170)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum (10M DL) (Lv 180)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum (10M DL) (Lv 200)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum (11M DL) (Lv 160)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum (11M DL) (Lv 170)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum (11M DL) (Lv 180)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum (11M DL) (Lv 190)",
+        "map": "Sofya City: Government Office"
+      },
+      {
+        "monster": "Hero Potum Party (13M DL) (Lv 240)",
+        "map": "Archfiend's Throne"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Holy Shield.jpg?v=1741034501",
+    "name": "Holy Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 45
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 15
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 13
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Holy Shield.jpg?v=1741034501",
+    "name": "Holy Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 45
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 8
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 7
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 13
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sandsaur (Lv 165)",
+        "map": "Inanis Wilderness"
+      },
+      {
+        "monster": "Sandsaur (Lv 163)",
+        "map": "Inanis Wilderness"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Huge Heavy Shield.jpg?v=1741034501",
+    "name": "Huge Heavy Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 32
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Excavated Golem (Lv 16)",
+        "map": "Underground Ruins: Deepest Part"
+      },
+      {
+        "monster": "Excavated Golem (Lv 6)",
+        "map": "Underground Ruins: Deepest Part"
+      },
+      {
+        "monster": "Excavated Golem (Lv 26)",
+        "map": "Underground Ruins: Deepest Part"
+      },
+      {
+        "monster": "Excavated Golem (Lv 36)",
+        "map": "Underground Ruins: Deepest Part"
+      },
+      {
+        "monster": "Excavated Golem (Lv 56)",
+        "map": "Underground Ruins: Deepest Part"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Imperial Shield.jpg?v=1741034501",
+    "name": "Imperial Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 22
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": -5
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 16
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Imperial Shield.jpg?v=1741034501",
+    "name": "Imperial Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 26
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": -2
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 16
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Underground Nemico (Lv 109)",
+        "map": "Ultimea Sewer: Southeast"
+      },
+      {
+        "monster": "Underground Nemico (Lv 111)",
+        "map": "Ultimea Sewer: Southeast"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Indigo Shield.jpg?v=1741034501",
+    "name": "Indigo Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 14
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 24
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Corroded Shielder (Lv 91)",
+        "map": "Dark Manor: Area 1"
+      },
+      {
+        "monster": "Corroded Shielder (Lv 91)",
+        "map": "Dark Manor: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Indigo Shield.jpg?v=1741034501",
+    "name": "Indigo Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 14
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 24
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Iron Shield.jpg?v=1741034501",
+    "name": "Iron Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 13
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Water Ghost (Lv 31)",
+        "map": "Nehelo Swamp"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Iron Shield.jpg?v=1741034501",
+    "name": "Iron Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 13
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Juno Shield.jpg?v=1741034501",
+    "name": "Juno Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Juno Shield.jpg?v=1741034501",
+    "name": "Juno Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 50
+      },
+      {
+        "stat": "Wind resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Eidenliebe (Dark) (Lv 180)",
+        "map": "Maia Diela"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Kite Shield.jpg?v=1741034501",
+    "name": "Kite Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 22
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Guardian Statue (Lv 22)",
+        "map": "Ruined Temple: Area 2"
+      },
+      {
+        "monster": "Guardian Statue (Lv 22)",
+        "map": "Ruined Temple: Area 3"
+      },
+      {
+        "monster": "Guardian Statue (Lv 23)",
+        "map": "Ruined Temple: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Kite Shield.jpg?v=1741034501",
+    "name": "Kite Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 90
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 22
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Laguna Shield.jpg?v=1741034501",
+    "name": "Laguna Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 63
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 12
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 16
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Mogkey (Lv 187)",
+        "map": "Eumano Glade"
+      },
+      {
+        "monster": "Mogkey (Lv 189)",
+        "map": "Eumano Glade"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Laguna Shield.jpg?v=1741034501",
+    "name": "Laguna Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 63
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 14
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 14
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 16
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Light Silt.jpg?v=1741034501",
+    "name": "Light Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 26
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Helm Colon (Lv 11)",
+        "map": "Strum Road"
+      },
+      {
+        "monster": "Helm Colon (Lv 13)",
+        "map": "Strum Road"
+      },
+      {
+        "monster": "Helm Colon (Lv 16)",
+        "map": "Marbaro Forest"
+      },
+      {
+        "monster": "Helm Colon (Lv 18)",
+        "map": "Marbaro Forest"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Light Silt.jpg?v=1741034501",
+    "name": "Light Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "AGI",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 26
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Lil Empress Shield.jpg?v=1741034501",
+    "name": "Lil Empress Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 40
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Venena Coenubia (Lv 140)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 150)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 160)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 170)",
+        "map": "Ultimea Palace: Throne"
+      },
+      {
+        "monster": "Venena Coenubia (Lv 190)",
+        "map": "Ultimea Palace: Throne"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Lolliodd Magic Shield.jpg?v=1741034501",
+    "name": "Lolliodd Magic Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 99
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 100
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": -75
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 25
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Luster Shield.jpg?v=1741034501",
+    "name": "Luster Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 70
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 28
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 29
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Luster Shield.jpg?v=1741034501",
+    "name": "Luster Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 70
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 28
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 29
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Eyeloon (Lv 208)",
+        "map": "Freight Corridor"
+      },
+      {
+        "monster": "Eyeloon (Lv 210)",
+        "map": "Freight Corridor"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Luxurie Shield.jpg?v=1741034501",
+    "name": "Luxurie Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 84
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 50
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 9
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Forbigosta (Lv 229)",
+        "map": "Subma Cave"
+      },
+      {
+        "monster": "Forbigosta (Lv 231)",
+        "map": "Subma Cave"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Luxurie Shield.jpg?v=1741034501",
+    "name": "Luxurie Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 84
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 50
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 9
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Maple's Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 300
+      },
+      {
+        "stat": "VIT %",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": -100
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Dodge %",
+        "amount": -100
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 40
+      },
+      {
+        "stat": "Reduce Explosion %",
+        "amount": 50
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Marble Shield.jpg?v=1741034502",
+    "name": "Marble Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 9
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 12
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pillar Golem (Lv 70)",
+        "map": "Lost Town: Magic Barrier"
+      },
+      {
+        "monster": "Pillar Golem (Lv 60)",
+        "map": "Lost Town: Magic Barrier"
+      },
+      {
+        "monster": "Pillar Golem (Lv 80)",
+        "map": "Lost Town: Magic Barrier"
+      },
+      {
+        "monster": "Pillar Golem (Lv 90)",
+        "map": "Lost Town: Magic Barrier"
+      },
+      {
+        "monster": "Pillar Golem (Lv 110)",
+        "map": "Lost Town: Magic Barrier"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Marble Shield.jpg?v=1741034502",
+    "name": "Marble Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 9
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 6
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Marble Shield.jpg?v=1741034502",
+    "name": "Marble Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 9
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Pillar Golem (Megiston 2018) (Lv 140)",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Maton Shield.jpg?v=1741034502",
+    "name": "Maton Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1000
+      },
+      {
+        "stat": "Physical Barrier",
+        "amount": 1000
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1000
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Maton Sword (Lv 133)",
+        "map": "Buried Tower: Entrance"
+      },
+      {
+        "monster": "Maton Sword (Lv 143)",
+        "map": "Buried Tower: Entrance"
+      },
+      {
+        "monster": "Maton Sword (Lv 153)",
+        "map": "Buried Tower: Entrance"
+      },
+      {
+        "monster": "Maton Sword (Lv 163)",
+        "map": "Buried Tower: Entrance"
+      },
+      {
+        "monster": "Maton Sword (Lv 183)",
+        "map": "Buried Tower: Entrance"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Mirror Shield.jpg?v=1741034502",
+    "name": "Mirror Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 5
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Stone Mercenary (Lv 60)",
+        "map": "Zoktzda Ruins : Abnormal Space"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Mischievous Buckler.jpg?v=1741034502",
+    "name": "Mischievous Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 104
+      },
+      {
+        "stat": "ASPD",
+        "amount": 400
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 66
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 6
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sibylares (Very Hard) (Lv 250)",
+        "map": "Phasma Forest: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Moonlight Shield.jpg?v=1741034502",
+    "name": "Moonlight Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 22
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 25
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Moonlight Shield.jpg?v=1741034502",
+    "name": "Moonlight Shield II",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 88
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 25
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1500
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      },
+      {
+        "stat": "Staff only:"
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 10
+      },
+      {
+        "stat": "1-Handed Sword only:"
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Bubble Angel (Lv 184)",
+        "map": "Celesa's Tree Garden"
+      },
+      {
+        "monster": "Bubble Angel (Lv 180)",
+        "map": "Celesa's Tree Garden"
+      },
+      {
+        "monster": "Roar (Lv 181)",
+        "map": "Celesa's Tree Garden"
+      },
+      {
+        "monster": "Roar (Lv 183)",
+        "map": "Celesa's Tree Garden"
+      },
+      {
+        "monster": "Sumari (Lv 182)",
+        "map": "Celesa's Tree Garden"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Ooze Shield.jpg?v=1741034502",
+    "name": "Ooze Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 4
+      },
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 23
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ooze (Lv 52)",
+        "map": "Lutaros Cavern: Deepest Part"
+      },
+      {
+        "monster": "Ooze (Lv 42)",
+        "map": "Lutaros Cavern: Deepest Part"
+      },
+      {
+        "monster": "Ooze (Lv 62)",
+        "map": "Lutaros Cavern: Deepest Part"
+      },
+      {
+        "monster": "Ooze (Lv 72)",
+        "map": "Lutaros Cavern: Deepest Part"
+      },
+      {
+        "monster": "Ooze (Lv 92)",
+        "map": "Lutaros Cavern: Deepest Part"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Ooze Shield.jpg?v=1741034502",
+    "name": "Ooze Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 4
+      },
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 2
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 23
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Ooze Shield.jpg?v=1741034502",
+    "name": "Ooze Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 4
+      },
+      {
+        "stat": "Natural HP Regen %",
+        "amount": 2
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 4
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 23
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ooze (Megiston 2016) (Lv 100)",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Peismataris.jpg?v=1741034502",
+    "name": "Peismataris",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 90
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 15
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tMysterious Exchange (P. Avatar 2022)",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Peismataris.jpg?v=1741034502",
+    "name": "Peismataris",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 15
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tMysterious Exchange (P. Avatar 2023)",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Phalanx (Shield).jpg?v=1741034502",
+    "name": "Phalanx (Shield)",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 20
+      },
+      {
+        "stat": "Physical Barrier",
+        "amount": 1500
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1500
+      },
+      {
+        "stat": "Barrier Cooldown %",
+        "amount": 25
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Porcupine Quills Shield.jpg?v=1741034502",
+    "name": "Porcupine Quills Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 3
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 2
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": -25
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Tuscog (Lv 159)",
+        "map": "Eryldan Street: Near the Forest of Ein"
+      },
+      {
+        "monster": "Tuscog (Lv 169)",
+        "map": "Eryldan Street: Near the Forest of Ein"
+      },
+      {
+        "monster": "Tuscog (Lv 179)",
+        "map": "Eryldan Street: Near the Forest of Ein"
+      },
+      {
+        "monster": "Tuscog (Lv 189)",
+        "map": "Eryldan Street: Near the Forest of Ein"
+      },
+      {
+        "monster": "Tuscog (Lv 209)",
+        "map": "Eryldan Street: Near the Forest of Ein"
+      },
+      {
+        "monster": "Tuscog (Megiston 2021) (Lv 200)",
+        "map": "Event"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Porcupine Quills Shield.jpg?v=1741034502",
+    "name": "Porcupine Quills Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 1
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 1
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": -25
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Profound Shield.jpg?v=1741034502",
+    "name": "Profound Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 92
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 14
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 18
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Trast (Lv 238)",
+        "map": "Pipeline Corridor"
+      },
+      {
+        "monster": "Trast (Lv 240)",
+        "map": "Pipeline Corridor"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Profound Shield.jpg?v=1741034502",
+    "name": "Profound Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 92
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 15
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Red Steel Buckler.jpg?v=1741034502",
+    "name": "Red Steel Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "Dodge",
+        "amount": 50
+      },
+      {
+        "stat": "ASPD",
+        "amount": 300
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Red Steel Box",
+        "map": "-"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Relic Shield.jpg?v=1741034502",
+    "name": "Relic Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 3
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 1
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 22
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ruin Golem (Lv 45)",
+        "map": "Zoktzda ruins : Reversed Hall"
+      },
+      {
+        "monster": "Ruin Golem (Lv 35)",
+        "map": "Zoktzda ruins : Reversed Hall"
+      },
+      {
+        "monster": "Ruin Golem (Lv 55)",
+        "map": "Zoktzda ruins : Reversed Hall"
+      },
+      {
+        "monster": "Ruin Golem (Lv 65)",
+        "map": "Zoktzda ruins : Reversed Hall"
+      },
+      {
+        "monster": "Ruin Golem (Lv 85)",
+        "map": "Zoktzda ruins : Reversed Hall"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Relief Shield.jpg?v=1741034502",
+    "name": "Relief Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 6
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 300
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 9
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Demon's Gate (Lv 60)",
+        "map": "Saham Crater"
+      },
+      {
+        "monster": "Demon's Gate (Lv 50)",
+        "map": "Saham Crater"
+      },
+      {
+        "monster": "Demon's Gate (Lv 70)",
+        "map": "Saham Crater"
+      },
+      {
+        "monster": "Demon's Gate (Lv 80)",
+        "map": "Saham Crater"
+      },
+      {
+        "monster": "Demon's Gate (Lv 100)",
+        "map": "Saham Crater"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Relief Shield.jpg?v=1741034502",
+    "name": "Relief Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 6
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 9
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Reptilian Shield.jpg?v=1741034502",
+    "name": "Reptilian Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 57
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 2000
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Obsidian Lizard (Lv 177)",
+        "map": "Noisy Woodland"
+      },
+      {
+        "monster": "Obsidian Lizard (Lv 180)",
+        "map": "Noisy Woodland"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Reptilian Shield.jpg?v=1741034502",
+    "name": "Reptilian Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 57
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1500
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Rock Dragon Heavy Shield.jpg?v=1741034502",
+    "name": "Rock Dragon Heavy Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 152
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 30
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 24
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 32
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ferzen the Rock Dragon (Lv 211)",
+        "map": "Guardian Forest: Giant Tree"
+      },
+      {
+        "monster": "Ferzen the Rock Dragon (Lv 221)",
+        "map": "Guardian Forest: Giant Tree"
+      },
+      {
+        "monster": "Ferzen the Rock Dragon (Lv 231)",
+        "map": "Guardian Forest: Giant Tree"
+      },
+      {
+        "monster": "Ferzen the Rock Dragon (Lv 251)",
+        "map": "Guardian Forest: Giant Tree"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Rock Dragon Heavy Shield.jpg?v=1741034502",
+    "name": "Rock Dragon Heavy Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 152
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 4
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 24
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 32
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 40
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Sapphire Shield.jpg?v=1741034502",
+    "name": "Sapphire Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 28
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Barrier",
+        "amount": 1000
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sapphire Roga (Lv 171)",
+        "map": "Avant Plastida: Deepest Area"
+      },
+      {
+        "monster": "Sapphire Roga (Lv 181)",
+        "map": "Avant Plastida: Deepest Area"
+      },
+      {
+        "monster": "Sapphire Roga (Lv 191)",
+        "map": "Avant Plastida: Deepest Area"
+      },
+      {
+        "monster": "Sapphire Roga (Lv 201)",
+        "map": "Avant Plastida: Deepest Area"
+      },
+      {
+        "monster": "Sapphire Roga (Lv 221)",
+        "map": "Avant Plastida: Deepest Area"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Sapphire Shield.jpg?v=1741034502",
+    "name": "Sapphire Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 28
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 1
+      },
+      {
+        "stat": "Physical Barrier",
+        "amount": 100
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Scale Shield.jpg?v=1741034502",
+    "name": "Scale Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Scale Shield.jpg?v=1741034502",
+    "name": "Scale Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Planet Head (Green) (Lv 62)",
+        "map": "Gate to Another World: Area 1"
+      },
+      {
+        "monster": "Planet Head (Green) (Lv 64)",
+        "map": "Gate to Another World: Area 2"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Seadevil Shield.jpg?v=1741034502",
+    "name": "Seadevil Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 25
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 25
+      },
+      {
+        "stat": "Reduce Dmg (Meteor) %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Adaro (Lv 160)",
+        "map": "Underwater Ruins: Deepest"
+      },
+      {
+        "monster": "Adaro (Lv 170)",
+        "map": "Underwater Ruins: Deepest"
+      },
+      {
+        "monster": "Adaro (Lv 180)",
+        "map": "Underwater Ruins: Deepest"
+      },
+      {
+        "monster": "Adaro (Lv 190)",
+        "map": "Underwater Ruins: Deepest"
+      },
+      {
+        "monster": "Adaro (Lv 210)",
+        "map": "Underwater Ruins: Deepest"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Seadevil Shield.jpg?v=1741034502",
+    "name": "Seadevil Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 50
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 50
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Meteor) %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Adaro (High Difficulty) (Lv 200)",
+        "map": "Underwater Ruins: Deepest"
+      },
+      {
+        "monster": "Adaro (High Difficulty) (Lv 210)",
+        "map": "Underwater Ruins: Deepest"
+      },
+      {
+        "monster": "Adaro (High Difficulty) (Lv 220)",
+        "map": "Underwater Ruins: Deepest"
+      },
+      {
+        "monster": "Adaro (High Difficulty) (Lv 230)",
+        "map": "Underwater Ruins: Deepest"
+      },
+      {
+        "monster": "Adaro (High Difficulty) (Lv 250)",
+        "map": "Underwater Ruins: Deepest"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Seashell Shield.jpg?v=1741034502",
+    "name": "Seashell Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 3000
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 20
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Paguro (Lv 172)",
+        "map": "Underwater Canyon: Area 1"
+      },
+      {
+        "monster": "Paguro (Lv 173)",
+        "map": "Underwater Canyon: Area 2"
+      },
+      {
+        "monster": "Paguro (Lv 174)",
+        "map": "Underwater Canyon: Area 3"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Shampy Doll.jpg?v=1741034502",
+    "name": "Shampy Doll",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1500
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 10
+      },
+      {
+        "stat": "Barrier Cooldown %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Shampy (Lv 135)",
+        "map": "Turnus Mine: Hall"
+      },
+      {
+        "monster": "Shampy (Lv 145)",
+        "map": "Turnus Mine: Hall"
+      },
+      {
+        "monster": "Shampy (Lv 155)",
+        "map": "Turnus Mine: Hall"
+      },
+      {
+        "monster": "Shampy (Lv 165)",
+        "map": "Turnus Mine: Hall"
+      },
+      {
+        "monster": "Shampy (Lv 185)",
+        "map": "Turnus Mine: Hall"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Shampy Doll.jpg?v=1741034502",
+    "name": "Shampy Doll",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 1000
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      },
+      {
+        "stat": "Barrier Cooldown %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Shell Buckler.jpg?v=1741034502",
+    "name": "Shell Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 9
+      },
+      {
+        "stat": "VIT %",
+        "amount": 3
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 7
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Shell Buckler.jpg?v=1741034502",
+    "name": "Shell Buckler",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 9
+      },
+      {
+        "stat": "VIT %",
+        "amount": 1
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 8
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 7
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Chandler (Lv 67)",
+        "map": "Calle mort"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Shell Shield.jpg?v=1741034502",
+    "name": "Shell Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 2
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 24
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Tortuga (Lv 40)",
+        "map": "Icule Lake"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Silver Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 100
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 100000
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 25
+      },
+      {
+        "stat": "Revive Time %",
+        "amount": -25
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Snow Bear Shield.jpg?v=1741034502",
+    "name": "Snow Bear Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 40
+      },
+      {
+        "stat": "Water resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 40
+      },
+      {
+        "stat": "Reduce Dmg (Charge) %",
+        "amount": 20
+      },
+      {
+        "stat": "Staff only:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Snow Bear Box",
+        "map": "Snowball Mini Game Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Spike Shield.jpg?v=1741034502",
+    "name": "Spike Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 18
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 35
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 10
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Reflect %",
+        "amount": 10
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Spike Shield.jpg?v=1741034502",
+    "name": "Spike Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 18
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 35
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 10
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Reflect %",
+        "amount": 10
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Demi Ork (Lv 98)",
+        "map": "Sykea Deep Valley"
+      },
+      {
+        "monster": "Demi Ork (Lv 100)",
+        "map": "Sykea Deep Valley"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Spirit Shield Navida.jpg?v=1741034502",
+    "name": "Spirit Shield Navida",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Event only:"
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 15
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Sugar Cookie.jpg?v=1741034502",
+    "name": "Sugar Cookie",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 5
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": 25
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 45
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Swirly Whirly Shield.jpg?v=1741034502",
+    "name": "Swirly Whirly Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 50
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Liqueur Potum (Lv 123)",
+        "map": "Creme Cliff (Valentine's Day Event)"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "name": "Turquoise Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 116
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 21
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 40
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1500
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Vulcan Shield.jpg?v=1741034502",
+    "name": "Vulcan Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 11
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 6
+      },
+      {
+        "stat": "ASPD",
+        "amount": 250
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 35
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Ifrid (Lv 112)",
+        "map": "Blazing Graben: Deepest Part"
+      },
+      {
+        "monster": "Ifrid (Lv 102)",
+        "map": "Blazing Graben: Deepest Part"
+      },
+      {
+        "monster": "Ifrid (Lv 122)",
+        "map": "Blazing Graben: Deepest Part"
+      },
+      {
+        "monster": "Ifrid (Lv 132)",
+        "map": "Blazing Graben: Deepest Part"
+      },
+      {
+        "monster": "Ifrid (Lv 152)",
+        "map": "Blazing Graben: Deepest Part"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Vulcan Shield.jpg?v=1741034502",
+    "name": "Vulcan Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 11
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 16
+      },
+      {
+        "stat": "ASPD",
+        "amount": 250
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 8
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 35
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Watermelon Shield.jpg?v=1741034502",
+    "name": "Watermelon Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 90
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 50
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 40
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 3000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 35
+      },
+      {
+        "stat": "ATK %",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception (2nd Part)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 70
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 2000
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception (2nd Part)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 70
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 2000
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception (2nd Part)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 70
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 40
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception (2nd Part)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 70
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 4000
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 15
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception (2nd Part)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 54
+      },
+      {
+        "stat": "ATK %",
+        "amount": 2
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 20
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 1
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception: 2nd Part (2023)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 2500
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception: 2nd Part (2023)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 2500
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": 5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception: 2nd Part (2023)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 60
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 20
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception: 2nd Part (2023)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
+    "name": "Windgrace Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 5000
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 30
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 20
+      },
+      {
+        "stat": "Reduce Dmg (Player Epicenter) %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tHATSUNE MIKU's Collab Event Reception: 2nd Part (2023)",
+        "map": "HATSUNE MIKU Collab Venue"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Zahhak Shield.jpg?v=1741034502",
+    "name": "Zahhak Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 6
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 24
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 24
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 6
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Zahhak Machina (Lv 120)",
+        "map": "Lufenas Mansion: Hall"
+      },
+      {
+        "monster": "Zahhak Machina (Lv 130)",
+        "map": "Lufenas Mansion: Hall"
+      },
+      {
+        "monster": "Zahhak Machina (Lv 140)",
+        "map": "Lufenas Mansion: Hall"
+      },
+      {
+        "monster": "Zahhak Machina (Lv 150)",
+        "map": "Lufenas Mansion: Hall"
+      },
+      {
+        "monster": "Zahhak Machina (Lv 170)",
+        "map": "Lufenas Mansion: Hall"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Zahhak Shield.jpg?v=1741034502",
+    "name": "Zahhak Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 24
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 24
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 2
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 1000
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Zahhak Shield.jpg?v=1741034502",
+    "name": "Zahhak Shield",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 30
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 3
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 26
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 26
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 9
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 500
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Zahhak Machina (Megiston 2019) (Lv 165)",
+        "map": "A\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t83\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tC"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/17-Zoe's Magic Book.jpg?v=1741034502",
+    "name": "Zoe's Magic Book",
+    "type": "Shield",
+    "stats": [
+      {
+        "stat": "MaxHP %",
+        "amount": -20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 100
+      },
+      {
+        "stat": "MATK %",
+        "amount": 1
+      },
+      {
+        "stat": "CSPD",
+        "amount": 100
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 100
+      },
+      {
+        "stat": "MATK DOWN (STR %)",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Zoe (Lv 100)",
+        "map": "Halloween Mansion Basement"
+      },
+      {
+        "monster": "Zoe (Lv 125)",
+        "map": "Halloween Mansion Basement"
+      },
+      {
+        "monster": "Zoe (Lv 150)",
+        "map": "Halloween Mansion Basement"
+      }
+    ]
+  }
+]
