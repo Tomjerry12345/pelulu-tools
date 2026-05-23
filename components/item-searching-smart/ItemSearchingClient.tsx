@@ -728,7 +728,7 @@ export default function ItemSearchingClient({
                 <div key={ci} className="col-span-full">
                   <div className="flex items-center gap-2 text-xs font-semibold text-indigo-300 uppercase tracking-wider mb-3">
                     <ChainIcon />
-                    {chains.length > 1
+                    {chains.length > 0
                       ? `Upgrade Xtall: ${chain[chain.length - 1]?.name ?? ""}`
                       : "Upgrade Xtall"}
                   </div>
