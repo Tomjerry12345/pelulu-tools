@@ -32,7 +32,7 @@ export default function EquipCard({ item }: Props) {
       {/* Head */}
       <div className="flex items-start gap-3 p-3">
         {/* Icon */}
-        <div className="flex-shrink-0 w-20 h-20 rounded-lg bg-amber-900/20 border border-amber-700/30 flex items-center justify-center overflow-hidden">
+        <div className="shrink-0 w-20 h-20 rounded-lg bg-amber-900/20 border border-amber-700/30 flex items-center justify-center overflow-hidden">
           {item.imageUrl ? (
             <Image
               src={item.imageUrl}
@@ -195,7 +195,7 @@ export default function EquipCard({ item }: Props) {
 function ChevronIcon({ expanded }: { expanded: boolean }) {
   return (
     <svg
-      className={`flex-shrink-0 mt-0.5 text-gray-500 transition-transform duration-200 ${
+      className={`shrink-0 mt-0.5 text-gray-500 transition-transform duration-200 ${
         expanded ? "rotate-180" : "rotate-0"
       }`}
       width="16"
