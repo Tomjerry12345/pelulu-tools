@@ -4490,5 +4490,16 @@
         "map": "Underground Ruins"
       }
     ]
+  },
+  {
+    "name": "Wainhorn",
+    "type": "Normal Crysta",
+    "stats": [
+      { "stat": "Critical Rate", "amount": 10 },
+      { "stat": "Ailment Resistance", "amount": 6 },
+      { "stat": "Motion Speed", "amount": 2 },
+      { "stat": "MaxHP", "amount": -20 }
+    ],
+    "sources": []
   }
 ]

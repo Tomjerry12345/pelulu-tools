@@ -13166,5 +13166,25 @@
         "map": "Saham Underground Cave - Deepest Part"
       }
     ]
+  },
+  {
+    "imageUrl": null,
+    "name": "Rainbow Arc Staff",
+    "type": "Staff",
+    "stats": [
+      { "stat": "Base ATK", "amount": 7 },
+      { "stat": "Base Stability", "amount": 77 },
+      { "stat": "Light Element", "amount": "" },
+      { "stat": "Magic Pierce", "amount": 77 },
+      { "stat": "Motion Speed", "amount": -7 },
+      { "stat": "Ailment Resistance", "amount": 30 },
+      { "stat": "Fire Resistance", "amount": 30 },
+      { "stat": "Water Resistance", "amount": 30 },
+      { "stat": "Wind Resistance", "amount": 30 },
+      { "stat": "Earth Resistance", "amount": 30 },
+      { "stat": "Light Resistance", "amount": 30 },
+      { "stat": "Dark Resistance", "amount": 30 }
+    ],
+    "sources": []
   }
 ]

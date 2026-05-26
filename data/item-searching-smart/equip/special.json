@@ -5999,5 +5999,31 @@
         "map": "Hanami Venue: Summit"
       }
     ]
+  },
+  {
+    "imageUrl": null,
+    "name": "Iris Talisman (ATK)",
+    "type": "Special Ring",
+    "stats": [
+      { "stat": "Base DEF", "amount": 0 },
+      { "stat": "MaxMP", "amount": 600 },
+      { "stat": "ATK", "amount": 3 },
+      { "stat": "MATK", "amount": 3 },
+      { "stat": "Accuracy", "amount": 90 }
+    ],
+    "sources": []
+  },
+  {
+    "imageUrl": null,
+    "name": "Iris Talisman (DEF)",
+    "type": "Special Ring",
+    "stats": [
+      { "stat": "Base DEF", "amount": 0 },
+      { "stat": "MaxMP", "amount": 600 },
+      { "stat": "Physical Resistance", "amount": 20 },
+      { "stat": "Magic Resistance", "amount": 20 },
+      { "stat": "Aggro", "amount": -40 }
+    ],
+    "sources": []
   }
 ]

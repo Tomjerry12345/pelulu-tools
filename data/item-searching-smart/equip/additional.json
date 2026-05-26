@@ -33949,5 +33949,18 @@
         "map": "Sofya City: Blacksmith"
       }
     ]
+  },
+  {
+    "imageUrl": null,
+    "name": "Double Rainbow",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 1 },
+      { "stat": "MaxHP", "amount": 777 },
+      { "stat": "Critical Rate", "amount": 7 },
+      { "stat": "Critical Rate", "amount": 77 },
+      { "stat": "Tumble Unavailable", "amount": "1" }
+    ],
+    "sources": []
   }
 ]
