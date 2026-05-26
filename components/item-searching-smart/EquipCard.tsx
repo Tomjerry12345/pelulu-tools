@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import type { EquipItem } from "@/lib/item-filtering/types";
 import {
@@ -128,8 +128,8 @@ export default function EquipCard({ item }: Props) {
                   </tr>
                 ))}
                 {groups.map((g, gi) => (
-                  <>
-                    <tr key={`gh-${gi}`}>
+                  <React.Fragment key={`gh-${gi}`}>
+                    <tr>
                       <td
                         colSpan={2}
                         className="py-1.5 text-[10px] font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-900/20 px-2 rounded"
@@ -155,7 +155,7 @@ export default function EquipCard({ item }: Props) {
                         </td>
                       </tr>
                     ))}
-                  </>
+                  </React.Fragment>
                 ))}
               </tbody>
             </table>

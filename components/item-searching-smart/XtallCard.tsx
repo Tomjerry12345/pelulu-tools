@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import React, { useState } from "react";
 import type { XtallItem } from "@/lib/item-filtering/types";
 import {
   typeClass,
@@ -179,8 +179,8 @@ export default function XtallCard({ item }: Props) {
                   </tr>
                 ))}
                 {groups.map((g, gi) => (
-                  <>
-                    <tr key={`gh-${gi}`}>
+                  <React.Fragment key={`g-${gi}`}>
+                    <tr>
                       <td
                         colSpan={2}
                         className="py-1.5 text-[10px] font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-900/20 px-2 rounded"
@@ -206,7 +206,7 @@ export default function XtallCard({ item }: Props) {
                         </td>
                       </tr>
                     ))}
-                  </>
+                  </React.Fragment>
                 ))}
               </tbody>
             </table>
