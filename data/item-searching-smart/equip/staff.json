@@ -13186,5 +13186,46 @@
       { "stat": "Dark Resistance", "amount": 30 }
     ],
     "sources": []
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/fYwm5WnS/Lucia-s-Cane.jpg",
+    "name": "Lucia's Cane",
+    "type": "Staff",
+    "stats": [
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "% stronger against Light",
+        "amount": 15
+      },
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "INT %",
+        "amount": 12
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 1000
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 60
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

@@ -12141,5 +12141,49 @@
         "amount": 70
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/JFxtWqWm/Sven-s-Bow.jpg",
+    "name": "Sven's Bow",
+    "type": "Bow",
+    "stats": [
+      {
+        "stat": "Wind Element",
+        "amount": 1
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1200
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 30
+      },
+      {
+        "stat": "Absolute Dodge %",
+        "amount": 20
+      },
+      {
+        "stat": "With Arrow: "
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1200
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

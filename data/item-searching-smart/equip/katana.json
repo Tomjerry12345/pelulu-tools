@@ -11376,5 +11376,46 @@
         "map": "Sofya City: Blacksmith"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/7d27JPpQ/Luke-s-Wooden-Sword.jpg",
+    "name": "Luke's Wooden Sword",
+    "type": "Katana",
+    "stats": [
+      {
+        "stat": "% stronger against Neutral",
+        "amount": 35
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 6
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 6
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 60
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 10
+      },
+      {
+        "stat": "ATK UP (AGI %)",
+        "amount": 250
+      },
+      {
+        "stat": "Reduce Dmg (Charge) %",
+        "amount": -100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

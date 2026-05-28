@@ -14090,5 +14090,49 @@
         "map": "A\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t67\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tC"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/JWgFqGTt/Historia.jpg",
+    "name": "Historia",
+    "type": "1 Handed Sword",
+    "stats": [
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 70
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1400
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 35
+      },
+      {
+        "stat": "With Heavy Armor: "
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 7
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 70
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

@@ -3157,5 +3157,168 @@
         "map": "Yorl Highlands"
       }
     ]
+  },
+  {
+    "name": "Arnold",
+    "type": "Armor Crysta",
+    "stats": [
+      {
+        "stat": "ATK %",
+        "amount": 5
+      },
+      {
+        "stat": "MATK %",
+        "amount": 5
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 15
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 5000
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 2
+      },
+      {
+        "stat": "With Two-Handed Swords:"
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ],
+    "usedFor": {
+      "upgradeInto": ["Arnold II"]
+    }
+  },
+  {
+    "name": "Arnold II",
+    "type": "Armor Crysta",
+    "stats": [
+      {
+        "stat": "ATK %",
+        "amount": 6
+      },
+      {
+        "stat": "MATK %",
+        "amount": 6
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 6
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 15
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 6000
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 2
+      },
+      {
+        "stat": "With Two-Handed Swords:"
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ],
+    "usedFor": {
+      "upgradeInto": ["Crashing Lightning"],
+      "upgradeFor": ["Arnold"]
+    }
+  },
+  {
+    "name": "Crashing Lightning",
+    "type": "Armor Crysta",
+    "stats": [
+      {
+        "stat": "ATK %",
+        "amount": 7
+      },
+      {
+        "stat": "MATK %",
+        "amount": 7
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 7
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 15
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 7000
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 2
+      },
+      {
+        "stat": "With Two-Handed Swords:"
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Arnold II"]
+    }
   }
 ]

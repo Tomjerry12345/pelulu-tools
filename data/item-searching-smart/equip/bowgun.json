@@ -12617,5 +12617,46 @@
         "map": "Saham Underground Cave: B3"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Z12w2r4v/Sitri-s-Water-Gun.jpg",
+    "name": "Sitri's Water Gun",
+    "type": "Bowgun",
+    "stats": [
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 100
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1100
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 70
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Item Cooldown",
+        "amount": -1.0
+      },
+      {
+        "stat": "Invincible Aid (sec)",
+        "amount": 2
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

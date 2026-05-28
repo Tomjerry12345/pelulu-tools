@@ -12845,5 +12845,46 @@
         "map": "Land Of Chaos"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/B2pnrYWN/Killiam-s-Fists.jpg",
+    "name": "Killiam's Fists",
+    "type": "Knuckles",
+    "stats": [
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "% stronger against Light",
+        "amount": 15
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "AGI %",
+        "amount": 12
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 100
+      },
+      {
+        "stat": "ATK UP (STR %)",
+        "amount": 100
+      },
+      {
+        "stat": "MaxMP",
+        "amount": -410
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

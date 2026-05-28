@@ -12448,5 +12448,50 @@
         "map": "Sofya City: Blacksmith"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/B2MxbkFc/Purgatorial-Sword.jpg",
+    "name": "Purgatorial Sword",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "% stronger against Earth",
+        "amount": 40
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 75
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 50
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 50
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

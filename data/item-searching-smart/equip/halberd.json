@@ -12523,5 +12523,49 @@
         "map": "Sofya City: Blacksmith"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/WWRxHnjB/Hail-s-Tusk.jpg",
+    "name": "Hail's Tusk",
+    "type": "Halberd",
+    "stats": [
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "% stronger against Fire",
+        "amount": 20
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 50
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      },
+      {
+        "stat": "With Heavy Armor: "
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

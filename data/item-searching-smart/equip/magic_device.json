@@ -12351,5 +12351,54 @@
         "map": "Aulada Ancient Tower"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/7q4SkgX/Aspiration-Manifest.jpg",
+    "name": "Aspiration Manifest",
+    "type": "Magic Device",
+    "stats": [
+      {
+        "stat": "Mana Element",
+        "amount": 1
+      },
+      {
+        "stat": "% stronger against Neutral",
+        "amount": 35
+      },
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 100
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 10
+      },
+      {
+        "stat": "Attack MP Recovery %",
+        "amount": -100
+      },
+      {
+        "stat": "DEF %",
+        "amount": -100
+      },
+      {
+        "stat": "MDEF %",
+        "amount": -100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]

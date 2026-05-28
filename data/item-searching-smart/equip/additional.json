@@ -33962,5 +33962,34 @@
       { "stat": "Tumble Unavailable", "amount": "1" }
     ],
     "sources": []
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/5gKTqYpL/Killiam-s-Head.jpg",
+    "name": "Killiam's Head",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 6000
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 20
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]
