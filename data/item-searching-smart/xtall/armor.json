@@ -957,7 +957,7 @@
     ],
     "usedFor": {
       "upgradeFor": ["Dreamy Scarlet Sakura"],
-      "upgradeInto": ["Squirinja"]
+      "upgradeInto": ["Squirinja", "Black Peach Ninja"]
     }
   },
   {
@@ -1545,7 +1545,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Gopherga"]
+      "upgradeInto": ["Gopherga"]
     }
   },
   {
@@ -1893,7 +1893,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Yuveria"]
+      "upgradeFor": ["Yuveria"]
     }
   },
   {
