@@ -122,6 +122,9 @@ export default function ItemSearchingClient({
   const [sort, setSort] = useState<SortKey>("name");
   const [renderOffset, setRenderOffset] = useState(CHUNK_SIZE);
 
+  const [showXtallSub, setShowXtallSub] = useState(true);
+  const [showEquipSub, setShowEquipSub] = useState(true);
+
   const sentinelRef = useRef<HTMLDivElement>(null);
   const searchDebounce = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -620,61 +623,119 @@ export default function ItemSearchingClient({
 
           {/* Tier 2 — Xtall sub: pakai filteredCounts */}
           {activeMode === "xtall" && (
-            <div className="flex flex-wrap items-center gap-2 pl-2 border-l-2 border-violet-700/40">
-              <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider mr-1">
-                Type:
-              </span>
-              <ChipButton
-                label="All"
-                count={filteredCounts.xtall}
-                active={activeXtall === "all"}
-                variant="sub-all"
-                onClick={() => handleSetXtall("all")}
-              />
-              {(
-                [
-                  ["Normal Crysta", "normal", "Normal"],
-                  ["Weapon Crysta", "weapon", "Weapon"],
-                  ["Armor Crysta", "armor", "Armor"],
-                  ["Additional Crysta", "additional", "Additional"],
-                  ["Special Crysta", "special", "Special"],
-                ] as [XtallSubType, string, string][]
-              ).map(([t, cls, label]) => (
-                <ChipButton
-                  key={t}
-                  label={label}
-                  count={filteredCounts.xtallSub[t] ?? 0}
-                  active={activeXtall === t}
-                  variant={`sub-${cls}`}
-                  onClick={() => handleSetXtall(t)}
-                />
-              ))}
+            <div>
+              <button
+                type="button"
+                onClick={() => setShowXtallSub((v) => !v)}
+                className="flex items-center gap-2 text-xs font-semibold text-violet-400 uppercase tracking-wider mb-1 cursor-pointer"
+              >
+                <span>Xtall filter</span>
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  style={{
+                    transform: showXtallSub ? "rotate(180deg)" : "rotate(0deg)",
+                    transition: "transform 0.2s",
+                  }}
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div
+                style={{
+                  overflow: "hidden",
+                  maxHeight: showXtallSub ? "80px" : "0px",
+                  opacity: showXtallSub ? 1 : 0,
+                  transition: "max-height 0.25s ease, opacity 0.2s ease",
+                }}
+              >
+                <div className="flex flex-wrap items-center gap-2 pl-2 border-l-2 border-violet-700/40">
+                  <ChipButtonInline
+                    label="All"
+                    count={filteredCounts.xtall}
+                    active={activeXtall === "all"}
+                    variant="sub-all"
+                    onClick={() => handleSetXtall("all")}
+                  />
+                  {(
+                    [
+                      ["Normal Crysta", "normal", "Normal"],
+                      ["Weapon Crysta", "weapon", "Weapon"],
+                      ["Armor Crysta", "armor", "Armor"],
+                      ["Additional Crysta", "additional", "Additional"],
+                      ["Special Crysta", "special", "Special"],
+                    ] as [XtallSubType, string, string][]
+                  ).map(([t, cls, label]) => (
+                    <ChipButtonInline
+                      key={t}
+                      label={label}
+                      count={filteredCounts.xtallSub[t] ?? 0}
+                      active={activeXtall === t}
+                      variant={`sub-${cls}`}
+                      onClick={() => handleSetXtall(t)}
+                    />
+                  ))}
+                </div>
+              </div>
             </div>
           )}
 
           {/* Tier 2 — Equip sub: pakai filteredCounts */}
           {activeMode === "equip" && (
-            <div className="flex flex-wrap items-center gap-2 pl-2 border-l-2 border-amber-700/40">
-              <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider mr-1">
-                Slot:
-              </span>
-              <ChipButton
-                label="All"
-                count={filteredCounts.equip}
-                active={activeEquip === "all"}
-                variant="sub-equip"
-                onClick={() => handleSetEquip("all")}
-              />
-              {EQUIP_TYPES.map((t) => (
-                <ChipButton
-                  key={t}
-                  label={EQUIP_LABELS[t] ?? t}
-                  count={filteredCounts.equipSub[t] ?? 0}
-                  active={activeEquip === t}
-                  variant="sub-equip"
-                  onClick={() => handleSetEquip(t as EquipSubType)}
-                />
-              ))}
+            <div>
+              <button
+                type="button"
+                onClick={() => setShowEquipSub((v) => !v)}
+                className="flex items-center gap-2 text-xs font-semibold text-amber-400 uppercase tracking-wider mb-1 cursor-pointer"
+              >
+                <span>Equip filter</span>
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  style={{
+                    transform: showEquipSub ? "rotate(180deg)" : "rotate(0deg)",
+                    transition: "transform 0.2s",
+                  }}
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div
+                style={{
+                  overflow: "hidden",
+                  maxHeight: showEquipSub ? "200px" : "0px",
+                  opacity: showEquipSub ? 1 : 0,
+                  transition: "max-height 0.25s ease, opacity 0.2s ease",
+                }}
+              >
+                <div className="flex flex-wrap items-center gap-2 pl-2 border-l-2 border-amber-700/40">
+                  <ChipButtonInline
+                    label="All"
+                    count={filteredCounts.equip}
+                    active={activeEquip === "all"}
+                    variant="sub-equip"
+                    onClick={() => handleSetEquip("all")}
+                  />
+                  {EQUIP_TYPES.map((t) => (
+                    <ChipButtonInline
+                      key={t}
+                      label={EQUIP_LABELS[t] ?? t}
+                      count={filteredCounts.equipSub[t] ?? 0}
+                      active={activeEquip === t}
+                      variant="sub-equip"
+                      onClick={() => handleSetEquip(t as EquipSubType)}
+                    />
+                  ))}
+                </div>
+              </div>
             </div>
           )}
         </div>
@@ -834,6 +895,35 @@ export default function ItemSearchingClient({
 // ─── Sub-components ────────────────────────────────────────────────────────
 
 function ChipButton({
+  label,
+  count,
+  active,
+  variant,
+  onClick,
+}: {
+  label: string;
+  count: number;
+  active: boolean;
+  variant: string;
+  onClick: () => void;
+}) {
+  const styles = CHIP_VARIANTS[variant] ?? CHIP_VARIANTS["all"];
+  return (
+    <button
+      className={`flex flex-col sm:flex-row sm:items-center items-center gap-1 sm:gap-1.5 px-3 py-1.5 rounded-xl sm:rounded-full text-xs font-medium transition-all duration-150 cursor-pointer ${active ? styles.active : styles.base}`}
+      onClick={onClick}
+    >
+      {label}
+      <span
+        className={`inline-flex items-center justify-center rounded-full px-1.5 py-0.5 text-[10px] font-semibold min-w-5 ${active ? "bg-white/20 text-white" : "bg-white/10 text-gray-400"}`}
+      >
+        {count}
+      </span>
+    </button>
+  );
+}
+
+function ChipButtonInline({
   label,
   count,
   active,
