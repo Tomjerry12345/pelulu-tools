@@ -647,38 +647,41 @@ export default function ItemSearchingClient({
               </button>
               <div
                 style={{
-                  overflow: "hidden",
-                  maxHeight: showXtallSub ? "80px" : "0px",
+                  display: "grid",
+                  gridTemplateRows: showXtallSub ? "1fr" : "0fr",
                   opacity: showXtallSub ? 1 : 0,
-                  transition: "max-height 0.25s ease, opacity 0.2s ease",
+                  transition:
+                    "grid-template-rows 0.2s ease, opacity 0.15s ease",
                 }}
               >
-                <div className="flex flex-wrap items-center gap-2 pl-2 border-l-2 border-violet-700/40">
-                  <ChipButtonInline
-                    label="All"
-                    count={filteredCounts.xtall}
-                    active={activeXtall === "all"}
-                    variant="sub-all"
-                    onClick={() => handleSetXtall("all")}
-                  />
-                  {(
-                    [
-                      ["Normal Crysta", "normal", "Normal"],
-                      ["Weapon Crysta", "weapon", "Weapon"],
-                      ["Armor Crysta", "armor", "Armor"],
-                      ["Additional Crysta", "additional", "Additional"],
-                      ["Special Crysta", "special", "Special"],
-                    ] as [XtallSubType, string, string][]
-                  ).map(([t, cls, label]) => (
+                <div style={{ overflow: "hidden" }}>
+                  <div className="flex flex-wrap items-center gap-2 pl-2 border-l-2 border-violet-700/40">
                     <ChipButtonInline
-                      key={t}
-                      label={label}
-                      count={filteredCounts.xtallSub[t] ?? 0}
-                      active={activeXtall === t}
-                      variant={`sub-${cls}`}
-                      onClick={() => handleSetXtall(t)}
+                      label="All"
+                      count={filteredCounts.xtall}
+                      active={activeXtall === "all"}
+                      variant="sub-all"
+                      onClick={() => handleSetXtall("all")}
                     />
-                  ))}
+                    {(
+                      [
+                        ["Normal Crysta", "normal", "Normal"],
+                        ["Weapon Crysta", "weapon", "Weapon"],
+                        ["Armor Crysta", "armor", "Armor"],
+                        ["Additional Crysta", "additional", "Additional"],
+                        ["Special Crysta", "special", "Special"],
+                      ] as [XtallSubType, string, string][]
+                    ).map(([t, cls, label]) => (
+                      <ChipButtonInline
+                        key={t}
+                        label={label}
+                        count={filteredCounts.xtallSub[t] ?? 0}
+                        active={activeXtall === t}
+                        variant={`sub-${cls}`}
+                        onClick={() => handleSetXtall(t)}
+                      />
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
@@ -710,30 +713,33 @@ export default function ItemSearchingClient({
               </button>
               <div
                 style={{
-                  overflow: "hidden",
-                  maxHeight: showEquipSub ? "200px" : "0px",
+                  display: "grid",
+                  gridTemplateRows: showEquipSub ? "1fr" : "0fr",
                   opacity: showEquipSub ? 1 : 0,
-                  transition: "max-height 0.25s ease, opacity 0.2s ease",
+                  transition:
+                    "grid-template-rows 0.2s ease, opacity 0.15s ease",
                 }}
               >
-                <div className="flex flex-wrap items-center gap-2 pl-2 border-l-2 border-amber-700/40">
-                  <ChipButtonInline
-                    label="All"
-                    count={filteredCounts.equip}
-                    active={activeEquip === "all"}
-                    variant="sub-equip"
-                    onClick={() => handleSetEquip("all")}
-                  />
-                  {EQUIP_TYPES.map((t) => (
+                <div style={{ overflow: "hidden" }}>
+                  <div className="flex flex-wrap items-center gap-2 pl-2 border-l-2 border-amber-700/40">
                     <ChipButtonInline
-                      key={t}
-                      label={EQUIP_LABELS[t] ?? t}
-                      count={filteredCounts.equipSub[t] ?? 0}
-                      active={activeEquip === t}
+                      label="All"
+                      count={filteredCounts.equip}
+                      active={activeEquip === "all"}
                       variant="sub-equip"
-                      onClick={() => handleSetEquip(t as EquipSubType)}
+                      onClick={() => handleSetEquip("all")}
                     />
-                  ))}
+                    {EQUIP_TYPES.map((t) => (
+                      <ChipButtonInline
+                        key={t}
+                        label={EQUIP_LABELS[t] ?? t}
+                        count={filteredCounts.equipSub[t] ?? 0}
+                        active={activeEquip === t}
+                        variant="sub-equip"
+                        onClick={() => handleSetEquip(t as EquipSubType)}
+                      />
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
