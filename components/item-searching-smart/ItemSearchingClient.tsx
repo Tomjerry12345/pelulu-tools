@@ -621,29 +621,33 @@ export default function ItemSearchingClient({
             />
           </div>
 
-          {/* Tier 2 — Xtall sub: pakai filteredCounts */}
+          {/* Tier 2 — Xtall sub */}
           {activeMode === "xtall" && (
-            <div>
+            <div className="w-full">
               <button
                 type="button"
                 onClick={() => setShowXtallSub((v) => !v)}
-                className="flex items-center gap-2 text-xs font-semibold text-violet-400 uppercase tracking-wider mb-1 cursor-pointer"
+                className="flex items-center w-full text-xs font-semibold text-violet-400 uppercase tracking-wider mb-1 cursor-pointer"
               >
                 <span>Xtall filter</span>
-                <svg
-                  width="12"
-                  height="12"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.5"
-                  style={{
-                    transform: showXtallSub ? "rotate(180deg)" : "rotate(0deg)",
-                    transition: "transform 0.2s",
-                  }}
-                >
-                  <polyline points="6 9 12 15 18 9" />
-                </svg>
+                <span className="ml-auto">
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    style={{
+                      transform: showXtallSub
+                        ? "rotate(180deg)"
+                        : "rotate(0deg)",
+                      transition: "transform 0.2s",
+                    }}
+                  >
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
               </button>
               <div
                 style={{
@@ -687,29 +691,33 @@ export default function ItemSearchingClient({
             </div>
           )}
 
-          {/* Tier 2 — Equip sub: pakai filteredCounts */}
+          {/* Tier 2 — Equip sub */}
           {activeMode === "equip" && (
-            <div>
+            <div className="w-full">
               <button
                 type="button"
                 onClick={() => setShowEquipSub((v) => !v)}
-                className="flex items-center gap-2 text-xs font-semibold text-amber-400 uppercase tracking-wider mb-1 cursor-pointer"
+                className="flex items-center w-full text-xs font-semibold text-amber-400 uppercase tracking-wider mb-1 cursor-pointer"
               >
                 <span>Equip filter</span>
-                <svg
-                  width="12"
-                  height="12"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.5"
-                  style={{
-                    transform: showEquipSub ? "rotate(180deg)" : "rotate(0deg)",
-                    transition: "transform 0.2s",
-                  }}
-                >
-                  <polyline points="6 9 12 15 18 9" />
-                </svg>
+                <span className="ml-auto">
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    style={{
+                      transform: showEquipSub
+                        ? "rotate(180deg)"
+                        : "rotate(0deg)",
+                      transition: "transform 0.2s",
+                    }}
+                  >
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
               </button>
               <div
                 style={{
