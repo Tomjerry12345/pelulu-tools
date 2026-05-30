@@ -33991,5 +33991,30 @@
         "map": "Event: Let This Grieving Soul Retire!"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/CpN7Vz5m/Laughing-Bonehead.jpg",
+    "name": "Laughing Bonehead",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "Critical Rate",
+        "amount": 100
+      },
+      {
+        "stat": "EXP Gain %",
+        "amount": 10
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Arnold (Gift from Toram)",
+        "map": "Event: Let This Grieving Soul Retire!"
+      }
+    ]
   }
 ]
