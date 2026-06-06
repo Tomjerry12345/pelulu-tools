@@ -12308,5 +12308,87 @@
         "map": "Event"
       }
     ]
+  },
+  {
+    "imageUrl": "https://ibb.co.com/0yQ98GnJ",
+    "name": "Vanguard Armor",
+    "type": "Armor",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 400
+      },
+      {
+        "stat": "% stronger against Neutral",
+        "amount": 10
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 14
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 30
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 1100
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 6
+      },
+      {
+        "stat": "Neutral Resistance %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Exchange Event Points",
+        "map": "Event: Go to Adventurer's Peak"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://ibb.co.com/0yQ98GnJ",
+    "name": "Supreme Arm",
+    "type": "Armor",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 116
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 25
+      },
+      {
+        "stat": "ASPD",
+        "amount": 350
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 5
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Exchange Event Points",
+        "map": "Event: Go to Adventurer's Peak"
+      }
+    ]
   }
 ]

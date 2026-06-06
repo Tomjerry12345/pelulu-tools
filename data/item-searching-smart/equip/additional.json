@@ -34016,5 +34016,71 @@
         "map": "Event: Let This Grieving Soul Retire!"
       }
     ]
+  },
+  {
+    "imageUrl": "",
+    "name": "Conqueror's Cape",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "Physical Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Light resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Exchange Event Points",
+        "map": "Event: Go to Adventurer's Peak"
+      }
+    ]
+  },
+  {
+    "imageUrl": "",
+    "name": "Conqueror's Crown",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "STR %",
+        "amount": 11
+      },
+      {
+        "stat": "INT %",
+        "amount": 11
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 11
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 100
+      },
+      {
+        "stat": "Drop Rate %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Exchange Event Points",
+        "map": "Event: Go to Adventurer's Peak"
+      }
+    ]
   }
 ]
