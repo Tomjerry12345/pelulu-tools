@@ -94,13 +94,16 @@ const CHIP_VARIANTS: Record<string, { base: string; active: string }> = {
 };
 
 // ─── Helpers (module-level, never re-created) ─────────────────────────────
+// SESUDAH — lebih loose, cukup word-boundary prefix
 const statMatches = (statName: string, term: string): boolean => {
   const s = statName.toLowerCase();
   const t = term.toLowerCase();
-  if (s === t) return true;
-  if (!s.startsWith(t)) return false;
-  const after = s.slice(t.length);
-  return after === "" || after.startsWith(" ") || after.startsWith("%");
+  // Cari term di posisi manapun, tapi harus di awal kata
+  const idx = s.indexOf(t);
+  if (idx === -1) return false;
+  // Harus dimulai dari awal kata (posisi 0 atau setelah spasi)
+  if (idx > 0 && s[idx - 1] !== " ") return false;
+  return true;
 };
 
 // ─── Types ────────────────────────────────────────────────────────────────
