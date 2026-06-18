@@ -327,6 +327,17 @@ export const mqDataBilingual: MqEntry[] = [
     en: "As The Roots Come to Light",
     xp: 252100000,
   },
+  { id: "Bab 16", en: "Chapter 16", xp: "" },
+  {
+    id: "Pemikiran Freedos",
+    en: "Freedos's Thoughts",
+    xp: 141700000,
+  },
+  {
+    id: "Kekacauan di Lembah",
+    en: "Chaos in the Valley",
+    xp: 293700000,
+  },
 ];
 
 // Build flat key/value arrays (non-chapter entries only)

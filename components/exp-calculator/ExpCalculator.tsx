@@ -10,7 +10,7 @@ import {
 import { mqMaterials } from "../../data/exp-calculator/materials";
 import { getXP, getTotalXP, addXP, formatNumber } from "./calculator";
 
-const LV_CAP = 320;
+const LV_CAP = 325;
 const mqOptions = buildMqOptions();
 
 // ── shared input/select styles ──────────────────────────────
