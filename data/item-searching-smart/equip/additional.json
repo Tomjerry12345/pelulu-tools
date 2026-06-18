@@ -34082,5 +34082,55 @@
         "map": "Event: Go to Adventurer's Peak"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/8tQrsM9/Tassel-Earrings.jpg",
+    "name": "Tassel Earrings",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "Accuracy %",
+        "amount": 15
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Sigzig",
+        "map": "Sollys Plains"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/n817XmM3/Sun-Pendant.jpg",
+    "name": "Sun Pendant",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "% stronger against Earth",
+        "amount": 11
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Earth resistance %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Phezant",
+        "map": "Gubise Valley (Area 1)"
+      }
+    ]
   }
 ]

@@ -908,7 +908,10 @@
         "monster": "Wolkissa (Lv 257)",
         "map": "Weredragon's Throat"
       }
-    ]
+    ],
+    "usedFor": {
+      "upgradeInto": ["Leomino"]
+    }
   },
   {
     "name": "Crysmort",
@@ -2322,6 +2325,40 @@
     "usedFor": {
       "upgradeInto": ["Teertocrit"],
       "crafting": ["[Book of Darkness] 1 pcs/craft"]
+    }
+  },
+  {
+    "name": "Leomino",
+    "type": "Special Crysta",
+    "stats": [
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 8
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 5
+      },
+      {
+        "stat": "With Shield:"
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Leomino (Lv 344)",
+        "map": "Gubise Valley (Area 3)"
+      }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Wolkissa"]
     }
   }
 ]

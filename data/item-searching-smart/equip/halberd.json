@@ -12567,5 +12567,34 @@
         "map": "Event: Let This Grieving Soul Retire!"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/s99ksHHm/Blue-Edge-Spear.jpg",
+    "name": "Blue Edge Spear",
+    "type": "Halberd",
+    "stats": [
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 15
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Serpain",
+        "map": "Gubise Valley (Area 1)"
+      }
+    ]
   }
 ]

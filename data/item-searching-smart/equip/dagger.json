@@ -2658,5 +2658,30 @@
         "map": "Sweet Hades"
       }
     ]
+  },
+  {
+    "imageUrl": "",
+    "name": "Antelope Dagger",
+    "type": "Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 292
+      },
+      {
+        "stat": "% stronger against Earth",
+        "amount": 5
+      },
+      {
+        "stat": "DEF %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Antelope",
+        "map": "Sollys Plains"
+      }
+    ]
   }
 ]

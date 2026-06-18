@@ -742,7 +742,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Irestida"]
+      "upgradeFor": ["Irestida"],
+      "upgradeInto": ["Kipina"]
     }
   },
   {
@@ -4000,7 +4001,7 @@
   },
   {
     "name": "Mortares",
-    "type": "Additional Crysta",
+    "type": "Weapon Crysta",
     "stats": [
       {
         "stat": "DEX %",
@@ -4029,5 +4030,48 @@
         "map": "Izolara Underground Passage : Hidden Passage"
       }
     ]
+  },
+  {
+    "name": "Kipina",
+    "type": "Weapon Crysta",
+    "stats": [
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 8
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -13
+      },
+      {
+        "stat": "MDEF %",
+        "amount": -36
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Kipina (Lv 313)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 323)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 333)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 353)",
+        "map": "Gubise Valley : Depths"
+      }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Vatudo"]
+    }
   }
 ]

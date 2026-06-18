@@ -12400,5 +12400,34 @@
         "map": "Event: Let This Grieving Soul Retire!"
       }
     ]
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/C5nNT0sY/Blazing-Wings.jpg",
+    "name": "Blazing Wings",
+    "type": "Magic Device",
+    "stats": [
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 10
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Magmashroom",
+        "map": "Gubise Valley (Area 1)"
+      }
+    ]
   }
 ]
