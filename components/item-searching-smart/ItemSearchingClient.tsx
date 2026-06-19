@@ -602,6 +602,12 @@ export default function ItemSearchingClient({
                   </code>
                 </div>
                 <div>
+                  <span className="text-gray-500">By location: </span>
+                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                    name location
+                  </code>
+                </div>
+                <div>
                   <span className="text-gray-500">By upgrade: </span>
                   <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
                     type any crysta name to see its upgrade path

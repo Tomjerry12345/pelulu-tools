@@ -6025,5 +6025,27 @@
       { "stat": "Aggro", "amount": -40 }
     ],
     "sources": []
+  },
+  {
+    "imageUrl": null,
+    "name": "Dexterity Talisman VII",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 800
+      },
+      {
+        "stat": "DEX",
+        "amount": 14
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "18/06/2026 00:20"
   }
 ]

@@ -13228,5 +13228,35 @@
       }
     ],
     "date_adding": "28/05/2026 18:40"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/v66Zm2vp/Feather-Staff.jpg",
+    "name": "Feather Staff",
+    "type": "Staff",
+    "stats": [
+      {
+        "stat": "Light Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 20
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "18/06/2026 00:20"
   }
 ]

@@ -12494,5 +12494,55 @@
       }
     ],
     "date_adding": "28/05/2026 17:10"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/4wRLtNVX/Iskra-Blade.jpg",
+    "name": "Iskra Blade",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "STR %",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 150
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Kipina (Lv 313)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 323)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 333)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 353)",
+        "map": "Gubise Valley : Depths"
+      }
+    ],
+    "date_adding": "19/06/2026 17:13"
   }
 ]

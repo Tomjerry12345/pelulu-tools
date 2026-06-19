@@ -34140,7 +34140,7 @@
     "date_adding": "18/06/2026 00:10"
   },
   {
-    "imageUrl": "",
+    "imageUrl": "https://i.ibb.co.com/tp5mvSYp/Fluffy-Ear-Hat.jpg",
     "name": "Fluffy Ear Hat",
     "type": "Additional",
     "stats": [
@@ -34163,8 +34163,8 @@
     ],
     "sources": [
       {
-        "monster": "Phezant",
-        "map": "Gubise Valley (Area 1)"
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
       }
     ],
     "date_adding": "18/06/2026 00:20"

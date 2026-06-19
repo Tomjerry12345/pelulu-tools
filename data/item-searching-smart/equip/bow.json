@@ -12186,5 +12186,35 @@
       }
     ],
     "date_adding": "28/05/2026 17:40"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/bjR82B5x/Onix-Bow.jpg",
+    "name": "Onix Bow",
+    "type": "Bow",
+    "stats": [
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD",
+        "amount": 300
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "18/06/2026 00:20"
   }
 ]

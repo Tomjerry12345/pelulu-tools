@@ -12659,5 +12659,55 @@
       }
     ],
     "date_adding": "28/05/2026 17:50"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/q3DXgh9T/Iskra-Gun.jpg",
+    "name": "Iskra Gun",
+    "type": "Bowgun",
+    "stats": [
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "DEX %",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 75
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Kipina (Lv 313)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 323)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 333)",
+        "map": "Gubise Valley : Depths"
+      },
+      {
+        "monster": "Kipina (Lv 353)",
+        "map": "Gubise Valley : Depths"
+      }
+    ],
+    "date_adding": "19/06/2026 17:13"
   }
 ]
