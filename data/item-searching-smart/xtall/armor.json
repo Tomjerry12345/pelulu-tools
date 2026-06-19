@@ -3210,7 +3210,8 @@
     ],
     "usedFor": {
       "upgradeInto": ["Arnold II"]
-    }
+    },
+    "date_adding": "28/05/2026 19:00"
   },
   {
     "name": "Arnold II",
@@ -3265,7 +3266,8 @@
     "usedFor": {
       "upgradeInto": ["Crashing Lightning"],
       "upgradeFor": ["Arnold"]
-    }
+    },
+    "date_adding": "28/05/2026 19:10"
   },
   {
     "name": "Crashing Lightning",
@@ -3319,6 +3321,7 @@
     ],
     "usedFor": {
       "upgradeFor": ["Arnold II"]
-    }
+    },
+    "date_adding": "28/05/2026 19:20"
   }
 ]

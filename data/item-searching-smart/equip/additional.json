@@ -33990,7 +33990,8 @@
         "monster": "Arnold",
         "map": "Event: Let This Grieving Soul Retire!"
       }
-    ]
+    ],
+    "date_adding": "28/05/2026 17:20"
   },
   {
     "imageUrl": "https://i.ibb.co.com/CpN7Vz5m/Laughing-Bonehead.jpg",
@@ -34015,7 +34016,8 @@
         "monster": "Arnold (Gift from Toram)",
         "map": "Event: Let This Grieving Soul Retire!"
       }
-    ]
+    ],
+    "date_adding": "28/05/2026 17:30"
   },
   {
     "imageUrl": "",
@@ -34048,7 +34050,8 @@
         "monster": "Exchange Event Points",
         "map": "Event: Go to Adventurer's Peak"
       }
-    ]
+    ],
+    "date_adding": "29/05/2026 00:00"
   },
   {
     "imageUrl": "",
@@ -34081,7 +34084,8 @@
         "monster": "Exchange Event Points",
         "map": "Event: Go to Adventurer's Peak"
       }
-    ]
+    ],
+    "date_adding": "29/05/2026 00:10"
   },
   {
     "imageUrl": "https://i.ibb.co.com/8tQrsM9/Tassel-Earrings.jpg",
@@ -34106,7 +34110,8 @@
         "monster": "Sigzig",
         "map": "Sollys Plains"
       }
-    ]
+    ],
+    "date_adding": "18/06/2026 00:00"
   },
   {
     "imageUrl": "https://i.ibb.co.com/n817XmM3/Sun-Pendant.jpg",
@@ -34131,6 +34136,37 @@
         "monster": "Phezant",
         "map": "Gubise Valley (Area 1)"
       }
-    ]
+    ],
+    "date_adding": "18/06/2026 00:10"
+  },
+  {
+    "imageUrl": "",
+    "name": "Fluffy Ear Hat",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "AGI %",
+        "amount": 6
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": -20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Phezant",
+        "map": "Gubise Valley (Area 1)"
+      }
+    ],
+    "date_adding": "18/06/2026 00:20"
   }
 ]

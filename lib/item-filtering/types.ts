@@ -27,6 +27,7 @@ export interface XtallItem {
   stats?: StatEntry[];
   sources?: SourceEntry[];
   usedFor?: UsedFor;
+  date_adding?: string;
   // runtime-injected
   _source: string;
   _category: "xtall";
@@ -39,6 +40,7 @@ export interface EquipItem {
   imageUrl?: string;
   stats?: StatEntry[];
   sources?: SourceEntry[];
+  date_adding?: string;
   // runtime-injected
   _equipType: string;
   _category: "equip";
@@ -47,7 +49,7 @@ export interface EquipItem {
 }
 
 export type ActiveMode = "all" | "xtall" | "equip";
-export type SortKey = "name" | "name-desc" | "type" | "stats-desc";
+export type SortKey = "name" | "name-desc" | "type" | "stats-desc" | "newest";
 
 export type XtallSubType =
   | "all"

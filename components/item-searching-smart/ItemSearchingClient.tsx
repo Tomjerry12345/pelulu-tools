@@ -31,6 +31,24 @@ import EquipCard from "./EquipCard";
 const CHUNK_SIZE = 80;
 const LOWER_IS_BETTER_STATS = ["revive time %", "cast time", "cooldown"];
 
+// Parse "DD/MM/YYYY HH:mm" → timestamp (ms). Returns 0 if invalid/absent.
+const parseDateAdding = (d?: string): number => {
+  if (!d) return 0;
+  // format: "DD/MM/YYYY HH:mm"
+  const [datePart, timePart] = d.split(" ");
+  if (!datePart) return 0;
+  const [dd, mm, yyyy] = datePart.split("/");
+  const [hh, min] = (timePart ?? "00:00").split(":");
+  const ts = Date.UTC(
+    Number(yyyy),
+    Number(mm) - 1,
+    Number(dd),
+    Number(hh),
+    Number(min),
+  );
+  return isNaN(ts) ? 0 : ts;
+};
+
 const EQUIP_LABELS: Record<string, string> = {
   "1h": "1H",
   "2h": "2H",
@@ -122,7 +140,7 @@ export default function ItemSearchingClient({
   const [activeEquip, setActiveEquip] = useState<EquipSubType>("all");
   const [showHint, setShowHint] = useState(false);
   const [search, setSearch] = useState("");
-  const [sort, setSort] = useState<SortKey>("name");
+  const [sort, setSort] = useState<SortKey>("newest");
   const [renderOffset, setRenderOffset] = useState(CHUNK_SIZE);
 
   const [showXtallSub, setShowXtallSub] = useState(true);
@@ -317,6 +335,12 @@ export default function ItemSearchingClient({
         );
       else if (sort === "stats-desc")
         arr.sort((a, b) => (b.stats?.length ?? 0) - (a.stats?.length ?? 0));
+      else if (sort === "newest")
+        arr.sort(
+          (a, b) =>
+            parseDateAdding((b as { date_adding?: string }).date_adding) -
+            parseDateAdding((a as { date_adding?: string }).date_adding),
+        );
     };
 
     let separateChains: XtallItem[][] = [];
@@ -785,6 +809,7 @@ export default function ItemSearchingClient({
               <option value="name-desc">Sort: Name Z–A</option>
               <option value="type">Sort: Type</option>
               <option value="stats-desc">Sort: Most Stats</option>
+              <option value="newest">Sort: Newest Added</option>
             </select>
           )}
         </div>
