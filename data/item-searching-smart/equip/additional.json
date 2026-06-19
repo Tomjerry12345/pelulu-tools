@@ -34168,5 +34168,55 @@
       }
     ],
     "date_adding": "18/06/2026 00:20"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Jjqz386W/Harmony-Tiara.jpg",
+    "name": "Harmony Tiara",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 1350
+      },
+      {
+        "stat": "INT",
+        "amount": 11
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 45
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -63
+      }
+    ],
+    "sources": [],
+    "date_adding": "11/06/2026 00:20"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/PqHwC2s/Harmony-Crown.jpg",
+    "name": "Harmony Crown",
+    "type": "Additional",
+    "stats": [
+      {
+        "stat": "MaxHP",
+        "amount": 2700
+      },
+      {
+        "stat": "STR",
+        "amount": 11
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 45
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 63
+      }
+    ],
+    "sources": [],
+    "date_adding": "11/06/2026 00:20"
   }
 ]
