@@ -405,6 +405,55 @@
     ]
   },
   {
+    "imageUrl": "https://coryn.club/app/27-Abyssal Katana.jpg?v=1741034507",
+    "name": "Abyssal Katana",
+    "type": "Katana",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 233
+      },
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "% stronger against Light",
+        "amount": 10
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 11
+      },
+      {
+        "stat": "ASPD",
+        "amount": 600
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Additional Melee %",
+        "amount": 100
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 15
+      },
+      {
+        "stat": "Fire resistance %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
     "imageUrl": "https://coryn.club/app/27-Raiden.jpg?v=1741034507",
     "name": "Raiden",
     "type": "Katana",

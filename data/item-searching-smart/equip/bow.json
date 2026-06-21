@@ -42,6 +42,12 @@
         "stat": "Reduce Dmg (Bullet) %",
         "amount": 45
       }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
     ]
   },
   {
@@ -154,6 +160,12 @@
       {
         "stat": "Reduce Dmg (Bullet) %",
         "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
       }
     ]
   },
@@ -12189,7 +12201,7 @@
   },
   {
     "imageUrl": "https://i.ibb.co.com/bjR82B5x/Onix-Bow.jpg",
-    "name": "Onix Bow",
+    "name": "Onyx Bow",
     "type": "Bow",
     "stats": [
       {

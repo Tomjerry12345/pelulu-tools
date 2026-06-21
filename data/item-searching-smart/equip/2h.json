@@ -388,6 +388,34 @@
     "imageUrl": "https://coryn.club/app/5-Abyssal Greatsword.jpg?v=1741034510",
     "name": "Abyssal Greatsword",
     "type": "2 Handed Sword",
+    "stats": [],
+    "sources": [
+      {
+        "monster": "Biskyva (Lv 273)",
+        "map": "Aquastida Central"
+      },
+      {
+        "monster": "Biskyva (Lv 283)",
+        "map": "Aquastida Central"
+      },
+      {
+        "monster": "Biskyva (Lv 293)",
+        "map": "Aquastida Central"
+      },
+      {
+        "monster": "Biskyva (Lv 303)",
+        "map": "Aquastida Central"
+      },
+      {
+        "monster": "Biskyva (Lv 323)",
+        "map": "Aquastida Central"
+      }
+    ]
+  },
+  {
+    "imageUrl": "https://coryn.club/app/5-Abyssal Greatsword.jpg?v=1741034510",
+    "name": "Abyssal Greatsword",
+    "type": "2 Handed Sword",
     "stats": [
       {
         "stat": "Base ATK",
@@ -428,24 +456,8 @@
     ],
     "sources": [
       {
-        "monster": "Biskyva (Lv 273)",
-        "map": "Aquastida Central"
-      },
-      {
-        "monster": "Biskyva (Lv 283)",
-        "map": "Aquastida Central"
-      },
-      {
-        "monster": "Biskyva (Lv 293)",
-        "map": "Aquastida Central"
-      },
-      {
-        "monster": "Biskyva (Lv 303)",
-        "map": "Aquastida Central"
-      },
-      {
-        "monster": "Biskyva (Lv 323)",
-        "map": "Aquastida Central"
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
       }
     ]
   },

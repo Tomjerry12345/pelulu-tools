@@ -3301,6 +3301,12 @@
         "stat": "Motion Speed %",
         "amount": 5
       }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
     ]
   },
   {
