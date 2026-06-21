@@ -12709,5 +12709,54 @@
       }
     ],
     "date_adding": "19/06/2026 17:13"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/prZsQhBG/Janthina-Gun.jpg",
+    "name": "Janthina Gun",
+    "type": "Bowgun",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 524
+      },
+      {
+        "stat": "% stronger against Neutral",
+        "amount": 30
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Neutral resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "With Heavy Armor:"
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": 1
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\n\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "21/06/2026 17:52"
   }
 ]
