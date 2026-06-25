@@ -10428,9 +10428,8 @@
     ]
   },
   {
-    "imageUrl": "https://coryn.club/app/19-Priest Mace.jpg?v=1741034504",
     "name": "Priest Mace",
-    "type": "Staff",
+    "imageUrl": "https://coryn.club/app/19-Priest Mace.jpg?v=1741034504",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10442,7 +10441,7 @@
       },
       {
         "stat": "ASPD",
-        "amount": 750
+        "amount": 1000
       },
       {
         "stat": "Critical Rate",
@@ -10459,16 +10458,12 @@
     ],
     "sources": [
       {
-        "monster": "Horn Machina (Lv 110)",
-        "map": "Large Demi Machina Factory: Area 1"
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
       },
       {
-        "monster": "Horn Machina (Lv 109)",
-        "map": "Large Demi Machina Factory: Area 2"
-      },
-      {
-        "monster": "Horn Machina (Lv 110)",
-        "map": "Large Demi Machina Factory: Area 3"
+        "monster": "Young Man (Quest NPC Level 92)",
+        "map": "Einklang"
       }
     ]
   },
@@ -10560,43 +10555,6 @@
       {
         "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
         "map": "-"
-      }
-    ]
-  },
-  {
-    "imageUrl": "https://coryn.club/app/19-Priest Mace.jpg?v=1741034504",
-    "name": "Priest Mace",
-    "type": "Staff",
-    "stats": [
-      {
-        "stat": "Base ATK",
-        "amount": 130
-      },
-      {
-        "stat": "Accuracy",
-        "amount": 30
-      },
-      {
-        "stat": "ASPD",
-        "amount": 1000
-      },
-      {
-        "stat": "Critical Rate",
-        "amount": 15
-      },
-      {
-        "stat": "Light Element",
-        "amount": 1
-      },
-      {
-        "stat": "Base Stability %",
-        "amount": 60
-      }
-    ],
-    "sources": [
-      {
-        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
-        "map": "Sofya City: Blacksmith"
       }
     ]
   },
@@ -13172,18 +13130,54 @@
     "name": "Rainbow Arc Staff",
     "type": "Staff",
     "stats": [
-      { "stat": "Base ATK", "amount": 7 },
-      { "stat": "Base Stability", "amount": 77 },
-      { "stat": "Light Element", "amount": "" },
-      { "stat": "Magic Pierce", "amount": 77 },
-      { "stat": "Motion Speed", "amount": -7 },
-      { "stat": "Ailment Resistance", "amount": 30 },
-      { "stat": "Fire Resistance", "amount": 30 },
-      { "stat": "Water Resistance", "amount": 30 },
-      { "stat": "Wind Resistance", "amount": 30 },
-      { "stat": "Earth Resistance", "amount": 30 },
-      { "stat": "Light Resistance", "amount": 30 },
-      { "stat": "Dark Resistance", "amount": 30 }
+      {
+        "stat": "Base ATK",
+        "amount": 7
+      },
+      {
+        "stat": "Base Stability",
+        "amount": 77
+      },
+      {
+        "stat": "Light Element",
+        "amount": ""
+      },
+      {
+        "stat": "Magic Pierce",
+        "amount": 77
+      },
+      {
+        "stat": "Motion Speed",
+        "amount": -7
+      },
+      {
+        "stat": "Ailment Resistance",
+        "amount": 30
+      },
+      {
+        "stat": "Fire Resistance",
+        "amount": 30
+      },
+      {
+        "stat": "Water Resistance",
+        "amount": 30
+      },
+      {
+        "stat": "Wind Resistance",
+        "amount": 30
+      },
+      {
+        "stat": "Earth Resistance",
+        "amount": 30
+      },
+      {
+        "stat": "Light Resistance",
+        "amount": 30
+      },
+      {
+        "stat": "Dark Resistance",
+        "amount": 30
+      }
     ],
     "sources": []
   },

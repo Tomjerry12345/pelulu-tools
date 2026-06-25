@@ -10403,9 +10403,8 @@
     ]
   },
   {
-    "imageUrl": "https://coryn.club/app/26-Paladin Spear.jpg?v=1741034506",
     "name": "Paladin Spear",
-    "type": "Halberd",
+    "imageUrl": "https://coryn.club/app/26-Paladin Spear.jpg?v=1741034506",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10417,41 +10416,21 @@
       },
       {
         "stat": "Stability %",
-        "amount": 7
+        "amount": 8
       },
       {
         "stat": "Magic Resistance %",
-        "amount": 13
+        "amount": 16
       },
       {
         "stat": "Ailment Resistance %",
-        "amount": 25
-      },
-      {
-        "stat": "Base Stability %",
-        "amount": 60
+        "amount": 32
       }
     ],
     "sources": [
       {
-        "monster": "Ledon Machina (Lv 108)",
-        "map": "Large Demi Machina Factory: Area 1"
-      },
-      {
-        "monster": "Ledon Machina (Lv 111)",
-        "map": "Large Demi Machina Factory: Area 2"
-      },
-      {
-        "monster": "Ledon Machina (Lv 111)",
-        "map": "Large Demi Machina Factory: Area 3"
-      },
-      {
-        "monster": "Freeze Ant (Lv 111)",
-        "map": "Navida City: Crossroad (100-120)"
-      },
-      {
-        "monster": "Freeze Ant (Lv 111)",
-        "map": "Navida City: West (100-120)"
+        "monster": "Women in Need (NPC Quest Level 96)",
+        "map": "Einklang"
       }
     ]
   },

@@ -12431,5 +12431,50 @@
       }
     ],
     "date_adding": "18/06/2026 00:50"
+  },
+  {
+    "name": "El Tick Tock",
+    "imageUrl": "https://i.ibb.co.com/chbnHpLr/El-Tick-Tock.jpg",
+    "stats": [
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 50
+      },
+      {
+        "stat": "CSPD",
+        "amount": 1000
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 50
+      },
+      {
+        "stat": "MaxHP",
+        "amount": -500
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": -25
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": -50
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": -25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Women in Need (NPC Quest Level 101)",
+        "map": "Einklang"
+      }
+    ],
+    "date_adding": "25/06/2026 19:33"
   }
 ]

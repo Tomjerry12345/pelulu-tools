@@ -45,7 +45,7 @@ function makeCachedReader(subDir: string, key: string) {
   return unstable_cache(
     () => readJson(path.join(DATA_DIR, subDir, `${key}.json`)),
     [`item-data-${subDir}-${key}`],
-    { revalidate: 3600 },
+    { revalidate: 3600, tags: [`item-data-${subDir}-${key}`] },
   );
 }
 

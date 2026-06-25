@@ -6005,11 +6005,26 @@
     "name": "Iris Talisman (ATK)",
     "type": "Special Ring",
     "stats": [
-      { "stat": "Base DEF", "amount": 0 },
-      { "stat": "MaxMP", "amount": 600 },
-      { "stat": "ATK", "amount": 3 },
-      { "stat": "MATK", "amount": 3 },
-      { "stat": "Accuracy", "amount": 90 }
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      },
+      {
+        "stat": "ATK",
+        "amount": 3
+      },
+      {
+        "stat": "MATK",
+        "amount": 3
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 90
+      }
     ],
     "sources": []
   },
@@ -6018,11 +6033,26 @@
     "name": "Iris Talisman (DEF)",
     "type": "Special Ring",
     "stats": [
-      { "stat": "Base DEF", "amount": 0 },
-      { "stat": "MaxMP", "amount": 600 },
-      { "stat": "Physical Resistance", "amount": 20 },
-      { "stat": "Magic Resistance", "amount": 20 },
-      { "stat": "Aggro", "amount": -40 }
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      },
+      {
+        "stat": "Physical Resistance",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro",
+        "amount": -40
+      }
     ],
     "sources": []
   },
@@ -6047,5 +6077,29 @@
       }
     ],
     "date_adding": "18/06/2026 00:20"
+  },
+  {
+    "name": "Learning Aid Tool",
+    "stats": [
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "EXP Gain %",
+        "amount": 10
+      },
+      {
+        "stat": "Drop Rate %",
+        "amount": -20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Women in Need (NPC Quest Level 103)",
+        "map": "Einklang"
+      }
+    ],
+    "date_adding": "25/06/2026 19:29"
   }
 ]

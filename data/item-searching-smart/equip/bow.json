@@ -12228,5 +12228,37 @@
       }
     ],
     "date_adding": "18/06/2026 00:20"
+  },
+  {
+    "name": "Explosive hard core bolt",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 60
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 20
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -20
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": -20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Tnark (Quest NPC Level 110)",
+        "map": "Einklang"
+      }
+    ],
+    "date_adding": "25/06/2026 18:48"
   }
 ]

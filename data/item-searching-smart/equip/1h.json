@@ -14135,5 +14135,38 @@
       }
     ],
     "date_adding": "28/05/2026 17:00"
+  },
+  {
+    "name": "Evil Saw Sword",
+    "imageUrl": "https://i.ibb.co.com/N2n250qp/Evil-Saw-Sword.jpg",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 150
+      },
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 50
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 50
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 50
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Young Man (Quest NPC Level 104)",
+        "map": "Einklang"
+      }
+    ],
+    "date_adding": "25/06/2026 21:12"
   }
 ]

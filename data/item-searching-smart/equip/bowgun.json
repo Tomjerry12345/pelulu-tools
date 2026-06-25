@@ -9945,38 +9945,8 @@
     ]
   },
   {
-    "imageUrl": "https://coryn.club/app/10-Bayonet.jpg?v=1741034493",
     "name": "Bayonet",
-    "type": "Bowgun",
-    "stats": [
-      {
-        "stat": "Base ATK",
-        "amount": 98
-      },
-      {
-        "stat": "Base Stability %",
-        "amount": 50
-      },
-      {
-        "stat": "Potential",
-        "amount": 31
-      },
-      {
-        "stat": "Attack Range (m)",
-        "amount": 8
-      }
-    ],
-    "sources": [
-      {
-        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
-        "map": "-"
-      }
-    ]
-  },
-  {
     "imageUrl": "https://coryn.club/app/10-Bayonet.jpg?v=1741034493",
-    "name": "Bayonet",
-    "type": "Bowgun",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10011,6 +9981,10 @@
       {
         "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
         "map": "Sofya City: Blacksmith"
+      },
+      {
+        "monster": "Young Man (Quest NPC Level 94)",
+        "map": "Einklang"
       }
     ]
   },
@@ -12645,7 +12619,7 @@
       },
       {
         "stat": "Item Cooldown",
-        "amount": -1.0
+        "amount": -1
       },
       {
         "stat": "Invincible Aid (sec)",

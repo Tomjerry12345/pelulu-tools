@@ -5729,7 +5729,6 @@
       }
     ]
   },
-
   {
     "imageUrl": "https://coryn.club/app/6-Corynkuchen.jpg?v=1741034515",
     "name": "Corynkuchen",
@@ -33961,11 +33960,26 @@
     "name": "Double Rainbow",
     "type": "Additional",
     "stats": [
-      { "stat": "Base DEF", "amount": 1 },
-      { "stat": "MaxHP", "amount": 777 },
-      { "stat": "Critical Rate", "amount": 7 },
-      { "stat": "Critical Rate", "amount": 77 },
-      { "stat": "Tumble Unavailable", "amount": "1" }
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 777
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 7
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 77
+      },
+      {
+        "stat": "Tumble Unavailable",
+        "amount": "1"
+      }
     ],
     "sources": []
   },
@@ -34224,5 +34238,51 @@
     ],
     "sources": [],
     "date_adding": "11/06/2026 00:20"
+  },
+  {
+    "name": "Guard Golem Helmet",
+    "imageUrl": "https://i.ibb.co.com/gZjYw9fb/Guard-Golem-Helmet.jpg",
+    "stats": [
+      {
+        "stat": "Physical Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Young Man (Quest NPC Level 109)",
+        "map": "Einklang"
+      }
+    ],
+    "date_adding": "25/06/2026 18:52"
+  },
+  {
+    "name": "Fine Turban",
+    "imageUrl": "https://i.ibb.co.com/Nd2znczw/Fine-Turban.jpg",
+    "stats": [
+      {
+        "stat": "Dodge %",
+        "amount": 50
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 25
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Young Man (Quest NPC Level 99)",
+        "map": "Einklang"
+      }
+    ],
+    "date_adding": "25/06/2026 21:15"
   }
 ]

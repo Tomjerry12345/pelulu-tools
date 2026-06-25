@@ -2684,5 +2684,33 @@
       }
     ],
     "date_adding": "18/06/2026 00:30"
+  },
+  {
+    "name": "Anti-Magic Dagger",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 66
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Dark resistance %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Young Man (Quest NPC Level 97)",
+        "map": "Einklang"
+      }
+    ],
+    "date_adding": "25/06/2026 21:17"
   }
 ]
