@@ -42,6 +42,9 @@ export const i18n = {
       "Tidak ada bahan yang diketahui untuk rentang quest ini.",
     mq_materials_for: "Bahan untuk:",
     mat_drop_from: "Drop dari:",
+    lbl_skip_mq_cost: "Biaya Skip MQ",
+    lbl_skip_mq_quests: "Quest dalam Rentang",
+    lbl_spina: "Spina",
   },
   en: {
     subtitle: "Calculate your leveling progress efficiently",
@@ -83,6 +86,9 @@ export const i18n = {
     mq_materials_none: "No known materials for this quest range.",
     mq_materials_for: "Materials for:",
     mat_drop_from: "Drop from:",
+    lbl_skip_mq_cost: "Skip MQ Cost",
+    lbl_skip_mq_quests: "Quests in Range",
+    lbl_spina: "Spina",
   },
 } as const;
 

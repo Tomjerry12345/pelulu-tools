@@ -75,6 +75,8 @@ export default function ExpCalculator() {
         stopLabel: "",
         tableRows: [],
         tooMany: false,
+        questCount: 0,
+        spinaCost: 0,
       };
 
     // Collect XP from bilingual entries in range
@@ -162,6 +164,14 @@ export default function ExpCalculator() {
       }
     }
 
+    // Count quests (skip chapter headers) for spina cost
+    let questCount = 0;
+    for (let i = mqFrom; i <= mqUntil; i++) {
+      const entry = mqDataBilingual[i];
+      if (entry && entry.xp !== "") questCount++;
+    }
+    const spinaCost = questCount * 500_000;
+
     return {
       error: null,
       mqXP,
@@ -170,6 +180,8 @@ export default function ExpCalculator() {
       stopLabel: stopped && !multipleMq ? stopLabel : "",
       tableRows,
       tooMany,
+      questCount,
+      spinaCost,
     };
   }, [
     currentLevel,
@@ -487,6 +499,28 @@ export default function ExpCalculator() {
                       </div>
                       <div className="text-lg font-bold">
                         Lv.{mqResults.mqLv} ({mqResults.mqLvP}%)
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Spina skip cost */}
+                  <div className="bg-amber-500/15 border border-amber-500/30 rounded-md p-2 mt-2">
+                    <div className="text-xs text-amber-300/80 mb-1 font-semibold">
+                      💰 {t(lang, "lbl_skip_mq_cost")}
+                    </div>
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="text-xs text-white/60">
+                        {t(lang, "lbl_skip_mq_quests")}:{" "}
+                        <span className="text-white font-bold">
+                          {mqResults.questCount}
+                        </span>
+                        {" × 500.000"}
+                      </div>
+                      <div className="text-base font-bold text-amber-300">
+                        {formatNumber(mqResults.spinaCost)}{" "}
+                        <span className="text-xs font-normal text-amber-400/70">
+                          {t(lang, "lbl_spina")}
+                        </span>
                       </div>
                     </div>
                   </div>
