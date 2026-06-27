@@ -34,7 +34,6 @@ const LOWER_IS_BETTER_STATS = ["revive time %", "cast time", "cooldown"];
 // Parse "DD/MM/YYYY HH:mm" → timestamp (ms). Returns 0 if invalid/absent.
 const parseDateAdding = (d?: string): number => {
   if (!d) return 0;
-  // format: "DD/MM/YYYY HH:mm"
   const [datePart, timePart] = d.split(" ");
   if (!datePart) return 0;
   const [dd, mm, yyyy] = datePart.split("/");
@@ -111,15 +110,12 @@ const CHIP_VARIANTS: Record<string, { base: string; active: string }> = {
   },
 };
 
-// ─── Helpers (module-level, never re-created) ─────────────────────────────
-// SESUDAH — lebih loose, cukup word-boundary prefix
+// ─── Helpers ──────────────────────────────────────────────────────────────
 const statMatches = (statName: string, term: string): boolean => {
   const s = statName.toLowerCase();
   const t = term.toLowerCase();
-  // Cari term di posisi manapun, tapi harus di awal kata
   const idx = s.indexOf(t);
   if (idx === -1) return false;
-  // Harus dimulai dari awal kata (posisi 0 atau setelah spasi)
   if (idx > 0 && s[idx - 1] !== " ") return false;
   return true;
 };
@@ -145,6 +141,18 @@ export default function ItemSearchingClient({
 
   const [showXtallSub, setShowXtallSub] = useState(true);
   const [showEquipSub, setShowEquipSub] = useState(true);
+
+  // ─── Fixed header refs ────────────────────────────────────────────────
+  const headerRef = useRef<HTMLDivElement>(null);
+  const [headerHeight, setHeaderHeight] = useState(0);
+
+  useEffect(() => {
+    const el = headerRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setHeaderHeight(el.offsetHeight));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
   const sentinelRef = useRef<HTMLDivElement>(null);
   const searchDebounce = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -217,7 +225,7 @@ export default function ItemSearchingClient({
     return [xItems, eItems, idx, statArr];
   }, [initialXtall, initialEquip]);
 
-  // ─── Total counts (tidak berubah, untuk badge "X items loaded") ───────────
+  // ─── Total counts ─────────────────────────────────────────────────────
   const counts = useMemo<Counts>(() => {
     const xtallSub: Record<string, number> = {};
     XTALL_TYPES.forEach((t) => (xtallSub[t] = 0));
@@ -354,14 +362,12 @@ export default function ItemSearchingClient({
 
         separateChains = rawChains
           .map((chain) => {
-            // Cek apakah minimal satu item dalam chain match search
             const hasAnyMatch = chain.some((item) =>
               terms.every((t) => item._token.includes(t)),
             );
 
             if (!hasAnyMatch) return null;
 
-            // Kalau stat search: trim item yang tidak relevan di ujung chain
             if (isStatSearch) {
               const matchedIndices = new Set(
                 chain
@@ -377,7 +383,6 @@ export default function ItemSearchingClient({
               });
             }
 
-            // Kalau name/normal search: tampilkan full chain
             return chain;
           })
           .filter(
@@ -426,18 +431,16 @@ export default function ItemSearchingClient({
     sort,
   ]);
 
-  // ─── Filtered counts (update sesuai hasil pencarian) ─────────────────────
+  // ─── Filtered counts ──────────────────────────────────────────────────
   const filteredCounts = useMemo<Counts>(() => {
     const terms = search
       .split(",")
       .map((t) => t.trim().toLowerCase())
       .filter(Boolean);
 
-    // ─── Xtall ───────────────────────────────────────────────────
     const xtallSub: Record<string, number> = {};
     XTALL_TYPES.forEach((t) => (xtallSub[t] = 0));
 
-    // Semua xtall yang match search — tanpa activeXtall sama sekali
     const allMatchedXtall = xtallData.filter((d) => {
       if (terms.length === 0) return true;
       return terms.every((t) => d._token.includes(t));
@@ -446,11 +449,9 @@ export default function ItemSearchingClient({
       if (xtallSub[d._source] !== undefined) xtallSub[d._source]++;
     });
 
-    // ─── Equip ───────────────────────────────────────────────────
     const equipSub: Record<string, number> = {};
     EQUIP_TYPES.forEach((t) => (equipSub[t] = 0));
 
-    // Semua equip yang match search — tanpa activeEquip sama sekali
     const allMatchedEquip = equipData.filter((d) => {
       if (terms.length === 0) return true;
       return terms.every((t) => d._token.includes(t));
@@ -460,14 +461,13 @@ export default function ItemSearchingClient({
     });
 
     return {
-      // Badge All/Xtall/Equip: ignore sub-filter, hanya search term
       all: allMatchedXtall.length + allMatchedEquip.length,
       xtall: allMatchedXtall.length,
       equip: allMatchedEquip.length,
       xtallSub,
       equipSub,
     };
-  }, [xtallData, equipData, search]); // ← activeXtall & activeEquip DIHAPUS dari deps
+  }, [xtallData, equipData, search]);
 
   // ─── Reset offset when filters change ────────────────────────────────────
   useLayoutEffect(() => {
@@ -532,9 +532,12 @@ export default function ItemSearchingClient({
 
   // ─── Render ───────────────────────────────────────────────────────────────
   return (
-    <div className="min-h-screen bg-[#07111e] p-2.5 font-(family-name:--font-nunito)]">
-      {/* ── Sticky Header ── */}
-      <div className="sticky top-0 z-50 bg-[#07111e]/95 backdrop-blur-md border-b border-white/10 shadow-xl shadow-black/30">
+    <div className="min-h-screen bg-[#07111e] font-rajdhani">
+      {/* ── Fixed Header ── */}
+      <div
+        ref={headerRef}
+        className="fixed top-0 left-0 right-0 z-50 bg-[#07111e]/95 backdrop-blur-md border-b border-white/10 shadow-xl shadow-black/30"
+      >
         <div className="max-w-7xl mx-auto px-4 py-3 flex flex-col gap-3">
           {/* Top row */}
           <div className="flex items-center justify-between gap-3">
@@ -542,7 +545,6 @@ export default function ItemSearchingClient({
               <LogoSvg />
               Items Searching Smart
             </div>
-            {/* Badge tetap pakai counts.all (total keseluruhan) */}
             <div className="text-xs font-medium text-indigo-300 bg-indigo-900/30 border border-indigo-700/40 rounded-full px-3 py-1">
               {`${counts.all} Item${counts.all !== 1 ? "s" : ""} loaded`}
             </div>
@@ -626,7 +628,7 @@ export default function ItemSearchingClient({
             </div>
           )}
 
-          {/* Tier 1 — Mode: pakai filteredCounts */}
+          {/* Tier 1 — Mode */}
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider mr-1">
               Mode:
@@ -785,41 +787,46 @@ export default function ItemSearchingClient({
               </div>
             </div>
           )}
+
+          {/* Results bar */}
+          <div className="flex items-center justify-between gap-4">
+            <div className="text-sm text-gray-400">
+              Showing{" "}
+              <span className="font-semibold text-gray-200">
+                {totalVisible}
+              </span>{" "}
+              of{" "}
+              <span className="font-semibold text-gray-200">
+                {filteredCounts.all}
+              </span>{" "}
+              items
+            </div>
+            {isStatSearch ? (
+              <div className="text-xs text-indigo-300 bg-indigo-900/30 border border-indigo-700/40 rounded-full px-3 py-1">
+                ↓ Sorted by highest stat
+              </div>
+            ) : (
+              <select
+                className="text-sm bg-[#07111e] border border-white/10 rounded-lg px-3 py-1.5 text-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 cursor-pointer"
+                value={sort}
+                onChange={(e) => setSort(e.target.value as SortKey)}
+              >
+                <option value="name">Sort: Name A–Z</option>
+                <option value="name-desc">Sort: Name Z–A</option>
+                <option value="type">Sort: Type</option>
+                <option value="stats-desc">Sort: Most Stats</option>
+                <option value="newest">Sort: Newest Added</option>
+              </select>
+            )}
+          </div>
         </div>
       </div>
 
-      {/* ── Main ── */}
-      <div className="max-w-7xl mx-auto px-4 py-6">
-        {/* Results bar: pakai filteredCounts.all */}
-        <div className="flex items-center justify-between mb-4 gap-4">
-          <div className="text-sm text-gray-400">
-            Showing{" "}
-            <span className="font-semibold text-gray-200">{totalVisible}</span>{" "}
-            of{" "}
-            <span className="font-semibold text-gray-200">
-              {filteredCounts.all}
-            </span>{" "}
-            items
-          </div>
-          {isStatSearch ? (
-            <div className="text-xs text-indigo-300 bg-indigo-900/30 border border-indigo-700/40 rounded-full px-3 py-1">
-              ↓ Sorted by highest stat
-            </div>
-          ) : (
-            <select
-              className="text-sm bg-[#07111e] border border-white/10 rounded-lg px-3 py-1.5 text-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 cursor-pointer"
-              value={sort}
-              onChange={(e) => setSort(e.target.value as SortKey)}
-            >
-              <option value="name">Sort: Name A–Z</option>
-              <option value="name-desc">Sort: Name Z–A</option>
-              <option value="type">Sort: Type</option>
-              <option value="stats-desc">Sort: Most Stats</option>
-              <option value="newest">Sort: Newest Added</option>
-            </select>
-          )}
-        </div>
+      {/* ── Dynamic spacer — tinggi sama dengan header ── */}
+      <div style={{ height: headerHeight }} />
 
+      {/* ── Main ── */}
+      <div className="max-w-7xl mx-auto px-4 py-6 pb-16">
         {/* Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 items-start">
           {totalVisible === 0 ? (
