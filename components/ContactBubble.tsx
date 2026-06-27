@@ -69,7 +69,7 @@ export default function ContactBubble() {
       <button
         onClick={() => setOpen(true)}
         title="Contact / Feedback"
-        className="fixed bottom-6 right-6 z-50 w-13 h-13 rounded-full
+        className="fixed bottom-6 right-4 z-50 w-13 h-13 rounded-full
                    bg-[#1a6fa8] hover:bg-[#5ba8d4] active:scale-95
                    shadow-lg shadow-[#1a6fa8]/40 hover:shadow-[#5ba8d4]/50
                    flex items-center justify-center text-xl

@@ -53,7 +53,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id">
+    <html
+      lang="id"
+      className="w-full"
+      style={{ margin: 0, padding: 0, width: "100%", overflowX: "hidden" }}
+    >
       <head>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-BKWPS7MV39"
@@ -68,7 +72,16 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body className={`${nunito.variable} ${rajdhani.variable}`}>
+      <body
+        className={`${nunito.variable} ${rajdhani.variable}`}
+        style={{
+          margin: 0,
+          padding: 0,
+          width: "100%",
+          minHeight: "100vh",
+          overflowX: "hidden",
+        }}
+      >
         {children}
       </body>
     </html>

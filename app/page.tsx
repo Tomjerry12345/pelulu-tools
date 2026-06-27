@@ -26,10 +26,10 @@ const tools = [
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen bg-[#07111e] text-[#c8dde8] px-5 py-10 font-nunito">
+    <main className="w-full min-h-screen bg-[#07111e] text-[#c8dde8] px-5 py-10 font-nunito">
       {/* HEADER */}
       <div className="text-center mb-10">
-        <div className="font-rajdhani text-[42px] font-bold text-[#5ba8d4] tracking-[3px] mb-1.5">
+        <div className="font-rajdhani text-[32px] sm:text-[42px] font-bold text-[#5ba8d4] tracking-[2px] sm:tracking-[3px] mb-1.5">
           PELULU<span className="text-white">TOOLS</span>
         </div>
         <div className="text-[#7a9ab0] text-sm">
@@ -38,7 +38,7 @@ export default function HomePage() {
       </div>
 
       {/* TOOLS GRID */}
-      <div className="grid grid-cols-2 gap-4 max-w-175 mx-auto">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-175 mx-auto">
         {tools.map((tool) => (
           <ToolCard key={tool.href} tool={tool} />
         ))}
