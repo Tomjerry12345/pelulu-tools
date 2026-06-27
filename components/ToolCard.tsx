@@ -10,6 +10,8 @@ interface Tool {
   desc: string;
   badge: string;
   badgeText: string;
+  updates?: string[];
+  lastUpdated?: string;
 }
 
 export default function ToolCard({ tool }: { tool: Tool }) {
@@ -24,7 +26,7 @@ export default function ToolCard({ tool }: { tool: Tool }) {
   return (
     <div
       onClick={handleClick}
-      className="group relative block bg-[#0d1f2d] border border-[#1a3a52] rounded-xl p-5 overflow-hidden
+      className="group relative flex flex-col bg-[#0d1f2d] border border-[#1a3a52] rounded-xl p-5 overflow-hidden
                  transition-all duration-200 hover:border-[#1a6fa8] hover:-translate-y-1 cursor-pointer select-none"
     >
       {/* top accent bar */}
@@ -45,6 +47,7 @@ export default function ToolCard({ tool }: { tool: Tool }) {
         </div>
       )}
 
+      {/* Icon */}
       <div
         className="w-11 h-11 rounded-[10px] bg-[#0a1929] border border-[#1a3a52]
                    flex items-center justify-center mb-3.5 text-[22px]"
@@ -52,23 +55,52 @@ export default function ToolCard({ tool }: { tool: Tool }) {
         {tool.icon}
       </div>
 
+      {/* Title */}
       <div className="font-rajdhani font-bold text-[18px] text-[#c8dde8] mb-1.5 tracking-[0.5px]">
         {tool.title}
       </div>
 
+      {/* Desc */}
       <div className="text-[13px] text-[#7a9ab0] leading-relaxed">
         {tool.desc}
       </div>
 
-      {tool.badge === "ready" ? (
-        <span className="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full mt-3.5 bg-[#0a2e1a] text-[#4caf82] border border-[#1a5c38] tracking-[0.5px]">
-          {tool.badgeText}
-        </span>
-      ) : (
-        <span className="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full mt-3.5 bg-[#1a2214] text-[#8ab454] border border-[#3a5218] tracking-[0.5px]">
-          {tool.badgeText}
-        </span>
+      {/* Updates list */}
+      {tool.updates && tool.updates.length > 0 && (
+        <ul className="mt-3 flex flex-col gap-1">
+          {tool.updates.map((item, i) => (
+            <li
+              key={i}
+              className="flex items-start gap-1.5 text-[11px] text-[#5a8aa0]"
+            >
+              <span className="mt-0.75 text-[#1a6fa8] shrink-0">▸</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
       )}
+
+      {/* Spacer */}
+      <div className="flex-1" />
+
+      {/* Bottom row: badge + last updated */}
+      <div className="flex items-center justify-between mt-3.5 gap-2">
+        {tool.badge === "ready" ? (
+          <span className="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#0a2e1a] text-[#4caf82] border border-[#1a5c38] tracking-[0.5px]">
+            {tool.badgeText}
+          </span>
+        ) : (
+          <span className="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#1a2214] text-[#8ab454] border border-[#3a5218] tracking-[0.5px]">
+            {tool.badgeText}
+          </span>
+        )}
+
+        {tool.lastUpdated && (
+          <span className="text-[10px] text-[#3a5a72] shrink-0">
+            Updated {tool.lastUpdated}
+          </span>
+        )}
+      </div>
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import ToolCard from "@/components/ToolCard";
+import ContactBubble from "@/components/ContactBubble";
 
 const tools = [
   {
@@ -8,6 +9,8 @@ const tools = [
     desc: "Calculate EXP MQ And Quest.",
     badge: "ready",
     badgeText: "✓ Ready",
+    updates: ["Added Feature Skip MQ Cost"],
+    lastUpdated: "2025-06-25",
   },
   {
     href: "/tools/item-searching-smart",
@@ -16,6 +19,8 @@ const tools = [
     desc: "Smartly filter items based on stats, type, and other.",
     badge: "ready",
     badgeText: "✓ Ready",
+    updates: ["Added new equip in NPC Quest Einklang"],
+    lastUpdated: "2025-06-25",
   },
 ];
 
@@ -43,6 +48,9 @@ export default function HomePage() {
       <div className="text-center mt-10 text-[#3a5a72] text-xs">
         pelulu-tools &middot; dev by Ayanokoji Kyo
       </div>
+
+      {/* CONTACT BUBBLE */}
+      <ContactBubble />
     </main>
   );
 }
