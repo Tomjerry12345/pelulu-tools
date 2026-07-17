@@ -12642,5 +12642,437 @@
       }
     ],
     "date_adding": "21/06/2026 17:52"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 550
+      },
+      {
+        "stat": "ATK %",
+        "amount": 8
+      },
+      {
+        "stat": "STR %",
+        "amount": 8
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 20
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "ATK UP (VIT %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword II",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 636
+      },
+      {
+        "stat": "ATK %",
+        "amount": 9
+      },
+      {
+        "stat": "STR %",
+        "amount": 9
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 22
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "ATK UP (VIT %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword III",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 727
+      },
+      {
+        "stat": "ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "STR %",
+        "amount": 10
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 24
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "ATK UP (VIT %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword IV",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 825
+      },
+      {
+        "stat": "ATK %",
+        "amount": 11
+      },
+      {
+        "stat": "STR %",
+        "amount": 10
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 26
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "ATK UP (VIT %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword V",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 982
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "STR %",
+        "amount": 11
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 28
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "ATK UP (VIT %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword VI",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 1095
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "STR %",
+        "amount": 12
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 30
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 30
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "ATK UP (VIT %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 550
+      },
+      {
+        "stat": "Potential",
+        "amount": 49
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword II",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 636
+      },
+      {
+        "stat": "Potential",
+        "amount": 52
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 727
+      },
+      {
+        "stat": "Potential",
+        "amount": 55
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 825
+      },
+      {
+        "stat": "Potential",
+        "amount": 59
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 982
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XrRkpGn8/11th-Anniv-Greatsword.jpg",
+    "name": "11th Anniv Greatsword",
+    "type": "2 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 1095
+      },
+      {
+        "stat": "Potential",
+        "amount": 67
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:55"
   }
 ]

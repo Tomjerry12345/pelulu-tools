@@ -10,7 +10,7 @@ const tools = [
     badge: "ready",
     badgeText: "✓ Ready",
     updates: ["Added Feature Skip MQ Cost"],
-    lastUpdated: "2025-06-25",
+    lastUpdated: "2026-06-25",
   },
   {
     href: "/tools/item-searching-smart",
@@ -19,8 +19,11 @@ const tools = [
     desc: "Smartly filter items based on stats, type, and other.",
     badge: "ready",
     badgeText: "✓ Ready",
-    updates: ["Added new equip in NPC Quest Einklang"],
-    lastUpdated: "2025-06-25",
+    updates: [
+      "Added new equip in Anniversary 11th",
+      "Added new arm & xtall in Anniversary 11th",
+    ],
+    lastUpdated: "2026-07-17",
   },
 ];
 

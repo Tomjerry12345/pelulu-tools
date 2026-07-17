@@ -3353,7 +3353,6 @@
       "upgradeInto": ["Vulture"]
     }
   },
-
   {
     "name": "Builder Golem",
     "type": "Enhancer Crysta (Red)",
@@ -3574,7 +3573,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Bubble Bogey"],
+      "upgradeInto": ["Bubble Bogey", "Usan the Ghost Master"],
       "crafting": ["[Book of Magic Warrior] 1 pcs/craft"]
     }
   },
@@ -3798,7 +3797,10 @@
         "monster": "Death Colon (Lv 84)",
         "map": "Vyshed the Tainted Land: Area 2"
       }
-    ]
+    ],
+    "usedFor": {
+      "upgradeInto": ["Weepy Colon"]
+    }
   },
   {
     "name": "Pillar Golem",
@@ -4073,6 +4075,70 @@
     "usedFor": {
       "upgradeFor": ["Vatudo"]
     },
-    "date_adding": "18/09/2026 00:20"
+    "date_adding": "18/07/2026 00:20"
+  },
+  {
+    "name": "Usan the Ghost Master",
+    "type": "Weapon Crysta",
+    "stats": [
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 125
+      },
+      {
+        "stat": "ASPD",
+        "amount": 200
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 200
+      }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Lapin The Necromancer"]
+    },
+    "sources": [
+      {
+        "monster": "EX Arena Entry (11th Anniv)",
+        "map": "EX Arena Entry (11th Anniv)"
+      }
+    ],
+    "date_adding": "17/07/2026 17:20"
+  },
+  {
+    "name": "Weepy Colon",
+    "type": "Weapon Crysta",
+    "stats": [
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Additional Magic %",
+        "amount": 125
+      },
+      {
+        "stat": "ASPD",
+        "amount": 200
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 200
+      }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Death Colon"]
+    },
+    "sources": [
+      {
+        "monster": "EX Arena Entry (11th Anniv)",
+        "map": "EX Arena Entry (11th Anniv)"
+      }
+    ],
+    "date_adding": "17/07/2026 17:42"
   }
 ]

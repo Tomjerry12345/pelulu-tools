@@ -12577,5 +12577,473 @@
       }
     ],
     "date_adding": "18/06/2026 00:40"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 587
+      },
+      {
+        "stat": "ATK %",
+        "amount": 8
+      },
+      {
+        "stat": "AGI %",
+        "amount": 8
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 200
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 10
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "MATK %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 678
+      },
+      {
+        "stat": "ATK %",
+        "amount": 9
+      },
+      {
+        "stat": "AGI %",
+        "amount": 9
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 220
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 12
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "MATK %",
+        "amount": 7
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 776
+      },
+      {
+        "stat": "ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "AGI %",
+        "amount": 10
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 240
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 14
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "MATK %",
+        "amount": 8
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 880
+      },
+      {
+        "stat": "ATK %",
+        "amount": 11
+      },
+      {
+        "stat": "AGI %",
+        "amount": 10
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 260
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 16
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "MATK %",
+        "amount": 9
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 1048
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "AGI %",
+        "amount": 11
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 280
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 18
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "MATK %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 1168
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "AGI %",
+        "amount": 12
+      },
+      {
+        "stat": "Accuracy",
+        "amount": 300
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Floor) %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 20
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "MATK %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 587
+      },
+      {
+        "stat": "Potential",
+        "amount": 49
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 678
+      },
+      {
+        "stat": "Potential",
+        "amount": 52
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 776
+      },
+      {
+        "stat": "Potential",
+        "amount": 55
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 880
+      },
+      {
+        "stat": "Potential",
+        "amount": 59
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 1048
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Sw8hWh1C/11th-Anniv-Halberd.jpg",
+    "name": "11th Anniv Halberd VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 1168
+      },
+      {
+        "stat": "Potential",
+        "amount": 67
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:36"
   }
 ]

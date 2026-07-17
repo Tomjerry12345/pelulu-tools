@@ -14168,5 +14168,479 @@
       }
     ],
     "date_adding": "25/06/2026 21:12"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 367
+      },
+      {
+        "stat": "ATK %",
+        "amount": 8
+      },
+      {
+        "stat": "STR %",
+        "amount": 8
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 5
+      },
+      {
+        "stat": "Magic Device only:",
+        "amount": 0
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 424
+      },
+      {
+        "stat": "ATK %",
+        "amount": 9
+      },
+      {
+        "stat": "STR %",
+        "amount": 9
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 18
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 6
+      },
+      {
+        "stat": "Magic Device only:",
+        "amount": 0
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 12
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 485
+      },
+      {
+        "stat": "ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "STR %",
+        "amount": 10
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 21
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 7
+      },
+      {
+        "stat": "Magic Device only:",
+        "amount": 0
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 14
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 550
+      },
+      {
+        "stat": "ATK %",
+        "amount": 11
+      },
+      {
+        "stat": "STR %",
+        "amount": 11
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 24
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 8
+      },
+      {
+        "stat": "Magic Device only:",
+        "amount": 0
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 16
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 655
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "STR %",
+        "amount": 11
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 27
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 9
+      },
+      {
+        "stat": "Magic Device only:",
+        "amount": 0
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 18
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 730
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "STR %",
+        "amount": 12
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Device only:",
+        "amount": 0
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword",
+    "type": "1 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 367
+      },
+      {
+        "stat": "Potential",
+        "amount": 49
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword II",
+    "type": "1 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 424
+      },
+      {
+        "stat": "Potential",
+        "amount": 52
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword III",
+    "type": "1 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 485
+      },
+      {
+        "stat": "Potential",
+        "amount": 55
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword IV",
+    "type": "1 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 550
+      },
+      {
+        "stat": "Potential",
+        "amount": 59
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword V",
+    "type": "1 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 655
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
+    "name": "11th Anniv Sword VI",
+    "type": "1 Handed Sword",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 730
+      },
+      {
+        "stat": "Potential",
+        "amount": 67
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:53"
   }
 ]

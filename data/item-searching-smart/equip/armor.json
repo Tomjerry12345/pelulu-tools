@@ -2509,6 +2509,39 @@
     ]
   },
   {
+    "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb V [Normal-Male].jpg?v=1741034536",
+    "name": "Anniversary Festive Garb VI",
+    "type": "Armor",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 400
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 4500
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 1500
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ]
+  },
+  {
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniversary Festive Garb VI",
     "type": "Armor",
@@ -2521,7 +2554,69 @@
         "stat": "Potential",
         "amount": 60
       }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
     ]
+  },
+  {
+    "imageUrl": "",
+    "name": "Anniversary Festive Garb VII",
+    "type": "Armor",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 450
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 5100
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 1700
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 34
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 34
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "17/07/2026 17:33"
+  },
+  {
+    "imageUrl": "",
+    "name": "Anniversary Festive Garb VII",
+    "type": "Armor",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 450
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "17/07/2026 17:33"
   },
   {
     "imageUrl": "https://coryn.club/app/8-Antique Mail [Heavy-Female].jpg?v=1741034536",

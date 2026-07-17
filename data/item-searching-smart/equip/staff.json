@@ -13252,5 +13252,131 @@
       }
     ],
     "date_adding": "18/06/2026 00:20"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
+    "name": "11th Anniv Staff",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 367
+      },
+      {
+        "stat": "Potential",
+        "amount": 49
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:45"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
+    "name": "11th Anniv Staff II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 424
+      },
+      {
+        "stat": "Potential",
+        "amount": 52
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:45"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
+    "name": "11th Anniv Staff III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 485
+      },
+      {
+        "stat": "Potential",
+        "amount": 55
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:45"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
+    "name": "11th Anniv Staff IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 550
+      },
+      {
+        "stat": "Potential",
+        "amount": 59
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:45"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
+    "name": "11th Anniv Staff V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 655
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:45"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
+    "name": "11th Anniv Staff VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 730
+      },
+      {
+        "stat": "Potential",
+        "amount": 67
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:45"
   }
 ]

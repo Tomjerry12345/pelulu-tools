@@ -7574,5 +7574,341 @@
         "map": "Halloween Mansion Basement"
       }
     ]
+  },
+  {
+    "name": "11th Anniv Shield",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 76
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 15
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 42
+      },
+      {
+        "stat": "VIT %",
+        "amount": 7
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 12
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 24
+      },
+      {
+        "stat": "Light Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Heavy Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:33"
+  },
+  {
+    "name": "11th Anniv Shield II",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 92
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 16
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 43
+      },
+      {
+        "stat": "VIT %",
+        "amount": 8
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 13
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 26
+      },
+      {
+        "stat": "Light Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Heavy Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:33"
+  },
+  {
+    "name": "11th Anniv Shield III",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 108
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 17
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 44
+      },
+      {
+        "stat": "VIT %",
+        "amount": 9
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 14
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 14
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 28
+      },
+      {
+        "stat": "Light Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Heavy Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:33"
+  },
+  {
+    "name": "11th Anniv Shield IV",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 125
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 18
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 45
+      },
+      {
+        "stat": "VIT %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Light Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Heavy Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:33"
+  },
+  {
+    "name": "11th Anniv Shield V",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 155
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 19
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 46
+      },
+      {
+        "stat": "VIT %",
+        "amount": 11
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 16
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 16
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 32
+      },
+      {
+        "stat": "Light Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Heavy Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:33"
+  },
+  {
+    "name": "11th Anniv Shield VI",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 175
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 19
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 47
+      },
+      {
+        "stat": "VIT %",
+        "amount": 12
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 17
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 17
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 34
+      },
+      {
+        "stat": "Light Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Weapon ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Heavy Armor only:",
+        "amount": 0
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:33"
   }
 ]

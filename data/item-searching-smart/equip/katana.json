@@ -11467,5 +11467,401 @@
       }
     ],
     "date_adding": "28/05/2026 18:10"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 146
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 8
+      },
+      {
+        "stat": "DEX %",
+        "amount": 8
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD",
+        "amount": 600
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 169
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 9
+      },
+      {
+        "stat": "DEX %",
+        "amount": 9
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 12
+      },
+      {
+        "stat": "ASPD",
+        "amount": 700
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 194
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 10
+      },
+      {
+        "stat": "DEX %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 14
+      },
+      {
+        "stat": "ASPD",
+        "amount": 800
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 220
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 11
+      },
+      {
+        "stat": "DEX %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 16
+      },
+      {
+        "stat": "ASPD",
+        "amount": 900
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 262
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 12
+      },
+      {
+        "stat": "DEX %",
+        "amount": 11
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 18
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1000
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 292
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 12
+      },
+      {
+        "stat": "DEX %",
+        "amount": 12
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 20
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1100
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 40
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 146
+      },
+      {
+        "stat": "Potential",
+        "amount": 49
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 169
+      },
+      {
+        "stat": "Potential",
+        "amount": 52
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 194
+      },
+      {
+        "stat": "Potential",
+        "amount": 55
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 220
+      },
+      {
+        "stat": "Potential",
+        "amount": 59
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 262
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/nN7NfNGx/11th-Anniv-Katana.jpg",
+    "name": "11th Anniv Katana VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 292
+      },
+      {
+        "stat": "Potential",
+        "amount": 67
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:26"
   }
 ]

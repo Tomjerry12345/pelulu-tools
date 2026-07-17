@@ -12260,5 +12260,473 @@
       }
     ],
     "date_adding": "25/06/2026 18:48"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 220
+      },
+      {
+        "stat": "ATK %",
+        "amount": 8
+      },
+      {
+        "stat": "DEX %",
+        "amount": 8
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1200
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 40
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 3
+      },
+      {
+        "stat": "Katana only:",
+        "amount": 0
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 254
+      },
+      {
+        "stat": "ATK %",
+        "amount": 9
+      },
+      {
+        "stat": "DEX %",
+        "amount": 9
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1200
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 7
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 40
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 3
+      },
+      {
+        "stat": "Katana only:",
+        "amount": 0
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 291
+      },
+      {
+        "stat": "ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "DEX %",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1200
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 9
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 40
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 3
+      },
+      {
+        "stat": "Katana only:",
+        "amount": 0
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 330
+      },
+      {
+        "stat": "ATK %",
+        "amount": 11
+      },
+      {
+        "stat": "DEX %",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1200
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 11
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 40
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 3
+      },
+      {
+        "stat": "Katana only:",
+        "amount": 0
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 393
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "DEX %",
+        "amount": 11
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1200
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 13
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 40
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 3
+      },
+      {
+        "stat": "Katana only:",
+        "amount": 0
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 438
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "DEX %",
+        "amount": 12
+      },
+      {
+        "stat": "ASPD",
+        "amount": 1200
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 15
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 40
+      },
+      {
+        "stat": "Arrow only:",
+        "amount": 0
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 3
+      },
+      {
+        "stat": "Katana only:",
+        "amount": 0
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 4
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 220
+      },
+      {
+        "stat": "Potential",
+        "amount": 49
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 254
+      },
+      {
+        "stat": "Potential",
+        "amount": 52
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 291
+      },
+      {
+        "stat": "Potential",
+        "amount": 55
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 330
+      },
+      {
+        "stat": "Potential",
+        "amount": 59
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 393
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
+    "name": "11th Anniv Bow VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 438
+      },
+      {
+        "stat": "Potential",
+        "amount": 67
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:51"
   }
 ]

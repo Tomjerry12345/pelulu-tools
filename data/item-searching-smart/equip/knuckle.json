@@ -12887,5 +12887,473 @@
       }
     ],
     "date_adding": "28/05/2026 18:20"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 256
+      },
+      {
+        "stat": "ATK %",
+        "amount": 8
+      },
+      {
+        "stat": "AGI %",
+        "amount": 8
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 20
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Shield only:",
+        "amount": 0
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 10
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 296
+      },
+      {
+        "stat": "ATK %",
+        "amount": 9
+      },
+      {
+        "stat": "AGI %",
+        "amount": 9
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Shield only:",
+        "amount": 0
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 12
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 339
+      },
+      {
+        "stat": "ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "AGI %",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 40
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Shield only:",
+        "amount": 0
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 14
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 385
+      },
+      {
+        "stat": "ATK %",
+        "amount": 11
+      },
+      {
+        "stat": "AGI %",
+        "amount": 10
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 50
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Shield only:",
+        "amount": 0
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 16
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 458
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "AGI %",
+        "amount": 11
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 60
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Shield only:",
+        "amount": 0
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 18
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 511
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "AGI %",
+        "amount": 12
+      },
+      {
+        "stat": "ASPD %",
+        "amount": 70
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 50
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "Shield only:",
+        "amount": 0
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 20
+      },
+      {
+        "stat": "Dagger only:",
+        "amount": 0
+      },
+      {
+        "stat": "Motion Speed %",
+        "amount": 3
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 256
+      },
+      {
+        "stat": "Potential",
+        "amount": 49
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 296
+      },
+      {
+        "stat": "Potential",
+        "amount": 52
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 339
+      },
+      {
+        "stat": "Potential",
+        "amount": 55
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 385
+      },
+      {
+        "stat": "Potential",
+        "amount": 59
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 458
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
+    "name": "11th Anniv Tonfa VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 511
+      },
+      {
+        "stat": "Potential",
+        "amount": 67
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:41"
   }
 ]

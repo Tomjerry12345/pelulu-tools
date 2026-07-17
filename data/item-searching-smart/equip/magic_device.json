@@ -12476,5 +12476,449 @@
       }
     ],
     "date_adding": "25/06/2026 19:33"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 183
+      },
+      {
+        "stat": "Mana Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 8
+      },
+      {
+        "stat": "INT %",
+        "amount": 8
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 80
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "MATK UP (AGI %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 212
+      },
+      {
+        "stat": "Mana Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 9
+      },
+      {
+        "stat": "INT %",
+        "amount": 9
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 12
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 80
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "MATK UP (AGI %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 242
+      },
+      {
+        "stat": "Mana Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 10
+      },
+      {
+        "stat": "INT %",
+        "amount": 10
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 14
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 80
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "MATK UP (AGI %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 275
+      },
+      {
+        "stat": "Mana Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 11
+      },
+      {
+        "stat": "INT %",
+        "amount": 10
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 16
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 80
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "MATK UP (AGI %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 327
+      },
+      {
+        "stat": "Mana Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "INT %",
+        "amount": 11
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 18
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 80
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "MATK UP (AGI %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 365
+      },
+      {
+        "stat": "Mana Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "INT %",
+        "amount": 12
+      },
+      {
+        "stat": "CSPD %",
+        "amount": 100
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 20
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 30
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 80
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 40
+      },
+      {
+        "stat": "MATK UP (AGI %)",
+        "amount": 100
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC]\t\t\t\t\t\t\t\t\tBlacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 183
+      },
+      {
+        "stat": "Potential",
+        "amount": 49
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings II",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 212
+      },
+      {
+        "stat": "Potential",
+        "amount": 52
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings III",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 242
+      },
+      {
+        "stat": "Potential",
+        "amount": 55
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings IV",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 275
+      },
+      {
+        "stat": "Potential",
+        "amount": 59
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings V",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 327
+      },
+      {
+        "stat": "Potential",
+        "amount": 63
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/27FKR5zr/image.png",
+    "name": "11th Anniv Wings VI",
+    "stats": [
+      {
+        "stat": "Base ATK",
+        "amount": 365
+      },
+      {
+        "stat": "Potential",
+        "amount": 67
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[Player]\t\t\t\t\t\t\t\t\tSmith Skill",
+        "map": "-"
+      }
+    ],
+    "date_adding": "09/07/2026 18:43"
   }
 ]
