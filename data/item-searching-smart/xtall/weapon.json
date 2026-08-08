@@ -25,7 +25,10 @@
         "monster": "Doy & Mari (Lv 353)",
         "map": "Wizka Forest : Depths"
       }
-    ]
+    ],
+    "usedFor": {
+      "upgradeFor": ["Don Profundo"]
+    }
   },
   {
     "name": "Zega IX",
@@ -786,7 +789,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Hexter"]
+      "upgradeFor": ["Hexter"],
+      "upgradeInto": ["Doy"]
     }
   },
   {

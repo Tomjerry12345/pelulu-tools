@@ -12486,5 +12486,26 @@
       }
     ],
     "date_adding": "29/05/2026 00:20"
+  },
+  {
+    "name": "Ripple Beachwear",
+    "imageUrl": "https://i.ibb.co.com/RG60qhJj/Ripple-Beachwear.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 99 },
+      { "stat": "MaxMP", "amount": 500 },
+      { "stat": "Damage to Fire %", "amount": 10 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "MATK %", "amount": 12 },
+      { "stat": "Attack Speed", "amount": 1000 },
+      { "stat": "Cast Speed %", "amount": 100 },
+      { "stat": "Wind Resistance %", "amount": -20 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith (Event Summer)",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
   }
 ]

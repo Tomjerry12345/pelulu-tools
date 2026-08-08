@@ -19,11 +19,8 @@ const tools = [
     desc: "Smartly filter items based on stats, type, and other.",
     badge: "ready",
     badgeText: "✓ Ready",
-    updates: [
-      "Added new equip in Anniversary 11th",
-      "Added new arm & xtall in Anniversary 11th",
-    ],
-    lastUpdated: "2026-07-17",
+    updates: ["Added new equip, Xtall in Summer Event"],
+    lastUpdated: "2026-08-08",
   },
 ];
 

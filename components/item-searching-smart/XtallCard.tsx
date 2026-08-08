@@ -245,7 +245,8 @@ export default function XtallCard({ item }: Props) {
 
           {/* Used For */}
           {item.usedFor &&
-            ((item.usedFor.upgradeInto?.length ?? 0) > 0 ||
+            ((item.usedFor.upgradeFor?.length ?? 0) > 0 ||
+              (item.usedFor.upgradeInto?.length ?? 0) > 0 ||
               (item.usedFor.crafting?.length ?? 0) > 0 ||
               (item.usedFor.furniture?.length ?? 0) > 0) && (
               <div>
@@ -253,6 +254,14 @@ export default function XtallCard({ item }: Props) {
                   Used For
                 </div>
                 <div className="flex flex-wrap gap-1.5">
+                  {(item.usedFor.upgradeFor ?? []).map((x, i) => (
+                    <span
+                      key={i}
+                      className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-blue-900/40 text-blue-300 border border-blue-700/40"
+                    >
+                      ↓ {x}
+                    </span>
+                  ))}
                   {(item.usedFor.upgradeInto ?? []).map((x, i) => (
                     <span
                       key={i}

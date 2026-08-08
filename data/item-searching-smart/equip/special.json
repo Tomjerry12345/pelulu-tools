@@ -6101,5 +6101,27 @@
       }
     ],
     "date_adding": "25/06/2026 19:29"
+  },
+  {
+    "name": "Talisman of Avarice",
+    "imageUrl": "",
+    "stats": [
+      { "stat": "Base DEF", "amount": 0 },
+      { "stat": "MaxMP", "amount": 200 },
+      { "stat": "Damage to Fire %", "amount": 2 },
+      { "stat": "Damage to Water %", "amount": 2 },
+      { "stat": "Damage to Wind %", "amount": 2 },
+      { "stat": "Damage to Earth %", "amount": 2 },
+      { "stat": "Damage to Light %", "amount": 2 },
+      { "stat": "Damage to Dark %", "amount": 2 },
+      { "stat": "Revive Time %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Trapsure (Summer Event)",
+        "map": "Ocean Pantry"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
   }
 ]

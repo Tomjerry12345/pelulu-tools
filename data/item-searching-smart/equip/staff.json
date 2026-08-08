@@ -13378,5 +13378,28 @@
       }
     ],
     "date_adding": "09/07/2026 18:45"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/b5q37yMw/Nailed-Bat-Staff.jpg",
+    "name": "Nailed Bat (Staff)",
+    "type": "Staff",
+    "stats": [
+      { "stat": "Base ATK", "amount": 655 },
+      { "stat": "Damage to Neutral %", "amount": 35 },
+      { "stat": "Short Range Damage %", "amount": 12 },
+      { "stat": "Critical Rate", "amount": 100 },
+      { "stat": "Attack Speed %", "amount": 50 },
+      { "stat": "Guard Break %", "amount": 50 },
+      { "stat": "ATK UP (AGI %)", "amount": 100 },
+      { "stat": "With Shield: " },
+      { "stat": "Aggro %", "amount": 100 }
+    ],
+    "sources": [
+      {
+        "monster": "Aba (Event Summer)",
+        "map": "Ocean Pantry: Deepest Area"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
   }
 ]

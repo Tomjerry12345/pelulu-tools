@@ -7910,5 +7910,25 @@
       }
     ],
     "date_adding": "09/07/2026 18:33"
+  },
+  {
+    "name": "Lemon Shield",
+    "imageUrl": "https://i.ibb.co.com/39XYcrXb/Lemon-Shield.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 155 },
+      { "stat": "Guard Recharge %", "amount": 65 },
+      { "stat": "Aggro %", "amount": 40 },
+      { "stat": "Magic Resistance %", "amount": 20 },
+      { "stat": "Magic Barrier", "amount": 6000 },
+      { "stat": "Barrier Cooldown %", "amount": 15 },
+      { "stat": "Water Resistance %", "amount": 10 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith (Event Summer)",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
   }
 ]

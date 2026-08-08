@@ -1072,6 +1072,9 @@
         "amount": 10
       }
     ],
+    "usedFor": {
+      "upgradeInto": ["Mermaid Potum"]
+    },
     "sources": [
       {
         "monster": "Capten Amiya (Lv 227)",
@@ -2361,5 +2364,24 @@
       "upgradeFor": ["Wolkissa"]
     },
     "date_adding": "18/07/2026 01:00"
+  },
+  {
+    "name": "Mermaid Potum",
+    "type": "Special Crysta",
+    "stats": [
+      { "stat": "MaxHP", "amount": 1500 },
+      { "stat": "MaxMP", "amount": 300 },
+      { "stat": "Attack MP Recovery", "amount": 15 }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Captain Amiya"]
+    },
+    "sources": [
+      {
+        "monster": "Mermaid Potum (Lvl 330) (Summer Event)",
+        "map": "Ocean Pantry: Area 3"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
   }
 ]

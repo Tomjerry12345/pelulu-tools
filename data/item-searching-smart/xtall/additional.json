@@ -3292,5 +3292,22 @@
     "usedFor": {
       "upgradeInto": ["Mega Alpoca"]
     }
+  },
+  {
+    "name": "Aba",
+    "type": "Additional Crysta",
+    "stats": [
+      { "stat": "Short Range Damage %", "amount": 12 },
+      { "stat": "Guard Break %", "amount": 15 },
+      { "stat": "With Shield: " },
+      { "stat": "Aggro %", "amount": 15 }
+    ],
+    "sources": [
+      {
+        "monster": "Aba (Event Summer)",
+        "map": "Ocean Pantry: Deepest Area"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
   }
 ]

@@ -34284,5 +34284,171 @@
       }
     ],
     "date_adding": "25/06/2026 21:15"
+  },
+  {
+    "name": "Ripple Swim Ring",
+    "imageUrl": "https://i.ibb.co.com/YFznnp4P/Ripple-Swim-Ring.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 60 },
+      { "stat": "Magic Resistance %", "amount": 20 },
+      { "stat": "Revive Time %", "amount": -20 },
+      { "stat": "Water Resistance %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith (Event Summer)",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "name": "Plumeria Sunglasses",
+    "imageUrl": "https://i.ibb.co.com/CKJ3LWHZ/Plumeria-Sunglasses.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 1 },
+      { "stat": "Critical Rate", "amount": 27 },
+      { "stat": "Physical Pierce %", "amount": 15 },
+      { "stat": "Fire Resistance %", "amount": 10 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith (Event Summer)",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "name": "Neck Strap Sunglasses",
+    "imageUrl": "https://i.ibb.co.com/j9jdC4TH/Neck-Strap-Sunglasses.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 1 },
+      { "stat": "DEX %", "amount": 12 },
+      { "stat": "Magic Pierce %", "amount": 15 },
+      { "stat": "Water Resistance %", "amount": 10 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith (Event Summer)",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "name": "Crab Hairband",
+    "imageUrl": "https://i.ibb.co.com/676mWyRb/Crab-Hairband.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 63 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "DEX %", "amount": 6 },
+      { "stat": "Attack Speed %", "amount": 22 },
+      { "stat": "Reduce Dmg (Bowling) %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith (Event Summer)",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
+  },
+
+  {
+    "name": "Shark Head",
+    "imageUrl": "https://i.ibb.co.com/wFTYKqYy/Shark-Head.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 49 },
+      { "stat": "Short Range Damage %", "amount": 10 },
+      { "stat": "Attack Speed %", "amount": 15 },
+      { "stat": "Wind Resistance %", "amount": -10 }
+    ],
+    "sources": [
+      {
+        "monster": "Orcaray (Summer Event)",
+        "map": "Ocean Pantry"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "name": "Crab Earrings",
+    "imageUrl": "https://i.ibb.co.com/twQmdPS2/Crab-Earrings.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 1 },
+      { "stat": "MaxMP", "amount": 600 },
+      { "stat": "Dodge", "amount": 20 },
+      { "stat": "Dodge %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Fish Potum (Summer Event)",
+        "map": "Ocean Pantry"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "name": "Sea Breeze Anklet",
+    "imageUrl": "https://i.ibb.co.com/JFgyYQFw/Sea-Breeze-Anklet.jpg",
+    "stats": [
+      { "stat": "Base DEF", "amount": 1 },
+      { "stat": "Damage to Fire %", "amount": 12 },
+      { "stat": "Action Speed %", "amount": 5 },
+      { "stat": "Fire Resistance %", "amount": 15 },
+      { "stat": "Wind Resistance %", "amount": -20 }
+    ],
+    "sources": [
+      {
+        "monster": "Mermaid Potum (Lvl 330) (Summer Event)",
+        "map": "Ocean Pantry: Area 3"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/fGY97Cwd/Aba-s-Face.jpg",
+    "name": "Aba's Face",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 61 },
+      { "stat": "Short Range Damage %", "amount": 12 },
+      { "stat": "Physical Pierce %", "amount": 10 },
+      { "stat": "Wind Resistance %", "amount": -15 },
+      { "stat": "With Staffs: " },
+      { "stat": "Physical Pierce %", "amount": 10 },
+      { "stat": "With Knuckles: " },
+      { "stat": "Critical Rate", "amount": 15 }
+    ],
+    "sources": [
+      {
+        "monster": "Aba (Event Summer)",
+        "map": "Ocean Pantry: Deepest Area"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/MkpPBnx9/White-Shark-Thug-Cape.jpg",
+    "name": "White Shark Thug Cape",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 185 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "Action Speed %", "amount": 5 },
+      { "stat": "Fire Resistance %", "amount": -15 },
+      { "stat": "With Two-Handed Swords: " },
+      { "stat": "Action Speed %", "amount": 2 },
+      { "stat": "With Light Armor: " },
+      { "stat": "Attack Speed %", "amount": 25 }
+    ],
+    "sources": [
+      {
+        "monster": "Aba (Event Summer)",
+        "map": "Ocean Pantry: Deepest Area"
+      }
+    ],
+    "date_adding": "08/08/2026 11:39"
   }
 ]
