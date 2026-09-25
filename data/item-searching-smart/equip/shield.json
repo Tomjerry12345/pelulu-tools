@@ -7930,5 +7930,42 @@
       }
     ],
     "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "",
+    "name": "Oyster Shell",
+    "type": "Shield",
+    "stats": [
+      { "stat": "Base DEF", "amount": 75 },
+      { "stat": "MaxHP %", "amount": 20 },
+      { "stat": "Aggro %", "amount": 100 },
+      { "stat": "Water Resistance %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith (Event Autumn)",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "16/09/2026 11:35"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/RG8HLDZ3/Laurel-Shield.jpg",
+    "name": "Laurel Shield",
+    "type": "Shield",
+    "stats": [
+      { "stat": "Base DEF", "amount": 125 },
+      { "stat": "Guard Recharge %", "amount": 23 },
+      { "stat": "Guard Power %", "amount": 40 },
+      { "stat": "Attack Speed %", "amount": 10 },
+      { "stat": "Aggro %", "amount": 15 }
+    ],
+    "sources": [
+      {
+        "monster": "Grapinas (Lv 296)",
+        "map": "Liekki Redlands"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
   }
 ]

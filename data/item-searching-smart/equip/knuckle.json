@@ -13355,5 +13355,28 @@
       }
     ],
     "date_adding": "09/07/2026 18:41"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/fV1RPmkB/Sonbarattle-Knuckle.jpg",
+    "name": "Sonbarattle (Knuckle)",
+    "type": "Knuckle",
+    "stats": [
+      { "stat": "Base ATK", "amount": 458 },
+      { "stat": "Earth Element", "amount": 1 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "Attack Speed %", "amount": 50 },
+      { "stat": "MaxMP", "amount": 500 },
+      { "stat": "Natural MP Regen", "amount": 30 },
+      { "stat": "Physical Resistance %", "amount": 20 },
+      { "stat": "Fractional Barrier %", "amount": 20 },
+      { "stat": "Pet EXP %", "amount": 5 }
+    ],
+    "sources": [
+      {
+        "monster": "Florashroom Petarie",
+        "map": "Event Autumn"
+      }
+    ],
+    "date_adding": "25/09/2026 21:00"
   }
 ]

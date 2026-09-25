@@ -3002,5 +3002,24 @@
         "map": "Sofya City: Blacksmith"
       }
     ]
+  },
+  {
+    "imageUrl": "",
+    "name": "Dark Red Arc Arrow",
+    "type": "Arrow",
+    "stats": [
+      { "stat": "Base ATK", "amount": "245" },
+      { "stat": "Dark Element" },
+      { "stat": "Critical Rate", "amount": 20 },
+      { "stat": "MaxMP", "amount": -100 },
+      { "stat": "Base ATK", "amount": 240 }
+    ],
+    "sources": [
+      {
+        "monster": "Brady (Lv289)",
+        "map": "Ulme Plains"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
   }
 ]

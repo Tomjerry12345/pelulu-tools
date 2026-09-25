@@ -9,8 +9,8 @@ const tools = [
     desc: "Calculate EXP MQ And Quest.",
     badge: "ready",
     badgeText: "✓ Ready",
-    updates: ["Added Feature Skip MQ Cost"],
-    lastUpdated: "2026-06-25",
+    updates: ["New Update MQ Chapter 16"],
+    lastUpdated: "2026-09-25",
   },
   {
     href: "/tools/item-searching-smart",
@@ -19,8 +19,11 @@ const tools = [
     desc: "Smartly filter items based on stats, type, and other.",
     badge: "ready",
     badgeText: "✓ Ready",
-    updates: ["Added new equip, Xtall in Summer Event"],
-    lastUpdated: "2026-08-08",
+    updates: [
+      "Added new equipment in the latest Main Quest update",
+      "Added equip for new boss Event Autumn",
+    ],
+    lastUpdated: "2026-09-25",
   },
 ];
 

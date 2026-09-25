@@ -14642,5 +14642,24 @@
       }
     ],
     "date_adding": "09/07/2026 18:53"
+  },
+  {
+    "imageUrl": "",
+    "name": "Laurel Sword",
+    "type": "1 Handed Sword",
+    "stats": [
+      { "stat": "Base ATK", "amount": 550 },
+      { "stat": "Water Element", "amount": 1 },
+      { "stat": "ATK %", "amount": 10 },
+      { "stat": "Attack Speed", "amount": 300 },
+      { "stat": "Evasion Recharge %", "amount": 25 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
   }
 ]

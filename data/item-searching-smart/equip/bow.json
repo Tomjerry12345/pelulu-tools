@@ -12728,5 +12728,26 @@
       }
     ],
     "date_adding": "09/07/2026 18:51"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/HpN9yVPy/Vatran-Bow.jpg",
+    "name": "Vatran Bow",
+    "type": "Bow",
+    "stats": [
+      { "stat": "Base ATK", "amount": 415 },
+      { "stat": "Fire Element", "amount": 1 },
+      { "stat": "Damage to Earth %", "amount": 15 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "Attack MP Recovery", "amount": 25 },
+      { "stat": "Reduce Dmg (Bullet) %", "amount": 30 },
+      { "stat": "Earth Resistance %", "amount": 30 }
+    ],
+    "sources": [
+      {
+        "monster": "Vatran the Crimson Dragon",
+        "map": "Liekki Redlands : Depths"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
   }
 ]

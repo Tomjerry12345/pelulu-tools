@@ -12507,5 +12507,72 @@
       }
     ],
     "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "",
+    "name": "Imius Coat (Balance)",
+    "type": "Armor",
+    "stats": [
+      { "stat": "Base DEF", "amount": 205 },
+      { "stat": "MaxMP", "amount": 800 },
+      { "stat": "MATK %", "amount": 13 },
+      { "stat": "INT %", "amount": 10 },
+      { "stat": "Magic Pierce %", "amount": 25 },
+      { "stat": "Guard Break %", "amount": 20 },
+      { "stat": "Action Speed %", "amount": 3 },
+      { "stat": "Evasion Recharge %", "amount": 25 },
+      { "stat": "Light Resistance %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Shawkal (Hard Difficult Boss)",
+        "map": "El Scaro"
+      }
+    ],
+    "date_adding": "16/09/2026 10:35"
+  },
+  {
+    "imageUrl": "",
+    "name": "Imius Coat (Soul)",
+    "type": "Armor",
+    "stats": [
+      { "stat": "Base DEF", "amount": 205 },
+      { "stat": "MaxMP", "amount": 800 },
+      { "stat": "ATK %", "amount": 13 },
+      { "stat": "STR %", "amount": 10 },
+      { "stat": "Physical Pierce %", "amount": 25 },
+      { "stat": "Anticipate %", "amount": 20 },
+      { "stat": "Action Speed %", "amount": 3 },
+      { "stat": "Evasion Recharge %", "amount": 25 },
+      { "stat": "Light Resistance %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Shawkal (Hard Difficult Boss)",
+        "map": "El Scaro"
+      }
+    ],
+    "date_adding": "16/09/2026 10:35"
+  },
+  {
+    "imageUrl": "",
+    "name": "Imius Coat",
+    "type": "Armor",
+    "stats": [
+      { "stat": "Base DEF", "amount": 411 },
+      { "stat": "MaxMP", "amount": 800 },
+      { "stat": "Physical Resistance %", "amount": 20 },
+      { "stat": "Magic Resistance %", "amount": 20 },
+      { "stat": "Ailment Resistance %", "amount": 10 },
+      { "stat": "Anticipate %", "amount": 20 },
+      { "stat": "Light Resistance %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Shawkal (Hard Difficult Boss)",
+        "map": "El Scaro"
+      }
+    ],
+    "date_adding": "16/09/2026 10:35"
   }
 ]

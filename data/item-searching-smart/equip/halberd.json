@@ -13045,5 +13045,47 @@
       }
     ],
     "date_adding": "09/07/2026 18:36"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/KpTFBJRV/Vatran-Lance.jpg",
+    "name": "Vatran Lance",
+    "type": "Halberd",
+    "stats": [
+      { "stat": "Base ATK", "amount": 1107 },
+      { "stat": "Fire Element", "amount": 1 },
+      { "stat": "Damage to Earth %", "amount": 15 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "Fractional Barrier %", "amount": 25 },
+      { "stat": "Reduce Dmg (Floor) %", "amount": 30 },
+      { "stat": "Earth Resistance %", "amount": 30 }
+    ],
+    "sources": [
+      {
+        "monster": "Vatran the Crimson Dragon",
+        "map": "Liekki Redlands Depths"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "Mischief Spear",
+    "type": "Halberd",
+    "stats": [
+      { "stat": "Base ATK", "amount": 1076 },
+      { "stat": "Fire Element", "amount": 1 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "AGI %", "amount": 5 },
+      { "stat": "MaxMP", "amount": 300 },
+      { "stat": "Guard Break %", "amount": 30 },
+      { "stat": "Aggro %", "amount": -50 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
   }
 ]

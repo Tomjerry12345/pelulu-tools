@@ -502,7 +502,10 @@
         "monster": "Aubergine Dragon Auvio (Lv 275)",
         "map": "Rakau Plains"
       }
-    ]
+    ],
+    "usedFor": {
+      "upgradeInto": ["Florashroom Petarie"]
+    }
   },
   {
     "name": "Vodre",
@@ -2383,5 +2386,29 @@
       }
     ],
     "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "",
+    "name": "Florashroom Petarie",
+    "type": "Advanced Crysta",
+    "stats": [
+      { "stat": "MaxMP", "amount": 400 },
+      { "stat": "Short Range Damage %", "amount": 6 },
+      { "stat": "Attack Speed", "amount": 600 },
+      { "stat": "Long Range Damage %", "amount": -10 },
+      { "stat": "With Ninjutsu Scroll:" },
+      { "stat": "Unsheathe Attack %", "amount": 6 },
+      { "stat": "Critical Rate", "amount": 10 }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Aubergine Dragon Auvio"]
+    },
+    "sources": [
+      {
+        "monster": "Florashroom Petarie",
+        "map": "Event Autumn"
+      }
+    ],
+    "date_adding": "25/09/2026 21:00"
   }
 ]

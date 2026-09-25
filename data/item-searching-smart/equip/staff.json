@@ -13401,5 +13401,28 @@
       }
     ],
     "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/5hR0MH7R/Sonbarattle-Staff.jpg",
+    "name": "Sonbarattle (Staff)",
+    "type": "Staff",
+    "stats": [
+      { "stat": "Base ATK", "amount": 655 },
+      { "stat": "Earth Element", "amount": 1 },
+      { "stat": "MATK %", "amount": 12 },
+      { "stat": "Cast Speed %", "amount": 50 },
+      { "stat": "MaxMP", "amount": 500 },
+      { "stat": "Natural MP Regen", "amount": 30 },
+      { "stat": "Magic Resistance %", "amount": 20 },
+      { "stat": "Fractional Barrier %", "amount": 20 },
+      { "stat": "Pet EXP %", "amount": 5 }
+    ],
+    "sources": [
+      {
+        "monster": "Florashroom Petarie",
+        "map": "Event Autumn"
+      }
+    ],
+    "date_adding": "25/09/2026 21:00"
   }
 ]

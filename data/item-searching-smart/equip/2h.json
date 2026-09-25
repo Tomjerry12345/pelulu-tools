@@ -13095,5 +13095,24 @@
       }
     ],
     "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "",
+    "name": "Echarpe Blade",
+    "type": "Two-Handed Sword",
+    "stats": [
+      { "stat": "Base ATK", "amount": 825 },
+      { "stat": "Earth Element", "amount": 1 },
+      { "stat": "Damage to Wind %", "amount": 10 },
+      { "stat": "Guard Break %", "amount": 10 },
+      { "stat": "Guard Recharge %", "amount": 25 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
   }
 ]

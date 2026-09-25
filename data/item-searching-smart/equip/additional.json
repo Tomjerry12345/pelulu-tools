@@ -34450,5 +34450,176 @@
       }
     ],
     "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "",
+    "name": "Imius Tiara",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 70 },
+      { "stat": "ATK %", "amount": 13 },
+      { "stat": "Stability %", "amount": 10 },
+      { "stat": "Tumble Unavailable" },
+      { "stat": "Long Range Damage %", "amount": -5 }
+    ],
+    "sources": [
+      {
+        "monster": "Shawkal (Hard Difficult Boss)",
+        "map": "El Scaro"
+      }
+    ],
+    "date_adding": "16/09/2026 10:35"
+  },
+  {
+    "imageUrl": "",
+    "name": "Imius Halo",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Anticipate %", "amount": 15 },
+      { "stat": "Ailment Resistance %", "amount": 15 },
+      { "stat": "Dark Resistance %", "amount": 30 },
+      { "stat": "With Shield: " },
+      { "stat": "Aggro %", "amount": 30 },
+      { "stat": "Anticipate %", "amount": 15 },
+      { "stat": "With Magic Tools: " },
+      { "stat": "Attack Speed", "amount": 600 },
+      { "stat": "Invincible Aid (sec)", "amount": 3 }
+    ],
+    "sources": [
+      {
+        "monster": "Shawkal (Hard Difficult Boss)",
+        "map": "El Scaro"
+      }
+    ],
+    "date_adding": "16/09/2026 10:35"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/mrFrW64C/Fire-Eater-Crest.jpg",
+    "name": "Fire-Eater Crest",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 21 },
+      { "stat": "MaxMP", "amount": 400 },
+      { "stat": "Attack Speed", "amount": 300 },
+      { "stat": "Earth Resistance %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Casuarie (Lv290)",
+        "map": "Ulme Plains"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "Magma Horns",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 21 },
+      { "stat": "Short Range Damage %", "amount": 11 },
+      { "stat": "Guard Break %", "amount": 5 },
+      { "stat": "Earth Resistance %", "amount": 15 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "White Cape",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 60 },
+      { "stat": "Cast Speed %", "amount": 25 },
+      { "stat": "Ailment Resistance %", "amount": 20 },
+      { "stat": "Evasion Recharge %", "amount": 30 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "Fluffy Arm Cuffs",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 68 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "STR %", "amount": 6 },
+      { "stat": "Attack Speed", "amount": 300 },
+      { "stat": "Stability %", "amount": -5 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Qv7cHZHq/Petarie-Flower.jpg",
+    "name": "Petarie Flower",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 49 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "Natural HP Regen", "amount": 40 },
+      { "stat": "Natural MP Regen", "amount": 40 }
+    ],
+    "sources": [
+      {
+        "monster": "Florashroom Petarie",
+        "map": "Event Autumn"
+      }
+    ],
+    "date_adding": "25/09/2026 21:00"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/k2nvcX2n/Petarie-Hat.jpg",
+    "name": "Petarie Hat",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 74 },
+      { "stat": "Unsheathe Attack %", "amount": 12 },
+      { "stat": "AGI %", "amount": 8 },
+      { "stat": "Attack Speed %", "amount": 24 },
+      { "stat": "Fire Resistance %", "amount": -20 }
+    ],
+    "sources": [
+      {
+        "monster": "Florashroom Petarie",
+        "map": "Event Autumn"
+      }
+    ],
+    "date_adding": "25/09/2026 21:00"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/fVwG0jhC/Petarie-Face.jpg",
+    "name": "Petarie Face",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 74 },
+      { "stat": "MaxMP", "amount": 500 },
+      { "stat": "Attack MP Recovery", "amount": 20 },
+      { "stat": "Pet EXP %", "amount": 10 },
+      { "stat": "Ailment Resistance %", "amount": -20 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo (Event Autumn)",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "25/09/2026 21:00"
   }
 ]

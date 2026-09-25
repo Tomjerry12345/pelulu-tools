@@ -11863,5 +11863,45 @@
       }
     ],
     "date_adding": "09/07/2026 18:26"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/B5zPfRJD/Jinrai.jpg",
+    "name": "Jinrai",
+    "type": "Katana",
+    "stats": [
+      { "stat": "Base ATK", "amount": 220 },
+      { "stat": "Wind Element", "amount": 1 },
+      { "stat": "Unsheathe Attack %", "amount": 10 },
+      { "stat": "Accuracy %", "amount": 15 },
+      { "stat": "Reduce Dmg (Floor) %", "amount": 15 }
+    ],
+    "sources": [
+      {
+        "monster": "Jelfy (Lv288)",
+        "map": "Ulme Plains"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "Black Mischief Katana",
+    "type": "Katana",
+    "stats": [
+      { "stat": "Base ATK", "amount": 269 },
+      { "stat": "Fire Element", "amount": 1 },
+      { "stat": "Unsheathe Attack %", "amount": 12 },
+      { "stat": "STR %", "amount": 5 },
+      { "stat": "Physical Pierce %", "amount": 15 },
+      { "stat": "Anticipate %", "amount": 30 },
+      { "stat": "Aggro %", "amount": -50 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "25/09/2026 18:00"
   }
 ]
