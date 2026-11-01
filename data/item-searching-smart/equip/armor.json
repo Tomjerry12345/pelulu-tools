@@ -12574,5 +12574,27 @@
       }
     ],
     "date_adding": "16/09/2026 10:35"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/3JpYVrW/Halloween-Garb-V.jpg",
+    "name": "Halloween Garb V",
+    "type": "Body Armor",
+    "stats": [
+      { "stat": "Base DEF", "amount": 381 },
+      { "stat": "MaxMP", "amount": 500 },
+      { "stat": "Short Range Damage %", "amount": 12 },
+      { "stat": "Critical Rate", "amount": 40 },
+      { "stat": "Critical Rate", "amount": 40 },
+      { "stat": "Dodge %", "amount": 50 },
+      { "stat": "Absolute Dodge %", "amount": 15 },
+      { "stat": "Evasion Recharge %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
   }
 ]

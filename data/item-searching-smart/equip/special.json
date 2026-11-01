@@ -6123,5 +6123,23 @@
       }
     ],
     "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "",
+    "name": "Spirit Dog License",
+    "type": "Special Gear",
+    "stats": [
+      { "stat": "Base DEF", "amount": 0 },
+      { "stat": "MaxMP", "amount": 150 },
+      { "stat": "Aggro %", "amount": 15 },
+      { "stat": "Attack Speed", "amount": 600 }
+    ],
+    "sources": [
+      {
+        "monster": "Gravie (Lv272)",
+        "map": "Mopolica Tower 1F"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
   }
 ]

@@ -12749,5 +12749,29 @@
       }
     ],
     "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/mrTx5ThS/Noctis-Bow.jpg",
+    "name": "Noctis Bow",
+    "type": "Bow",
+    "stats": [
+      { "stat": "Base ATK", "amount": 462 },
+      { "stat": "Dark Element", "amount": 1 },
+      { "stat": "Damage to Light %", "amount": 10 },
+      { "stat": "Short Range Damage %", "amount": 12 },
+      { "stat": "Accuracy %", "amount": 50 },
+      { "stat": "Attack Speed", "amount": 1200 },
+      { "stat": "Action Speed %", "amount": 3 },
+      { "stat": "ATK UP (AGI100%)", "amount": 1 },
+      { "stat": "With Light Armor:" },
+      { "stat": "Evasion Recharge %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Junocs",
+        "map": "Mopolica Tower: Top Floor"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
   }
 ]

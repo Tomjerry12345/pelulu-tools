@@ -13114,5 +13114,30 @@
       }
     ],
     "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/6JnhvR1p/Noctis-Scythe.jpg",
+    "name": "Noctis Scythe",
+    "type": "Two-Handed Sword",
+    "stats": [
+      { "stat": "Base ATK", "amount": 749 },
+      { "stat": "Dark Element", "amount": 1 },
+      { "stat": "Damage to Light %", "amount": 10 },
+      { "stat": "Short Range Damage %", "amount": 12 },
+      { "stat": "Critical Rate", "amount": 50 },
+      { "stat": "Attack Speed %", "amount": 50 },
+      { "stat": "Action Speed %", "amount": 3 },
+      { "stat": "With Magic Tools:" },
+      { "stat": "ATK UP (AGI200%)", "amount": 1 },
+      { "stat": "With Light Armor:" },
+      { "stat": "Evasion Recharge %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Junocs",
+        "map": "Mopolica Tower: Top Floor"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
   }
 ]

@@ -2712,5 +2712,24 @@
       }
     ],
     "date_adding": "25/06/2026 21:17"
+  },
+  {
+    "imageUrl": "",
+    "name": "Steak Knife",
+    "type": "Dagger",
+    "stats": [
+      { "stat": "Base ATK", "amount": 275 },
+      { "stat": "Damage to Wind %", "amount": 5 },
+      { "stat": "Critical Rate", "amount": 10 },
+      { "stat": "Anticipate %", "amount": 3 },
+      { "stat": "Equipment for Evasion", "amount": 1 }
+    ],
+    "sources": [
+      {
+        "monster": "Carneon (Lv270)",
+        "map": "Mopolica Tower 1F"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
   }
 ]

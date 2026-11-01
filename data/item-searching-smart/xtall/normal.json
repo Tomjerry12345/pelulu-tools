@@ -525,6 +525,7 @@
       }
     ],
     "usedFor": {
+      "upgradeInto": ["Blanc"],
       "upgradeFor": ["Mithurna Lynx"]
     }
   },
@@ -4532,5 +4533,26 @@
       }
     ],
     "date_adding": "25/09/2026 19:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "Blanc",
+    "type": "Advanced Crysta",
+    "stats": [
+      { "stat": "Short Range Damage %", "amount": 10 },
+      { "stat": "Stability %", "amount": 5 },
+      { "stat": "Evasion Recharge %", "amount": 5 },
+      { "stat": "Long Range Damage %", "amount": -15 }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Kuffania"]
+    },
+    "sources": [
+      {
+        "monster": "Blanc (Lv320)",
+        "map": "Mopolica Tower 3F"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
   }
 ]
