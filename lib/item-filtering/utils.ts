@@ -233,12 +233,14 @@ export function buildXtallToken(d: XtallItem): string {
 
 export function buildEquipToken(d: {
   name?: string;
+  event?: string;
   _equipType?: string;
   stats?: StatEntry[];
   sources?: Array<{ monster?: string; map?: string }>;
 }): string {
   return [
     d.name ?? "",
+    d.event ?? "",
     d._equipType ?? "",
     (d.stats ?? []).map((s) => s.stat + " " + (s.amount ?? "")).join(" "),
     (d.sources ?? [])

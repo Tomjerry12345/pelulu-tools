@@ -105,6 +105,21 @@ export default function EquipCard({ item }: Props) {
         }`}
         onClick={() => setExpanded((v) => !v)}
       >
+        {/* Event banner — only when the item has an event */}
+        {item.event && (
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-t-[11px] bg-linear-to-r from-yellow-500/25 via-orange-500/15 to-transparent border-b border-yellow-600/30">
+            <span className="text-sm leading-none" aria-hidden="true">
+              ✨
+            </span>
+            <span className="text-[9px] font-bold uppercase tracking-widest text-yellow-500/80">
+              Event
+            </span>
+            <span className="text-xs font-bold text-yellow-200 truncate">
+              {item.event}
+            </span>
+          </div>
+        )}
+
         {/* Head */}
         <div className="flex items-start gap-3 p-3">
           {/* Icon — clickable for lightbox */}

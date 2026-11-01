@@ -13119,6 +13119,7 @@
     "imageUrl": "https://i.ibb.co.com/6JnhvR1p/Noctis-Scythe.jpg",
     "name": "Noctis Scythe",
     "type": "Two-Handed Sword",
+    "event": "Halloween Event",
     "stats": [
       { "stat": "Base ATK", "amount": 749 },
       { "stat": "Dark Element", "amount": 1 },

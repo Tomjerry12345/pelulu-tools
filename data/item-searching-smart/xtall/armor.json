@@ -3331,6 +3331,7 @@
     "imageUrl": "",
     "name": "Junocs",
     "type": "Advanced Crysta",
+    "event": "Halloween Event",
     "stats": [
       { "stat": "Accuracy %", "amount": 25 },
       { "stat": "Critical Rate", "amount": 15 },

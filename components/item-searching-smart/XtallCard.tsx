@@ -81,6 +81,21 @@ export default function XtallCard({ item }: Props) {
       onClick={() => setExpanded((v) => !v)}
       data-type={tc}
     >
+      {/* Event banner — only when the item has an event */}
+      {item.event && (
+        <div className="flex items-center gap-2 px-3 py-1.5 rounded-t-[11px] bg-linear-to-r from-yellow-500/25 via-orange-500/15 to-transparent border-b border-yellow-600/30">
+          <span className="text-sm leading-none" aria-hidden="true">
+            ✨
+          </span>
+          <span className="text-[9px] font-bold uppercase tracking-widest text-yellow-500/80">
+            Event
+          </span>
+          <span className="text-xs font-bold text-yellow-200 truncate">
+            {item.event}
+          </span>
+        </div>
+      )}
+
       {/* Head */}
       <div className="flex items-start gap-3 p-3">
         {/* Crystal icon */}
@@ -101,11 +116,6 @@ export default function XtallCard({ item }: Props) {
             >
               {badgeLabel}
             </span>
-            {item.event && (
-              <span className="inline-block text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-yellow-900/40 text-yellow-300 border border-yellow-700/40">
-                {item.event}
-              </span>
-            )}
           </div>
         </div>
 

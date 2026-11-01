@@ -2716,6 +2716,7 @@
   {
     "imageUrl": "",
     "name": "Steak Knife",
+    "event": "Halloween Event",
     "type": "Dagger",
     "stats": [
       { "stat": "Base ATK", "amount": 275 },

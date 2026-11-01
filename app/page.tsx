@@ -19,11 +19,8 @@ const tools = [
     desc: "Smartly filter items based on stats, type, and other.",
     badge: "ready",
     badgeText: "✓ Ready",
-    updates: [
-      "Added new equipment in the latest Main Quest update",
-      "Added equip for new boss Event Autumn",
-    ],
-    lastUpdated: "2026-09-25",
+    updates: ["Added new equipment Halloween Event"],
+    lastUpdated: "2026-11-01",
   },
 ];
 

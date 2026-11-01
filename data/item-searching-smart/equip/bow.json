@@ -12753,6 +12753,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/mrTx5ThS/Noctis-Bow.jpg",
     "name": "Noctis Bow",
+    "event": "Halloween Event",
     "type": "Bow",
     "stats": [
       { "stat": "Base ATK", "amount": 462 },

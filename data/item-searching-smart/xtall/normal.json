@@ -4538,6 +4538,7 @@
     "imageUrl": "",
     "name": "Blanc",
     "type": "Advanced Crysta",
+    "event": "Halloween Event",
     "stats": [
       { "stat": "Short Range Damage %", "amount": 10 },
       { "stat": "Stability %", "amount": 5 },

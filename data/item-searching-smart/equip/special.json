@@ -6128,6 +6128,7 @@
     "imageUrl": "",
     "name": "Spirit Dog License",
     "type": "Special Gear",
+    "event": "Halloween Event",
     "stats": [
       { "stat": "Base DEF", "amount": 0 },
       { "stat": "MaxMP", "amount": 150 },

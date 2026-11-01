@@ -38,6 +38,7 @@ export interface XtallItem {
 export interface EquipItem {
   name: string;
   imageUrl?: string;
+  event?: string;
   stats?: StatEntry[];
   sources?: SourceEntry[];
   date_adding?: string;
