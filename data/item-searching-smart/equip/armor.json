@@ -12579,6 +12579,7 @@
     "imageUrl": "https://i.ibb.co.com/3JpYVrW/Halloween-Garb-V.jpg",
     "name": "Halloween Garb V",
     "type": "Body Armor",
+    "event": "Halloween Event",
     "stats": [
       { "stat": "Base DEF", "amount": 381 },
       { "stat": "MaxMP", "amount": 500 },
