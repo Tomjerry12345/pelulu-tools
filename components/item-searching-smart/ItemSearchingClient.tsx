@@ -610,7 +610,7 @@ export default function ItemSearchingClient({
                   </code>
                 </div>
                 <div>
-                  <span className="text-gray-500">By location: </span>
+                  <span className="text-gray-500">By Event: </span>
                   <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
                     name event
                   </code>

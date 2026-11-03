@@ -22,7 +22,7 @@ const tools = [
     updates: [
       "Added new equipment Halloween Event",
       "Added feature Show Event",
-      "added feature Search By Event",
+      "Added feature Search By Event",
     ],
     lastUpdated: "2026-11-01",
   },
