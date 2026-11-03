@@ -43,9 +43,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Potumotter II"
-      ]
+      "upgradeFor": ["Potumotter II"]
     }
   },
   {
@@ -70,12 +68,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Potumotter"
-      ],
-      "upgradeInto": [
-        "Potumotter III"
-      ]
+      "upgradeFor": ["Potumotter"],
+      "upgradeInto": ["Potumotter III"]
     }
   },
   {
@@ -103,9 +97,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Broker Goblin"
-      ]
+      "upgradeFor": ["Broker Goblin"]
     }
   },
   {
@@ -163,9 +155,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zeagrysta"
-      ]
+      "upgradeFor": ["Zeagrysta"]
     }
   },
   {
@@ -201,9 +191,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Abyssal Crystal Monster"
-      ]
+      "upgradeInto": ["Abyssal Crystal Monster"]
     }
   },
   {
@@ -325,9 +313,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Crysmort"
-      ]
+      "upgradeFor": ["Crysmort"]
     }
   },
   {
@@ -424,9 +410,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Venena II"
-      ]
+      "upgradeFor": ["Venena II"]
     }
   },
   {
@@ -522,9 +506,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Florashroom Petarie"
-      ]
+      "upgradeInto": ["Florashroom Petarie"]
     }
   },
   {
@@ -596,9 +578,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Volgagon"
-      ]
+      "upgradeFor": ["Volgagon"]
     }
   },
   {
@@ -641,9 +621,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Lalvada"
-      ]
+      "upgradeFor": ["Lalvada"]
     }
   },
   {
@@ -703,12 +681,8 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Velcaroy"
-      ],
-      "crafting": [
-        "Chocolate Ring III 1 pcs/craft"
-      ]
+      "upgradeInto": ["Velcaroy"],
+      "crafting": ["Chocolate Ring III 1 pcs/craft"]
     }
   },
   {
@@ -789,9 +763,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Patissia"
-      ]
+      "upgradeFor": ["Patissia"]
     }
   },
   {
@@ -912,9 +884,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Eerie Crystal"
-      ]
+      "upgradeFor": ["Eerie Crystal"]
     }
   },
   {
@@ -948,9 +918,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Leomino"
-      ]
+      "upgradeInto": ["Leomino"]
     }
   },
   {
@@ -989,12 +957,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Amalgam"
-      ],
-      "upgradeInto": [
-        "Breeta"
-      ]
+      "upgradeFor": ["Amalgam"],
+      "upgradeInto": ["Breeta"]
     }
   },
   {
@@ -1069,9 +1033,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zelbuse"
-      ]
+      "upgradeFor": ["Zelbuse"]
     }
   },
   {
@@ -1099,9 +1061,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Dark Mushroom"
-      ]
+      "upgradeFor": ["Dark Mushroom"]
     }
   },
   {
@@ -1122,9 +1082,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Mermaid Potum"
-      ]
+      "upgradeInto": ["Mermaid Potum"]
     },
     "sources": [
       {
@@ -1244,9 +1202,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Shining Gentleman"
-      ]
+      "upgradeFor": ["Shining Gentleman"]
     }
   },
   {
@@ -1289,12 +1245,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Venena"
-      ],
-      "upgradeInto": [
-        "Humida"
-      ]
+      "upgradeFor": ["Venena"],
+      "upgradeInto": ["Humida"]
     }
   },
   {
@@ -1335,9 +1287,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Violaccoon"
-      ]
+      "upgradeFor": ["Violaccoon"]
     }
   },
   {
@@ -1381,12 +1331,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Tapir"
-      ],
-      "upgradeInto": [
-        "Sicanokami"
-      ]
+      "upgradeFor": ["Tapir"],
+      "upgradeInto": ["Sicanokami"]
     }
   },
   {
@@ -1422,12 +1368,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Deniala"
-      ],
-      "upgradeInto": [
-        "Crysmort"
-      ]
+      "upgradeFor": ["Deniala"],
+      "upgradeInto": ["Crysmort"]
     }
   },
   {
@@ -1507,9 +1449,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Potumotter II"
-      ]
+      "upgradeInto": ["Potumotter II"]
     }
   },
   {
@@ -1536,9 +1476,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Etoise"
-      ]
+      "upgradeInto": ["Etoise"]
     }
   },
   {
@@ -1702,12 +1640,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Bexiz"
-      ],
-      "upgradeInto": [
-        "War Dragon Turba"
-      ]
+      "upgradeFor": ["Bexiz"],
+      "upgradeInto": ["War Dragon Turba"]
     }
   },
   {
@@ -1851,9 +1785,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Venena II"
-      ]
+      "upgradeInto": ["Venena II"]
     }
   },
   {
@@ -1915,12 +1847,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Viscum"
-      ],
-      "upgradeInto": [
-        "Amalgam"
-      ]
+      "upgradeFor": ["Viscum"],
+      "upgradeInto": ["Amalgam"]
     }
   },
   {
@@ -1963,12 +1891,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Ooze"
-      ],
-      "upgradeInto": [
-        "Dominaredor"
-      ]
+      "upgradeFor": ["Ooze"],
+      "upgradeInto": ["Dominaredor"]
     }
   },
   {
@@ -2020,12 +1944,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Eerie Crystal"
-      ],
-      "upgradeInto": [
-        "Patissia"
-      ]
+      "upgradeFor": ["Eerie Crystal"],
+      "upgradeInto": ["Patissia"]
     }
   },
   {
@@ -2064,9 +1984,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Stone Mercenary"
-      ]
+      "upgradeFor": ["Stone Mercenary"]
     }
   },
   {
@@ -2113,9 +2031,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Zelbuse"
-      ]
+      "upgradeInto": ["Zelbuse"]
     }
   },
   {
@@ -2227,9 +2143,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Deniala"
-      ]
+      "upgradeInto": ["Deniala"]
     }
   },
   {
@@ -2260,9 +2174,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Espectro"
-      ]
+      "upgradeInto": ["Espectro"]
     }
   },
   {
@@ -2299,9 +2211,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Sand Bandits Leader"
-      ]
+      "upgradeInto": ["Sand Bandits Leader"]
     }
   },
   {
@@ -2328,9 +2238,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Memecoleous"
-      ]
+      "upgradeInto": ["Memecoleous"]
     }
   },
   {
@@ -2377,9 +2285,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Lalvada"
-      ]
+      "upgradeInto": ["Lalvada"]
     }
   },
   {
@@ -2410,13 +2316,8 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Tapir",
-        "Mysterious Crystal"
-      ],
-      "crafting": [
-        "Magic Crystal Armor 1 pcs/craft"
-      ]
+      "upgradeInto": ["Tapir", "Mysterious Crystal"],
+      "crafting": ["Magic Crystal Armor 1 pcs/craft"]
     }
   },
   {
@@ -2443,12 +2344,8 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Teertocrit"
-      ],
-      "crafting": [
-        "[Book of Darkness] 1 pcs/craft"
-      ]
+      "upgradeInto": ["Teertocrit"],
+      "crafting": ["[Book of Darkness] 1 pcs/craft"]
     }
   },
   {
@@ -2482,9 +2379,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Wolkissa"
-      ]
+      "upgradeFor": ["Wolkissa"]
     },
     "date_adding": "18/07/2026 01:00"
   },
@@ -2507,9 +2402,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Captain Amiya"
-      ]
+      "upgradeFor": ["Captain Amiya"]
     },
     "sources": [
       {
@@ -2554,9 +2447,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Aubergine Dragon Auvio"
-      ]
+      "upgradeFor": ["Aubergine Dragon Auvio"]
     },
     "sources": [
       {
@@ -2565,5 +2456,25 @@
       }
     ],
     "date_adding": "25/09/2026 21:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "Lunar Grace",
+    "type": "Accessory Crysta",
+    "event": "Halloween Event",
+    "stats": [
+      { "stat": "ATK %", "amount": 13 },
+      { "stat": "Accuracy %", "amount": 6 },
+      { "stat": "Action Speed %", "amount": 6 },
+      { "stat": "Evasion Recharge %", "amount": 6 },
+      { "stat": "Water Resistance %", "amount": -18 }
+    ],
+    "sources": [
+      {
+        "monster": "Junocs (Very hard Diff)",
+        "map": "Mopolica Tower: Top Floor"
+      }
+    ],
+    "date_adding": "03/11/2026 11:03"
   }
 ]

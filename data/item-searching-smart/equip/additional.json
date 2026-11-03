@@ -35337,5 +35337,25 @@
       }
     ],
     "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/FkjMZywv/Junoc-s-Hair.jpg",
+    "name": "Junoc's Hair",
+    "type": "Additional",
+    "event": "Halloween Event",
+    "stats": [
+      { "stat": "Base DEF", "amount": 75 },
+      { "stat": "Short Range Damage %", "amount": 13 },
+      { "stat": "Accuracy", "amount": 66 },
+      { "stat": "Stability %", "amount": 6 },
+      { "stat": "Physical Resistance %", "amount": -18 }
+    ],
+    "sources": [
+      {
+        "monster": "Junocs (Very hard Diff)",
+        "map": "Mopolica Tower: Top Floor"
+      }
+    ],
+    "date_adding": "03/11/2026 11:03"
   }
 ]

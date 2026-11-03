@@ -21,6 +21,7 @@ const tools = [
     badgeText: "✓ Ready",
     updates: [
       "Added new equipment Halloween Event",
+      "Added new equipment Boss Junocs (Very Hard Diff)",
       "Added feature Show Event",
       "Added feature Search By Event",
     ],

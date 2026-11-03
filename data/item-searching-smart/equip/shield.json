@@ -8106,5 +8106,27 @@
       }
     ],
     "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/LXqK0B4v/Big-Cat-Cookie.jpg",
+    "name": "Big Cat Cookie",
+    "type": "Shield",
+    "event": "Halloween Event",
+    "stats": [
+      { "stat": "Base DEF", "amount": 153 },
+      { "stat": "Guard Recharge %", "amount": 35 },
+      { "stat": "Evasion Recharge %", "amount": 25 },
+      { "stat": "ATK %", "amount": 2 },
+      { "stat": "Action Speed %", "amount": 4 },
+      { "stat": "Fire Resistance %", "amount": 15 },
+      { "stat": "Light Resistance %", "amount": 15 }
+    ],
+    "sources": [
+      {
+        "monster": "Junocs (Very hard Diff)",
+        "map": "Mopolica Tower: Top Floor"
+      }
+    ],
+    "date_adding": "03/11/2026 11:03"
   }
 ]
