@@ -24,7 +24,7 @@ const tools = [
       "Added feature Show Event",
       "Added feature Search By Event",
     ],
-    lastUpdated: "2026-11-01",
+    lastUpdated: "2026-11-03",
   },
 ];
 
