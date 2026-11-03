@@ -3,6 +3,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Arrow",
     "type": "Arrow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -36,6 +37,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Arrow II",
     "type": "Arrow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -69,6 +71,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Arrow III",
     "type": "Arrow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -102,6 +105,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Arrow IV",
     "type": "Arrow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -717,6 +721,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Dragon Guard Arrow",
     "type": "Arrow",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -861,6 +866,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Driver Bolt",
     "type": "Arrow",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -894,6 +900,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Driver Bolt",
     "type": "Arrow",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -927,6 +934,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Driver Bolt",
     "type": "Arrow",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1464,6 +1472,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Holy Tree Arrow",
     "type": "Arrow",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1642,6 +1651,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Kijimu's Arrow",
     "type": "Arrow",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1724,6 +1734,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Love Arrow",
     "type": "Arrow",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1753,6 +1764,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Lovely Autumn Arrow",
     "type": "Arrow",
+    "event": "Autumn Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1996,6 +2008,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Pearl Sakura Arrow",
     "type": "Arrow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2235,6 +2248,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sakura Princess Arrow",
     "type": "Arrow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2268,6 +2282,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sakura Wind Arrow",
     "type": "Arrow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2430,6 +2445,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Specter Arrow",
     "type": "Arrow",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2920,6 +2936,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Twilight Sakura Arrow",
     "type": "Arrow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3008,11 +3025,25 @@
     "name": "Dark Red Arc Arrow",
     "type": "Arrow",
     "stats": [
-      { "stat": "Base ATK", "amount": "245" },
-      { "stat": "Dark Element" },
-      { "stat": "Critical Rate", "amount": 20 },
-      { "stat": "MaxMP", "amount": -100 },
-      { "stat": "Base ATK", "amount": 240 }
+      {
+        "stat": "Base ATK",
+        "amount": "245"
+      },
+      {
+        "stat": "Dark Element"
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 20
+      },
+      {
+        "stat": "MaxMP",
+        "amount": -100
+      },
+      {
+        "stat": "Base ATK",
+        "amount": 240
+      }
     ],
     "sources": [
       {

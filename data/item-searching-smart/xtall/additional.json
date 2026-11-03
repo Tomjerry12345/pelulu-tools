@@ -385,6 +385,7 @@
   {
     "name": "Castilia",
     "type": "Additional Crysta",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Accuracy %",
@@ -857,6 +858,7 @@
   {
     "name": "Lunadore",
     "type": "Additional Crysta",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Drop Rate %",
@@ -959,6 +961,7 @@
   {
     "name": "Neo Wandering Wheel",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "MATK %",
@@ -1128,6 +1131,7 @@
   {
     "name": "Purro",
     "type": "Additional Crysta",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Drop Rate %",
@@ -1163,6 +1167,7 @@
   {
     "name": "Prudent Blue Shadow",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -1222,6 +1227,7 @@
   {
     "name": "Neewollah",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Critical Damage",
@@ -1340,6 +1346,7 @@
   {
     "name": "Yashiro Azuki's Mom II",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "MATK %",
@@ -1371,6 +1378,7 @@
   {
     "name": "†Dark Lord†",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "ATK %",
@@ -1559,6 +1567,7 @@
   {
     "name": "Garnache",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxHP %",
@@ -1634,6 +1643,7 @@
   {
     "name": "Bovinio",
     "type": "Additional Crysta",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Drop Rate %",
@@ -1650,6 +1660,7 @@
   {
     "name": "Underwater Ruins Monster",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -1869,6 +1880,7 @@
   {
     "name": "Omochi",
     "type": "Additional Crysta",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Drop Rate %",
@@ -1901,6 +1913,7 @@
   {
     "name": "Narumi Hina",
     "type": "Additional Crysta",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "MATK %",
@@ -1976,6 +1989,7 @@
   {
     "name": "Yashiro Azuki's Dad",
     "type": "Additional Crysta",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "ATK %",
@@ -2191,6 +2205,7 @@
   {
     "name": "Grand Pojo",
     "type": "Additional Crysta",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Drop Rate %",
@@ -2274,6 +2289,7 @@
   {
     "name": "Yashiro Azuki's Mom",
     "type": "Additional Crysta",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Physical Resistance %",
@@ -2346,6 +2362,7 @@
   {
     "name": "Zoe",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Critical Damage",
@@ -2438,6 +2455,7 @@
   {
     "name": "Gespenst II",
     "type": "Additional Crysta",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -2596,6 +2614,7 @@
   {
     "name": "Chocolate Ooze II",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxHP %",
@@ -2628,6 +2647,7 @@
   {
     "name": "Perro",
     "type": "Additional Crysta",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Drop Rate %",
@@ -2731,6 +2751,7 @@
   {
     "name": "Jeila",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Critical Damage",
@@ -2807,6 +2828,7 @@
   {
     "name": "Ancient Empress II",
     "type": "Enhancer Crysta (Yellow)",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "MATK %",
@@ -2913,6 +2935,7 @@
   {
     "name": "Chocolate Ooze",
     "type": "Additional Crysta",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxHP %",
@@ -3296,15 +3319,27 @@
   {
     "name": "Aba",
     "type": "Additional Crysta",
+    "event": "Summer Event",
     "stats": [
-      { "stat": "Short Range Damage %", "amount": 12 },
-      { "stat": "Guard Break %", "amount": 15 },
-      { "stat": "With Shield: " },
-      { "stat": "Aggro %", "amount": 15 }
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 15
+      },
+      {
+        "stat": "With Shield: "
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 15
+      }
     ],
     "sources": [
       {
-        "monster": "Aba (Event Summer)",
+        "monster": "Aba",
         "map": "Ocean Pantry: Deepest Area"
       }
     ],

@@ -19,7 +19,11 @@ const tools = [
     desc: "Smartly filter items based on stats, type, and other.",
     badge: "ready",
     badgeText: "✓ Ready",
-    updates: ["Added new equipment Halloween Event"],
+    updates: [
+      "Added new equipment Halloween Event",
+      "Added feature Show Event",
+      "added feature Search By Event",
+    ],
     lastUpdated: "2026-11-01",
   },
 ];

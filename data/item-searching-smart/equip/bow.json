@@ -3,6 +3,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Ghostfire Bow",
     "type": "Bow",
+    "event": "Hanami Event",
     "stats": []
   },
   {
@@ -173,6 +174,7 @@
     "imageUrl": "https://coryn.club/app/9-Pearl Sakura Long Bow .jpg?v=1741034548",
     "name": "Pearl Sakura Long Bow",
     "type": "Bow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -212,6 +214,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -325,6 +328,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -350,6 +354,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -406,6 +411,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [],
     "sources": [
       {
@@ -418,6 +424,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -474,6 +481,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -491,6 +499,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -551,6 +560,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -576,6 +586,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -632,6 +643,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -657,6 +669,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -713,6 +726,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -738,6 +752,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1260,6 +1275,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1289,6 +1305,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1338,6 +1355,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1367,6 +1385,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1416,6 +1435,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1445,6 +1465,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1494,6 +1515,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1523,6 +1545,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1572,6 +1595,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1601,6 +1625,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1650,6 +1675,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1679,6 +1705,7 @@
     "imageUrl": "https://coryn.club/app/9-8th Anniv Bow.jpg?v=1741034548",
     "name": "8th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2051,6 +2078,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2104,6 +2132,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2157,6 +2186,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2209,6 +2239,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2261,6 +2292,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2314,6 +2346,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2367,6 +2400,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2420,6 +2454,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2473,6 +2508,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2518,6 +2554,7 @@
     "imageUrl": "https://coryn.club/app/9-Metriofron.jpg?v=1741034548",
     "name": "Metriofron",
     "type": "Bow",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2551,6 +2588,7 @@
     "imageUrl": "https://coryn.club/app/9-Guard Bone Bow.jpg?v=1741034548",
     "name": "Guard Bone Bow",
     "type": "Bow",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2596,6 +2634,7 @@
     "imageUrl": "https://coryn.club/app/9-Poison Flame Dragon Bow.jpg?v=1741034548",
     "name": "Poison Flame Dragon Bow",
     "type": "Bow",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2886,6 +2925,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2915,6 +2955,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2964,6 +3005,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2993,6 +3035,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3042,6 +3085,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3071,6 +3115,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3120,6 +3165,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3149,6 +3195,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3198,6 +3245,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3227,6 +3275,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3276,6 +3325,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3305,6 +3355,7 @@
     "imageUrl": "https://coryn.club/app/9-7th Anniv Bow.jpg?v=1741034547",
     "name": "7th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3542,6 +3593,7 @@
     "imageUrl": "https://coryn.club/app/9-Pearl Sakura Long Bow .jpg?v=1741034548",
     "name": "Pearl Sakura Long Bow",
     "type": "Bow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3763,6 +3815,7 @@
     "imageUrl": "https://coryn.club/app/9-Metriofron.jpg?v=1741034548",
     "name": "Metriofron",
     "type": "Bow",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3846,6 +3899,7 @@
     "imageUrl": "https://coryn.club/app/9-Nychterida.jpg?v=1741034548",
     "name": "Nychterida",
     "type": "Bow",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3993,6 +4047,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4022,6 +4077,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4078,6 +4134,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4107,6 +4164,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4163,6 +4221,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4192,6 +4251,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4248,6 +4308,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4277,6 +4338,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4333,6 +4395,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4362,6 +4425,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4414,6 +4478,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4443,6 +4508,7 @@
     "imageUrl": "https://coryn.club/app/9-6th Anniv Bow.jpg?v=1741034547",
     "name": "6th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4915,6 +4981,7 @@
     "imageUrl": "https://coryn.club/app/9-Eroded Strahl.jpg?v=1741034548",
     "name": "Eroded Strahl",
     "type": "Bow",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4956,6 +5023,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5009,6 +5077,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5062,6 +5131,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5114,6 +5184,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5166,6 +5237,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5219,6 +5291,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5272,6 +5345,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5325,6 +5399,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5378,6 +5453,7 @@
     "imageUrl": "https://coryn.club/app/9-Latria Bow.jpg?v=1741034548",
     "name": "Latria Bow",
     "type": "Bow",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5532,6 +5608,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow VII",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5561,6 +5638,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5590,6 +5668,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5619,6 +5698,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5648,6 +5728,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5677,6 +5758,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5706,6 +5788,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5735,6 +5818,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow VII",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5784,6 +5868,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5833,6 +5918,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5882,6 +5968,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5927,6 +6014,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5972,6 +6060,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6017,6 +6106,7 @@
     "imageUrl": "https://coryn.club/app/9-5th Anniv Bow.jpg?v=1741034547",
     "name": "5th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6423,6 +6513,7 @@
     "imageUrl": "https://coryn.club/app/9-Zel Shooter.jpg?v=1741034548",
     "name": "Zel Shooter",
     "type": "Bow",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6936,6 +7027,7 @@
     "imageUrl": "https://coryn.club/app/9-Slingshot.jpg?v=1741034548",
     "name": "Slingshot",
     "type": "Bow",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6981,6 +7073,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow IX",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7010,6 +7103,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow VIII",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7039,6 +7133,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow VII",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7068,6 +7163,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7097,6 +7193,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7126,6 +7223,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7155,6 +7253,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7184,6 +7283,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7213,6 +7313,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7242,6 +7343,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow IX",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7287,6 +7389,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow VIII",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7332,6 +7435,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow VII",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7377,6 +7481,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7422,6 +7527,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7463,6 +7569,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7504,6 +7611,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7545,6 +7653,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7586,6 +7695,7 @@
     "imageUrl": "https://coryn.club/app/9-4th Anniv Bow.jpg?v=1741034547",
     "name": "4th Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7820,6 +7930,7 @@
     "imageUrl": "https://coryn.club/app/9-Sakura Shooter.jpg?v=1741034548",
     "name": "Sakura Shooter",
     "type": "Bow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7869,6 +7980,7 @@
     "imageUrl": "https://coryn.club/app/9-Sakura Lantern Bow.jpg?v=1741034548",
     "name": "Sakura Lantern Bow",
     "type": "Bow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7914,6 +8026,7 @@
     "imageUrl": "https://coryn.club/app/9-Rose Choco Bow.jpg?v=1741034548",
     "name": "Rose Choco Bow",
     "type": "Bow",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8012,6 +8125,7 @@
     "imageUrl": "https://coryn.club/app/9-Blaster Bow.jpg?v=1741034548",
     "name": "Blaster Bow",
     "type": "Bow",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8471,6 +8585,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow VII",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8500,6 +8615,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8529,6 +8645,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8558,6 +8675,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8587,6 +8705,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8616,6 +8735,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8645,6 +8765,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8674,6 +8795,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow VII",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8719,6 +8841,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow VI",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8764,6 +8887,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8805,6 +8929,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8846,6 +8971,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8887,6 +9013,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8928,6 +9055,7 @@
     "imageUrl": "https://coryn.club/app/9-3rd Anniv Bow.jpg?v=1741034547",
     "name": "3rd Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8973,6 +9101,7 @@
     "imageUrl": "https://coryn.club/app/9-Iris Ark Bow.jpg?v=1741034548",
     "name": "Iris Ark Bow",
     "type": "Bow",
+    "event": "Rainy Season Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9567,6 +9696,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9596,6 +9726,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9625,6 +9756,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9654,6 +9786,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9683,6 +9816,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9712,6 +9846,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow V",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9753,6 +9888,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow IV",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9794,6 +9930,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9835,6 +9972,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9876,6 +10014,7 @@
     "imageUrl": "https://coryn.club/app/9-2nd Anniv Bow.jpg?v=1741034547",
     "name": "2nd Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10171,6 +10310,7 @@
     "imageUrl": "https://coryn.club/app/9-Cupid Bow.jpg?v=1741034548",
     "name": "Cupid Bow",
     "type": "Bow",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10828,6 +10968,7 @@
     "imageUrl": "https://coryn.club/app/9-1st Anniv Bow.jpg?v=1741034547",
     "name": "1st Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10857,6 +10998,7 @@
     "imageUrl": "https://coryn.club/app/9-1st Anniv Bow.jpg?v=1741034547",
     "name": "1st Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10886,6 +11028,7 @@
     "imageUrl": "https://coryn.club/app/9-1st Anniv Bow.jpg?v=1741034547",
     "name": "1st Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10915,6 +11058,7 @@
     "imageUrl": "https://coryn.club/app/9-1st Anniv Bow.jpg?v=1741034547",
     "name": "1st Anniv Bow III",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10956,6 +11100,7 @@
     "imageUrl": "https://coryn.club/app/9-1st Anniv Bow.jpg?v=1741034547",
     "name": "1st Anniv Bow II",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10997,6 +11142,7 @@
     "imageUrl": "https://coryn.club/app/9-1st Anniv Bow.jpg?v=1741034547",
     "name": "1st Anniv Bow",
     "type": "Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11091,6 +11237,7 @@
     "imageUrl": "https://coryn.club/app/9-Sakura Shooter.jpg?v=1741034548",
     "name": "Sakura Shooter",
     "type": "Bow",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12158,6 +12305,7 @@
     "imageUrl": "https://i.ibb.co.com/JFxtWqWm/Sven-s-Bow.jpg",
     "name": "Sven's Bow",
     "type": "Bow",
+    "event": "Grieving Soul Collab Event",
     "stats": [
       {
         "stat": "Wind Element",
@@ -12264,6 +12412,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12321,6 +12470,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow II",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12378,6 +12528,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow III",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12435,6 +12586,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow IV",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12492,6 +12644,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow V",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12549,6 +12702,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow VI",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12606,6 +12760,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12627,6 +12782,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow II",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12648,6 +12804,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow III",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12669,6 +12826,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow IV",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12690,6 +12848,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow V",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12711,6 +12870,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/XNwm7t1/11th-Anniv-Bow.jpg",
     "name": "11th Anniv Bow VI",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12734,13 +12894,34 @@
     "name": "Vatran Bow",
     "type": "Bow",
     "stats": [
-      { "stat": "Base ATK", "amount": 415 },
-      { "stat": "Fire Element", "amount": 1 },
-      { "stat": "Damage to Earth %", "amount": 15 },
-      { "stat": "ATK %", "amount": 12 },
-      { "stat": "Attack MP Recovery", "amount": 25 },
-      { "stat": "Reduce Dmg (Bullet) %", "amount": 30 },
-      { "stat": "Earth Resistance %", "amount": 30 }
+      {
+        "stat": "Base ATK",
+        "amount": 415
+      },
+      {
+        "stat": "Fire Element",
+        "amount": 1
+      },
+      {
+        "stat": "Damage to Earth %",
+        "amount": 15
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 25
+      },
+      {
+        "stat": "Reduce Dmg (Bullet) %",
+        "amount": 30
+      },
+      {
+        "stat": "Earth Resistance %",
+        "amount": 30
+      }
     ],
     "sources": [
       {
@@ -12756,16 +12937,45 @@
     "event": "Halloween Event",
     "type": "Bow",
     "stats": [
-      { "stat": "Base ATK", "amount": 462 },
-      { "stat": "Dark Element", "amount": 1 },
-      { "stat": "Damage to Light %", "amount": 10 },
-      { "stat": "Short Range Damage %", "amount": 12 },
-      { "stat": "Accuracy %", "amount": 50 },
-      { "stat": "Attack Speed", "amount": 1200 },
-      { "stat": "Action Speed %", "amount": 3 },
-      { "stat": "ATK UP (AGI100%)", "amount": 1 },
-      { "stat": "With Light Armor:" },
-      { "stat": "Evasion Recharge %", "amount": 20 }
+      {
+        "stat": "Base ATK",
+        "amount": 462
+      },
+      {
+        "stat": "Dark Element",
+        "amount": 1
+      },
+      {
+        "stat": "Damage to Light %",
+        "amount": 10
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 50
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 1200
+      },
+      {
+        "stat": "Action Speed %",
+        "amount": 3
+      },
+      {
+        "stat": "ATK UP (AGI100%)",
+        "amount": 1
+      },
+      {
+        "stat": "With Light Armor:"
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 20
+      }
     ],
     "sources": [
       {

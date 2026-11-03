@@ -3,12 +3,14 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Ghostfire Staff",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": []
   },
   {
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Beastmaster Scroll",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -587,6 +589,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [],
     "sources": [
       {
@@ -603,6 +606,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -725,6 +729,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -750,6 +755,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -806,6 +812,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -831,6 +838,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -887,6 +895,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -912,6 +921,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -964,6 +974,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -989,6 +1000,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1045,6 +1057,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1070,6 +1083,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1126,6 +1140,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1151,6 +1166,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1744,6 +1760,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff VI.jpg?v=1741034503",
     "name": "8th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1773,6 +1790,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff VI.jpg?v=1741034503",
     "name": "8th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1822,6 +1840,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff V.jpg?v=1741034503",
     "name": "8th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1851,6 +1870,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff V.jpg?v=1741034503",
     "name": "8th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1900,6 +1920,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff IV.jpg?v=1741034503",
     "name": "8th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1929,6 +1950,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff IV.jpg?v=1741034503",
     "name": "8th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1978,6 +2000,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff III.jpg?v=1741034503",
     "name": "8th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2007,6 +2030,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff III.jpg?v=1741034503",
     "name": "8th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2056,6 +2080,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff II.jpg?v=1741034503",
     "name": "8th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2085,6 +2110,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff II.jpg?v=1741034503",
     "name": "8th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2134,6 +2160,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff.jpg?v=1741034503",
     "name": "8th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2163,6 +2190,7 @@
     "imageUrl": "https://coryn.club/app/19-8th Anniv Staff.jpg?v=1741034503",
     "name": "8th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2497,6 +2525,7 @@
     "imageUrl": "https://coryn.club/app/19-Sakura Warrior Staff.jpg?v=1741034504",
     "name": "Sakura Warrior Staff",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2549,6 +2578,7 @@
     "imageUrl": "https://coryn.club/app/19-Sakura Warrior Staff.jpg?v=1741034504",
     "name": "Sakura Warrior Staff",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2601,6 +2631,7 @@
     "imageUrl": "https://coryn.club/app/19-Sakura Warrior Staff.jpg?v=1741034504",
     "name": "Sakura Warrior Staff",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2653,6 +2684,7 @@
     "imageUrl": "https://coryn.club/app/19-Shovel Staff.jpg?v=1741034505",
     "name": "Shovel Staff",
     "type": "Staff",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2815,6 +2847,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2868,6 +2901,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2921,6 +2955,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2974,6 +3009,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3027,6 +3063,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3080,6 +3117,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3133,6 +3171,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3186,6 +3225,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3239,6 +3279,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3284,6 +3325,7 @@
     "imageUrl": "https://coryn.club/app/19-Reticencia.jpg?v=1741034504",
     "name": "Reticencia",
     "type": "Staff",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3317,6 +3359,7 @@
     "imageUrl": "https://coryn.club/app/19-Potum Staff.jpg?v=1741034504",
     "name": "Potum Staff",
     "type": "Staff",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3620,6 +3663,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3649,6 +3693,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3698,6 +3743,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3727,6 +3773,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3776,6 +3823,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3805,6 +3853,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3854,6 +3903,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3883,6 +3933,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3932,6 +3983,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3961,6 +4013,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4010,6 +4063,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4039,6 +4093,7 @@
     "imageUrl": "https://coryn.club/app/19-7th Anniv Staff.jpg?v=1741034503",
     "name": "7th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4092,6 +4147,7 @@
     "imageUrl": "https://coryn.club/app/19-Pearl Sakura Staff.jpg?v=1741034504",
     "name": "Pearl Sakura Staff",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4272,6 +4328,7 @@
     "imageUrl": "https://coryn.club/app/19-Lovely Wand.jpg?v=1741034504",
     "name": "Lovely Wand",
     "type": "Staff",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4473,6 +4530,7 @@
     "imageUrl": "https://coryn.club/app/19-Reticencia.jpg?v=1741034504",
     "name": "Reticencia",
     "type": "Staff",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4593,6 +4651,7 @@
     "imageUrl": "https://coryn.club/app/19-Phillip's Microphone.jpg?v=1741034504",
     "name": "Phillip's Microphone",
     "type": "Staff",
+    "event": "Eagle Talon Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4630,6 +4689,7 @@
     "imageUrl": "https://coryn.club/app/19-Ghost Candy Staff.jpg?v=1741034503",
     "name": "Ghost Candy Staff",
     "type": "Staff",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4761,6 +4821,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4786,6 +4847,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4838,6 +4900,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4863,6 +4926,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4915,6 +4979,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4940,6 +5005,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4992,6 +5058,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5017,6 +5084,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5069,6 +5137,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5094,6 +5163,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5142,6 +5212,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5167,6 +5238,7 @@
     "imageUrl": "https://coryn.club/app/19-6th Anniv Staff.jpg?v=1741034503",
     "name": "6th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5291,6 +5363,7 @@
     "imageUrl": "https://coryn.club/app/19-Iris Ark Staff.jpg?v=1741034503",
     "name": "Iris Ark Staff",
     "type": "Staff",
+    "event": "Rainy Season Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5410,6 +5483,7 @@
     "imageUrl": "https://coryn.club/app/19-Pom Pom Staff Mace.jpg?v=1741034504",
     "name": "Pom Pom Staff Mace",
     "type": "Staff",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5726,6 +5800,7 @@
     "imageUrl": "https://coryn.club/app/19-Staff of Cold Serenity.jpg?v=1741034505",
     "name": "Staff of Cold Serenity",
     "type": "Staff",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5890,6 +5965,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5931,6 +6007,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5980,6 +6057,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6029,6 +6107,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6078,6 +6157,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6127,6 +6207,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6176,6 +6257,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6225,6 +6307,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6274,6 +6357,7 @@
     "imageUrl": "https://coryn.club/app/19-Eternal Melody Staff.jpg?v=1741034503",
     "name": "Eternal Melody Staff",
     "type": "Staff",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6569,6 +6653,7 @@
     "imageUrl": "https://coryn.club/app/19-Seadevil Staff.jpg?v=1741034504",
     "name": "Seadevil Staff",
     "type": "Staff",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6687,6 +6772,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff VII",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6712,6 +6798,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6737,6 +6824,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6762,6 +6850,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6787,6 +6876,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6812,6 +6902,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6837,6 +6928,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6862,6 +6954,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff VII",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6907,6 +7000,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6952,6 +7046,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6997,6 +7092,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7038,6 +7134,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7079,6 +7176,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7120,6 +7218,7 @@
     "imageUrl": "https://coryn.club/app/19-5th Anniv Staff.jpg?v=1741034503",
     "name": "5th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7464,6 +7563,7 @@
     "imageUrl": "https://coryn.club/app/19-Lightning Flame.jpg?v=1741034504",
     "name": "Lightning Flame",
     "type": "Staff",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7557,6 +7657,7 @@
     "imageUrl": "https://coryn.club/app/19-Choco Parfait Staff.jpg?v=1741034503",
     "name": "Choco Parfait Staff",
     "type": "Staff",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8065,6 +8166,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff IX",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8090,6 +8192,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff VIII",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8115,6 +8218,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff VII",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8140,6 +8244,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8165,6 +8270,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8190,6 +8296,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8215,6 +8322,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8240,6 +8348,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8265,6 +8374,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8290,6 +8400,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff IX",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8331,6 +8442,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff VIII",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8372,6 +8484,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff VII",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8413,6 +8526,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8454,6 +8568,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8491,6 +8606,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8528,6 +8644,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8565,6 +8682,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8602,6 +8720,7 @@
     "imageUrl": "https://coryn.club/app/19-4th Anniv Staff.jpg?v=1741034503",
     "name": "4th Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8766,6 +8885,7 @@
     "imageUrl": "https://coryn.club/app/19-Sakura Staff.jpg?v=1741034504",
     "name": "Sakura Staff",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8811,6 +8931,7 @@
     "imageUrl": "https://coryn.club/app/19-Sakura Lantern Staff.jpg?v=1741034504",
     "name": "Sakura Lantern Staff",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8983,6 +9104,7 @@
     "imageUrl": "https://coryn.club/app/19-Sacred Ice Staff.jpg?v=1741034504",
     "name": "Sacred Ice Staff",
     "type": "Staff",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9068,6 +9190,7 @@
     "imageUrl": "https://coryn.club/app/19-Sacred Ice Staff.jpg?v=1741034504",
     "name": "Sacred Ice Staff",
     "type": "Staff",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9153,6 +9276,7 @@
     "imageUrl": "https://coryn.club/app/19-Sacred Ice Staff.jpg?v=1741034504",
     "name": "Sacred Ice Staff",
     "type": "Staff",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9530,6 +9654,7 @@
     "imageUrl": "https://coryn.club/app/19-Candy Coryn Staff.jpg?v=1741034503",
     "name": "Candy Coryn Staff",
     "type": "Staff",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9632,6 +9757,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff VII",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9657,6 +9783,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9682,6 +9809,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9707,6 +9835,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9732,6 +9861,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9757,6 +9887,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9782,6 +9913,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9807,6 +9939,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff VII",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9848,6 +9981,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff VI",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9889,6 +10023,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9926,6 +10061,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9963,6 +10099,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10000,6 +10137,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10037,6 +10175,7 @@
     "imageUrl": "https://coryn.club/app/19-3rd Anniv Staff.jpg?v=1741034503",
     "name": "3rd Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10390,6 +10529,7 @@
     "imageUrl": "https://coryn.club/app/19-Bexiz Staff.jpg?v=1741034503",
     "name": "Bexiz Staff",
     "type": "Staff",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10562,6 +10702,7 @@
     "imageUrl": "https://coryn.club/app/19-Queen Staff (Potum).jpg?v=1741034504",
     "name": "Queen Staff (Potum)",
     "type": "Staff",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10648,6 +10789,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10673,6 +10815,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10698,6 +10841,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10723,6 +10867,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10748,6 +10893,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10773,6 +10919,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff V",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10810,6 +10957,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff IV",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10847,6 +10995,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10884,6 +11033,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10921,6 +11071,7 @@
     "imageUrl": "https://coryn.club/app/19-2nd Anniv Staff.jpg?v=1741034502",
     "name": "2nd Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11905,6 +12056,7 @@
     "imageUrl": "https://coryn.club/app/19-1st Anniv Staff.jpg?v=1741034502",
     "name": "1st Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11930,6 +12082,7 @@
     "imageUrl": "https://coryn.club/app/19-1st Anniv Staff.jpg?v=1741034502",
     "name": "1st Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11955,6 +12108,7 @@
     "imageUrl": "https://coryn.club/app/19-1st Anniv Staff.jpg?v=1741034502",
     "name": "1st Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11980,6 +12134,7 @@
     "imageUrl": "https://coryn.club/app/19-1st Anniv Staff.jpg?v=1741034502",
     "name": "1st Anniv Staff III",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12017,6 +12172,7 @@
     "imageUrl": "https://coryn.club/app/19-1st Anniv Staff.jpg?v=1741034502",
     "name": "1st Anniv Staff II",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12054,6 +12210,7 @@
     "imageUrl": "https://coryn.club/app/19-1st Anniv Staff.jpg?v=1741034502",
     "name": "1st Anniv Staff",
     "type": "Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12193,6 +12350,7 @@
     "imageUrl": "https://coryn.club/app/19-Sakura Staff.jpg?v=1741034504",
     "name": "Sakura Staff",
     "type": "Staff",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13185,6 +13343,7 @@
     "imageUrl": "https://i.ibb.co.com/fYwm5WnS/Lucia-s-Cane.jpg",
     "name": "Lucia's Cane",
     "type": "Staff",
+    "event": "Grieving Soul Collab Event",
     "stats": [
       {
         "stat": "Dark Element",
@@ -13256,6 +13415,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
     "name": "11th Anniv Staff",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13277,6 +13437,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
     "name": "11th Anniv Staff II",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13298,6 +13459,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
     "name": "11th Anniv Staff III",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13319,6 +13481,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
     "name": "11th Anniv Staff IV",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13340,6 +13503,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
     "name": "11th Anniv Staff V",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13361,6 +13525,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/mV7vgTzV/11th-Anniv-Staff.jpg",
     "name": "11th Anniv Staff VI",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13383,16 +13548,43 @@
     "imageUrl": "https://i.ibb.co.com/b5q37yMw/Nailed-Bat-Staff.jpg",
     "name": "Nailed Bat (Staff)",
     "type": "Staff",
+    "event": "Summer Event",
     "stats": [
-      { "stat": "Base ATK", "amount": 655 },
-      { "stat": "Damage to Neutral %", "amount": 35 },
-      { "stat": "Short Range Damage %", "amount": 12 },
-      { "stat": "Critical Rate", "amount": 100 },
-      { "stat": "Attack Speed %", "amount": 50 },
-      { "stat": "Guard Break %", "amount": 50 },
-      { "stat": "ATK UP (AGI %)", "amount": 100 },
-      { "stat": "With Shield: " },
-      { "stat": "Aggro %", "amount": 100 }
+      {
+        "stat": "Base ATK",
+        "amount": 655
+      },
+      {
+        "stat": "Damage to Neutral %",
+        "amount": 35
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 100
+      },
+      {
+        "stat": "Attack Speed %",
+        "amount": 50
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 50
+      },
+      {
+        "stat": "ATK UP (AGI %)",
+        "amount": 100
+      },
+      {
+        "stat": "With Shield: "
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 100
+      }
     ],
     "sources": [
       {
@@ -13406,16 +13598,44 @@
     "imageUrl": "https://i.ibb.co.com/5hR0MH7R/Sonbarattle-Staff.jpg",
     "name": "Sonbarattle (Staff)",
     "type": "Staff",
+    "event": "Autumn Event",
     "stats": [
-      { "stat": "Base ATK", "amount": 655 },
-      { "stat": "Earth Element", "amount": 1 },
-      { "stat": "MATK %", "amount": 12 },
-      { "stat": "Cast Speed %", "amount": 50 },
-      { "stat": "MaxMP", "amount": 500 },
-      { "stat": "Natural MP Regen", "amount": 30 },
-      { "stat": "Magic Resistance %", "amount": 20 },
-      { "stat": "Fractional Barrier %", "amount": 20 },
-      { "stat": "Pet EXP %", "amount": 5 }
+      {
+        "stat": "Base ATK",
+        "amount": 655
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Cast Speed %",
+        "amount": 50
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Natural MP Regen",
+        "amount": 30
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 20
+      },
+      {
+        "stat": "Pet EXP %",
+        "amount": 5
+      }
     ],
     "sources": [
       {

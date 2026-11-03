@@ -3,6 +3,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Ghostfire Knuckles",
     "type": "Knuckles",
+    "event": "Hanami Event",
     "stats": []
   },
   {
@@ -328,6 +329,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Tonfa VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -388,6 +390,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Tonfa VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -751,6 +754,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -776,6 +780,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -832,6 +837,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -857,6 +863,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -913,6 +920,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -938,6 +946,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -994,6 +1003,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1019,6 +1029,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1075,6 +1086,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1100,6 +1112,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1156,6 +1169,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1181,6 +1195,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1610,6 +1625,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1639,6 +1655,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1688,6 +1705,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1717,6 +1735,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1766,6 +1785,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1795,6 +1815,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1844,6 +1865,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1873,6 +1895,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1922,6 +1945,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1951,6 +1975,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2000,6 +2025,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2029,6 +2055,7 @@
     "imageUrl": "https://coryn.club/app/13-8th Anniv Knuckles.jpg?v=1741034497",
     "name": "8th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2283,6 +2310,7 @@
     "imageUrl": "https://coryn.club/app/13-Salmon Jerky Knuckles.jpg?v=1741034498",
     "name": "Salmon Jerky Knuckles",
     "type": "Knuckles",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2332,6 +2360,7 @@
     "imageUrl": "https://coryn.club/app/13-Ski Gloves.jpg?v=1741034499",
     "name": "Ski Gloves",
     "type": "Knuckles",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2377,6 +2406,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2430,6 +2460,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2483,6 +2514,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2536,6 +2568,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2589,6 +2622,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2642,6 +2676,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2695,6 +2730,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2748,6 +2784,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2801,6 +2838,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2846,6 +2884,7 @@
     "imageUrl": "https://coryn.club/app/13-Dignidad.jpg?v=1741034497",
     "name": "Dignidad",
     "type": "Knuckles",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3217,6 +3256,7 @@
     "imageUrl": "https://coryn.club/app/13-Dango & Dango.jpg?v=1741034497",
     "name": "Dango & Dango",
     "type": "Knuckles",
+    "event": "Otsukimi Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3254,6 +3294,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3283,6 +3324,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3332,6 +3374,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3361,6 +3404,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3410,6 +3454,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3439,6 +3484,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3488,6 +3534,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3517,6 +3564,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3566,6 +3614,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3595,6 +3644,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3644,6 +3694,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3673,6 +3724,7 @@
     "imageUrl": "https://coryn.club/app/13-7th Anniv Knuckles.jpg?v=1741034497",
     "name": "7th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3771,6 +3823,7 @@
     "imageUrl": "https://coryn.club/app/13-Pearl Sakura Gloves.jpg?v=1741034498",
     "name": "Pearl Sakura Gloves",
     "type": "Knuckles",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4258,6 +4311,7 @@
     "imageUrl": "https://coryn.club/app/13-Dignidad.jpg?v=1741034497",
     "name": "Dignidad",
     "type": "Knuckles",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4382,6 +4436,7 @@
     "imageUrl": "https://coryn.club/app/13-DX Bomber Blockers.jpg?v=1741034497",
     "name": "DX Bomber Blockers",
     "type": "Knuckles",
+    "event": "Eagle Talon Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4423,6 +4478,7 @@
     "imageUrl": "https://coryn.club/app/13-Black Wing Knuckles.jpg?v=1741034497",
     "name": "Black Wing Knuckles",
     "type": "Knuckles",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4585,6 +4641,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4610,6 +4667,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4662,6 +4720,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4687,6 +4746,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4739,6 +4799,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4764,6 +4825,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4816,6 +4878,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4841,6 +4904,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4893,6 +4957,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4918,6 +4983,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4966,6 +5032,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4991,6 +5058,7 @@
     "imageUrl": "https://coryn.club/app/13-6th Anniv Knuckles.jpg?v=1741034497",
     "name": "6th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5398,6 +5466,7 @@
     "imageUrl": "https://coryn.club/app/13-Tonfa of Cold Serenity.jpg?v=1741034499",
     "name": "Tonfa of Cold Serenity",
     "type": "Knuckles",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5631,6 +5700,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5680,6 +5750,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5729,6 +5800,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5778,6 +5850,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5827,6 +5900,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5876,6 +5950,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5925,6 +6000,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5974,6 +6050,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6023,6 +6100,7 @@
     "imageUrl": "https://coryn.club/app/13-Duplex Knuckles.jpg?v=1741034497",
     "name": "Duplex Knuckles",
     "type": "Knuckles",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6128,6 +6206,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles VII",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6153,6 +6232,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6178,6 +6258,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6203,6 +6284,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6228,6 +6310,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6253,6 +6336,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6278,6 +6362,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6303,6 +6388,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles VII",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6348,6 +6434,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6393,6 +6480,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6438,6 +6526,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6479,6 +6568,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6520,6 +6610,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6561,6 +6652,7 @@
     "imageUrl": "https://coryn.club/app/13-5th Anniv Knuckles.jpg?v=1741034497",
     "name": "5th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6836,6 +6928,7 @@
     "imageUrl": "https://coryn.club/app/13-Crystal Knuckles.jpg?v=1741034497",
     "name": "Crystal Knuckles",
     "type": "Knuckles",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7206,6 +7299,7 @@
     "imageUrl": "https://coryn.club/app/13-Crab Pincers.jpg?v=1741034497",
     "name": "Crab Pincers",
     "type": "Knuckles",
+    "event": "Otsukimi Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7362,6 +7456,7 @@
     "imageUrl": "https://coryn.club/app/13-Toy Gun.jpg?v=1741034499",
     "name": "Toy Gun",
     "type": "Knuckles",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7407,6 +7502,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles IX",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7432,6 +7528,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles VIII",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7457,6 +7554,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles VII",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7482,6 +7580,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7507,6 +7606,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7532,6 +7632,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7557,6 +7658,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7582,6 +7684,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7607,6 +7710,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7632,6 +7736,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles IX",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7673,6 +7778,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles VIII",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7714,6 +7820,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles VII",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7755,6 +7862,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7796,6 +7904,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7833,6 +7942,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7870,6 +7980,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7907,6 +8018,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7944,6 +8056,7 @@
     "imageUrl": "https://coryn.club/app/13-4th Anniv Knuckles.jpg?v=1741034497",
     "name": "4th Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8095,6 +8208,7 @@
     "imageUrl": "https://coryn.club/app/13-Sakura Gloves.jpg?v=1741034498",
     "name": "Sakura Gloves",
     "type": "Knuckles",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8140,6 +8254,7 @@
     "imageUrl": "https://coryn.club/app/13-Sakura Lantern Knuckles.jpg?v=1741034498",
     "name": "Sakura Lantern Knuckles",
     "type": "Knuckles",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8346,6 +8461,7 @@
     "imageUrl": "https://coryn.club/app/13-Mad Palms.jpg?v=1741034498",
     "name": "Mad Palms",
     "type": "Knuckles",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8395,6 +8511,7 @@
     "imageUrl": "https://coryn.club/app/13-Sacred Ice Claws.jpg?v=1741034498",
     "name": "Sacred Ice Claws",
     "type": "Knuckles",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8480,6 +8597,7 @@
     "imageUrl": "https://coryn.club/app/13-Sacred Ice Claws.jpg?v=1741034498",
     "name": "Sacred Ice Claws",
     "type": "Knuckles",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8565,6 +8683,7 @@
     "imageUrl": "https://coryn.club/app/13-Sacred Ice Claws.jpg?v=1741034498",
     "name": "Sacred Ice Claws",
     "type": "Knuckles",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8910,6 +9029,7 @@
     "imageUrl": "https://coryn.club/app/13-Twin Eagles.jpg?v=1741034499",
     "name": "Twin Eagles",
     "type": "Knuckles",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9277,6 +9397,7 @@
     "imageUrl": "https://coryn.club/app/13-Beer Mugs.jpg?v=1741034497",
     "name": "Beer Mugs",
     "type": "Knuckles",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9375,6 +9496,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles VII",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9400,6 +9522,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9425,6 +9548,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9450,6 +9574,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9475,6 +9600,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9500,6 +9626,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9525,6 +9652,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9550,6 +9678,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles VII",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9591,6 +9720,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles VI",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9632,6 +9762,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9669,6 +9800,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9706,6 +9838,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9743,6 +9876,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -9780,6 +9914,7 @@
     "imageUrl": "https://coryn.club/app/13-3rd Anniv Knuckles.jpg?v=1741034496",
     "name": "3rd Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10227,6 +10362,7 @@
     "imageUrl": "https://coryn.club/app/13-Emeldia.jpg?v=1741034497",
     "name": "Emeldia",
     "type": "Knuckles",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10383,6 +10519,7 @@
     "imageUrl": "https://coryn.club/app/13-Ghost Puppets.jpg?v=1741034498",
     "name": "Ghost Puppets",
     "type": "Knuckles",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10544,6 +10681,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10569,6 +10707,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10594,6 +10733,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10619,6 +10759,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10644,6 +10785,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10669,6 +10811,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles V",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10706,6 +10849,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles IV",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10743,6 +10887,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10780,6 +10925,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10817,6 +10963,7 @@
     "imageUrl": "https://coryn.club/app/13-2nd Anniv Knuckles.jpg?v=1741034496",
     "name": "2nd Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11585,6 +11732,7 @@
     "imageUrl": "https://coryn.club/app/13-1st Anniv Knuckles.jpg?v=1741034496",
     "name": "1st Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11610,6 +11758,7 @@
     "imageUrl": "https://coryn.club/app/13-1st Anniv Knuckles.jpg?v=1741034496",
     "name": "1st Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11635,6 +11784,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "1st Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11660,6 +11810,7 @@
     "imageUrl": "https://coryn.club/app/13-1st Anniv Knuckles.jpg?v=1741034496",
     "name": "1st Anniv Knuckles III",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11697,6 +11848,7 @@
     "imageUrl": "https://coryn.club/app/13-1st Anniv Knuckles.jpg?v=1741034496",
     "name": "1st Anniv Knuckles II",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11734,6 +11886,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "1st Anniv Knuckles",
     "type": "Knuckles",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11939,6 +12092,7 @@
     "imageUrl": "https://coryn.club/app/13-Sakura Gloves.jpg?v=1741034498",
     "name": "Sakura Gloves",
     "type": "Knuckles",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12398,6 +12552,7 @@
     "imageUrl": "https://coryn.club/app/13-Chocolate Gifts.jpg?v=1741034497",
     "name": "Chocolate Gifts",
     "type": "Knuckles",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12850,6 +13005,7 @@
     "imageUrl": "https://i.ibb.co.com/B2pnrYWN/Killiam-s-Fists.jpg",
     "name": "Killiam's Fists",
     "type": "Knuckles",
+    "event": "Grieving Soul Collab Event",
     "stats": [
       {
         "stat": "Dark Element",
@@ -12891,6 +13047,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12948,6 +13105,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa II",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13005,6 +13163,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa III",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13062,6 +13221,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa IV",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13119,6 +13279,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa V",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13176,6 +13337,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa VI",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13233,6 +13395,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13254,6 +13417,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa II",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13275,6 +13439,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa III",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13296,6 +13461,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa IV",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13317,6 +13483,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa V",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13338,6 +13505,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/Hf0zJCqv/11th-Anniv-Tonfa.jpg",
     "name": "11th Anniv Tonfa VI",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13360,16 +13528,44 @@
     "imageUrl": "https://i.ibb.co.com/fV1RPmkB/Sonbarattle-Knuckle.jpg",
     "name": "Sonbarattle (Knuckle)",
     "type": "Knuckle",
+    "event": "Autumn Event",
     "stats": [
-      { "stat": "Base ATK", "amount": 458 },
-      { "stat": "Earth Element", "amount": 1 },
-      { "stat": "ATK %", "amount": 12 },
-      { "stat": "Attack Speed %", "amount": 50 },
-      { "stat": "MaxMP", "amount": 500 },
-      { "stat": "Natural MP Regen", "amount": 30 },
-      { "stat": "Physical Resistance %", "amount": 20 },
-      { "stat": "Fractional Barrier %", "amount": 20 },
-      { "stat": "Pet EXP %", "amount": 5 }
+      {
+        "stat": "Base ATK",
+        "amount": 458
+      },
+      {
+        "stat": "Earth Element",
+        "amount": 1
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Attack Speed %",
+        "amount": 50
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Natural MP Regen",
+        "amount": 30
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Fractional Barrier %",
+        "amount": 20
+      },
+      {
+        "stat": "Pet EXP %",
+        "amount": 5
+      }
     ],
     "sources": [
       {

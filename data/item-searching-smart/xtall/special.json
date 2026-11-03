@@ -43,7 +43,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Potumotter II"]
+      "upgradeFor": [
+        "Potumotter II"
+      ]
     }
   },
   {
@@ -68,8 +70,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Potumotter"],
-      "upgradeInto": ["Potumotter III"]
+      "upgradeFor": [
+        "Potumotter"
+      ],
+      "upgradeInto": [
+        "Potumotter III"
+      ]
     }
   },
   {
@@ -97,7 +103,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Broker Goblin"]
+      "upgradeFor": [
+        "Broker Goblin"
+      ]
     }
   },
   {
@@ -155,7 +163,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Zeagrysta"]
+      "upgradeFor": [
+        "Zeagrysta"
+      ]
     }
   },
   {
@@ -191,12 +201,15 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Abyssal Crystal Monster"]
+      "upgradeInto": [
+        "Abyssal Crystal Monster"
+      ]
     }
   },
   {
     "name": "Machine God Maple",
     "type": "Special Crysta",
+    "event": "BOFURI Collab Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -278,6 +291,7 @@
   {
     "name": "Breeta",
     "type": "Enhancer Crysta (Purple)",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -311,7 +325,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Crysmort"]
+      "upgradeFor": [
+        "Crysmort"
+      ]
     }
   },
   {
@@ -408,7 +424,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Venena II"]
+      "upgradeFor": [
+        "Venena II"
+      ]
     }
   },
   {
@@ -504,7 +522,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Florashroom Petarie"]
+      "upgradeInto": [
+        "Florashroom Petarie"
+      ]
     }
   },
   {
@@ -538,6 +558,7 @@
   {
     "name": "Etoise",
     "type": "Enhancer Crysta (Purple)",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "ASPD",
@@ -575,7 +596,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Volgagon"]
+      "upgradeFor": [
+        "Volgagon"
+      ]
     }
   },
   {
@@ -618,7 +641,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Lalvada"]
+      "upgradeFor": [
+        "Lalvada"
+      ]
     }
   },
   {
@@ -678,8 +703,12 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Velcaroy"],
-      "crafting": ["Chocolate Ring III 1 pcs/craft"]
+      "upgradeInto": [
+        "Velcaroy"
+      ],
+      "crafting": [
+        "Chocolate Ring III 1 pcs/craft"
+      ]
     }
   },
   {
@@ -760,7 +789,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Patissia"]
+      "upgradeFor": [
+        "Patissia"
+      ]
     }
   },
   {
@@ -806,6 +837,7 @@
   {
     "name": "Ghost Forest Dark Shaman",
     "type": "Special Crysta",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -845,6 +877,7 @@
   {
     "name": "Mysterious Crystal",
     "type": "Enhancer Crysta (Purple)",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Attack MP Recovery",
@@ -879,7 +912,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Eerie Crystal"]
+      "upgradeFor": [
+        "Eerie Crystal"
+      ]
     }
   },
   {
@@ -913,7 +948,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Leomino"]
+      "upgradeInto": [
+        "Leomino"
+      ]
     }
   },
   {
@@ -952,8 +989,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Amalgam"],
-      "upgradeInto": ["Breeta"]
+      "upgradeFor": [
+        "Amalgam"
+      ],
+      "upgradeInto": [
+        "Breeta"
+      ]
     }
   },
   {
@@ -1028,12 +1069,15 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Zelbuse"]
+      "upgradeFor": [
+        "Zelbuse"
+      ]
     }
   },
   {
     "name": "Teertocrit",
     "type": "Enhancer Crysta (Purple)",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "ATK %",
@@ -1055,7 +1099,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Dark Mushroom"]
+      "upgradeFor": [
+        "Dark Mushroom"
+      ]
     }
   },
   {
@@ -1076,7 +1122,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Mermaid Potum"]
+      "upgradeInto": [
+        "Mermaid Potum"
+      ]
     },
     "sources": [
       {
@@ -1126,6 +1174,7 @@
   {
     "name": "Dark Captain with B",
     "type": "Special Crysta",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -1195,7 +1244,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Shining Gentleman"]
+      "upgradeFor": [
+        "Shining Gentleman"
+      ]
     }
   },
   {
@@ -1238,8 +1289,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Venena"],
-      "upgradeInto": ["Humida"]
+      "upgradeFor": [
+        "Venena"
+      ],
+      "upgradeInto": [
+        "Humida"
+      ]
     }
   },
   {
@@ -1280,12 +1335,15 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Violaccoon"]
+      "upgradeFor": [
+        "Violaccoon"
+      ]
     }
   },
   {
     "name": "Patissia",
     "type": "Enhancer Crysta (Purple)",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Accuracy",
@@ -1323,13 +1381,18 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Tapir"],
-      "upgradeInto": ["Sicanokami"]
+      "upgradeFor": [
+        "Tapir"
+      ],
+      "upgradeInto": [
+        "Sicanokami"
+      ]
     }
   },
   {
     "name": "Amalgam",
     "type": "Enhancer Crysta (Purple)",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -1359,13 +1422,18 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Deniala"],
-      "upgradeInto": ["Crysmort"]
+      "upgradeFor": [
+        "Deniala"
+      ],
+      "upgradeInto": [
+        "Crysmort"
+      ]
     }
   },
   {
     "name": "Potumotter",
     "type": "Special Crysta",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -1439,7 +1507,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Potumotter II"]
+      "upgradeInto": [
+        "Potumotter II"
+      ]
     }
   },
   {
@@ -1466,7 +1536,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Etoise"]
+      "upgradeInto": [
+        "Etoise"
+      ]
     }
   },
   {
@@ -1520,6 +1592,7 @@
   {
     "name": "Specter of Death",
     "type": "Special Crysta",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Accuracy %",
@@ -1629,13 +1702,18 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Bexiz"],
-      "upgradeInto": ["War Dragon Turba"]
+      "upgradeFor": [
+        "Bexiz"
+      ],
+      "upgradeInto": [
+        "War Dragon Turba"
+      ]
     }
   },
   {
     "name": "Felien",
     "type": "Special Crysta",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -1773,7 +1851,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Venena II"]
+      "upgradeInto": [
+        "Venena II"
+      ]
     }
   },
   {
@@ -1805,6 +1885,7 @@
   {
     "name": "Deniala",
     "type": "Enhancer Crysta (Purple)",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -1834,8 +1915,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Viscum"],
-      "upgradeInto": ["Amalgam"]
+      "upgradeFor": [
+        "Viscum"
+      ],
+      "upgradeInto": [
+        "Amalgam"
+      ]
     }
   },
   {
@@ -1878,13 +1963,18 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Ooze"],
-      "upgradeInto": ["Dominaredor"]
+      "upgradeFor": [
+        "Ooze"
+      ],
+      "upgradeInto": [
+        "Dominaredor"
+      ]
     }
   },
   {
     "name": "Dragon Witch",
     "type": "Special Crysta",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Critical Damage %",
@@ -1930,8 +2020,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Eerie Crystal"],
-      "upgradeInto": ["Patissia"]
+      "upgradeFor": [
+        "Eerie Crystal"
+      ],
+      "upgradeInto": [
+        "Patissia"
+      ]
     }
   },
   {
@@ -1970,7 +2064,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Stone Mercenary"]
+      "upgradeFor": [
+        "Stone Mercenary"
+      ]
     }
   },
   {
@@ -2017,7 +2113,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Zelbuse"]
+      "upgradeInto": [
+        "Zelbuse"
+      ]
     }
   },
   {
@@ -2099,6 +2197,7 @@
   {
     "name": "Viscum",
     "type": "Special Crysta",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -2128,7 +2227,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Deniala"]
+      "upgradeInto": [
+        "Deniala"
+      ]
     }
   },
   {
@@ -2159,7 +2260,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Espectro"]
+      "upgradeInto": [
+        "Espectro"
+      ]
     }
   },
   {
@@ -2196,7 +2299,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Sand Bandits Leader"]
+      "upgradeInto": [
+        "Sand Bandits Leader"
+      ]
     }
   },
   {
@@ -2223,7 +2328,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Memecoleous"]
+      "upgradeInto": [
+        "Memecoleous"
+      ]
     }
   },
   {
@@ -2270,7 +2377,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Lalvada"]
+      "upgradeInto": [
+        "Lalvada"
+      ]
     }
   },
   {
@@ -2301,8 +2410,13 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Tapir", "Mysterious Crystal"],
-      "crafting": ["Magic Crystal Armor 1 pcs/craft"]
+      "upgradeInto": [
+        "Tapir",
+        "Mysterious Crystal"
+      ],
+      "crafting": [
+        "Magic Crystal Armor 1 pcs/craft"
+      ]
     }
   },
   {
@@ -2329,8 +2443,12 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Teertocrit"],
-      "crafting": ["[Book of Darkness] 1 pcs/craft"]
+      "upgradeInto": [
+        "Teertocrit"
+      ],
+      "crafting": [
+        "[Book of Darkness] 1 pcs/craft"
+      ]
     }
   },
   {
@@ -2364,20 +2482,34 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Wolkissa"]
+      "upgradeFor": [
+        "Wolkissa"
+      ]
     },
     "date_adding": "18/07/2026 01:00"
   },
   {
     "name": "Mermaid Potum",
     "type": "Special Crysta",
+    "event": "Summer Event",
     "stats": [
-      { "stat": "MaxHP", "amount": 1500 },
-      { "stat": "MaxMP", "amount": 300 },
-      { "stat": "Attack MP Recovery", "amount": 15 }
+      {
+        "stat": "MaxHP",
+        "amount": 1500
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 300
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 15
+      }
     ],
     "usedFor": {
-      "upgradeFor": ["Captain Amiya"]
+      "upgradeFor": [
+        "Captain Amiya"
+      ]
     },
     "sources": [
       {
@@ -2391,17 +2523,40 @@
     "imageUrl": "",
     "name": "Florashroom Petarie",
     "type": "Advanced Crysta",
+    "event": "Autumn Event",
     "stats": [
-      { "stat": "MaxMP", "amount": 400 },
-      { "stat": "Short Range Damage %", "amount": 6 },
-      { "stat": "Attack Speed", "amount": 600 },
-      { "stat": "Long Range Damage %", "amount": -10 },
-      { "stat": "With Ninjutsu Scroll:" },
-      { "stat": "Unsheathe Attack %", "amount": 6 },
-      { "stat": "Critical Rate", "amount": 10 }
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 6
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 600
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": -10
+      },
+      {
+        "stat": "With Ninjutsu Scroll:"
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 6
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      }
     ],
     "usedFor": {
-      "upgradeFor": ["Aubergine Dragon Auvio"]
+      "upgradeFor": [
+        "Aubergine Dragon Auvio"
+      ]
     },
     "sources": [
       {

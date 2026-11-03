@@ -3,6 +3,7 @@
     "imageUrl": "https://coryn.club/app/6-1st Anniv Hat.jpg?v=1741034511",
     "name": "1st Anniv Hat",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -38,6 +39,7 @@
     "imageUrl": "https://coryn.club/app/6-1st Anniv Ribbon.jpg?v=1741034512",
     "name": "1st Anniv Ribbon",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -73,6 +75,7 @@
     "imageUrl": "https://coryn.club/app/6-2nd Anniv Brooch.jpg?v=1741034512",
     "name": "2nd Anniv Brooch",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -178,6 +181,7 @@
     "imageUrl": "https://coryn.club/app/6-3rd Anniv Hat.jpg?v=1741034512",
     "name": "3rd Anniv Hat",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -213,6 +217,7 @@
     "imageUrl": "https://coryn.club/app/6-3rd Anniv Headband.jpg?v=1741034512",
     "name": "3rd Anniv Headband",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -248,6 +253,7 @@
     "imageUrl": "https://coryn.club/app/6-4th Anniv Hat.jpg?v=1741034512",
     "name": "4th Anniv Hat",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -283,6 +289,7 @@
     "imageUrl": "https://coryn.club/app/6-4th Anniv Headband.jpg?v=1741034512",
     "name": "4th Anniv Headband",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -318,6 +325,7 @@
     "imageUrl": "https://coryn.club/app/6-5th Anniv Hat.jpg?v=1741034512",
     "name": "5th Anniv Hat",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -353,6 +361,7 @@
     "imageUrl": "https://coryn.club/app/6-5th Anniv Headband.jpg?v=1741034512",
     "name": "5th Anniv Headband",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -388,6 +397,7 @@
     "imageUrl": "https://coryn.club/app/6-6th Anniv Hat.jpg?v=1741034512",
     "name": "6th Anniv Hat",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -433,6 +443,7 @@
     "imageUrl": "https://coryn.club/app/6-6th Anniv Ribbon.jpg?v=1741034512",
     "name": "6th Anniv Ribbon",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -478,6 +489,7 @@
     "imageUrl": "https://coryn.club/app/6-7th Anniv Beret.jpg?v=1741034512",
     "name": "7th Anniv Beret",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -519,6 +531,7 @@
     "imageUrl": "https://coryn.club/app/6-7th Anniv Ribbon.jpg?v=1741034512",
     "name": "7th Anniv Ribbon",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -560,6 +573,7 @@
     "imageUrl": "https://coryn.club/app/6-8th Anniv Hat.jpg?v=1741034512",
     "name": "8th Anniv Hat",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -601,6 +615,7 @@
     "imageUrl": "https://coryn.club/app/6-8th Anniv Ribbon.jpg?v=1741034512",
     "name": "8th Anniv Ribbon",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1080,6 +1095,7 @@
     "imageUrl": "https://coryn.club/app/6-Angel Potum Chocolate.jpg?v=1741034512",
     "name": "Angel Potum Chocolate",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1509,6 +1525,7 @@
     "imageUrl": "https://coryn.club/app/6-Aunigma.jpg?v=1741034512",
     "name": "Aunigma",
     "type": "Additional",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1583,6 +1600,7 @@
     "imageUrl": "https://coryn.club/app/6-Baavgai Hat.jpg?v=1741034512",
     "name": "Baavgai Hat",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2360,6 +2378,7 @@
     "imageUrl": "https://coryn.club/app/6-Blancanine Ears.jpg?v=1741034513",
     "name": "Blancanine Ears",
     "type": "Additional",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2393,6 +2412,7 @@
     "imageUrl": "https://coryn.club/app/6-Blindfold.jpg?v=1741034513",
     "name": "Blindfold",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2799,6 +2819,7 @@
     "imageUrl": "https://coryn.club/app/6-Breeta Mask.jpg?v=1741034513",
     "name": "Breeta Mask",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3017,6 +3038,7 @@
     "imageUrl": "https://coryn.club/app/6-Brutal Dragon Cape.jpg?v=1741034513",
     "name": "Brutal Dragon Cape",
     "type": "Additional",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3087,6 +3109,7 @@
     "imageUrl": "https://coryn.club/app/6-Brutal Dragon Crown.jpg?v=1741034513",
     "name": "Brutal Dragon Crown",
     "type": "Additional",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3252,6 +3275,7 @@
     "imageUrl": "https://coryn.club/app/6-Bunny Button Hood.jpg?v=1741034513",
     "name": "Bunny Button Hood",
     "type": "Additional",
+    "event": "Otsukimi Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3388,6 +3412,7 @@
     "imageUrl": "https://coryn.club/app/6-Bunny Ribbon Hood.jpg?v=1741034513",
     "name": "Bunny Ribbon Hood",
     "type": "Additional",
+    "event": "Otsukimi Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3508,6 +3533,7 @@
     "imageUrl": "https://coryn.club/app/6-Cake Head.jpg?v=1741034513",
     "name": "Cake Head",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3962,6 +3988,7 @@
     "imageUrl": "https://coryn.club/app/6-Cara Tiara.jpg?v=1741034513",
     "name": "Cara Tiara",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3995,6 +4022,7 @@
     "imageUrl": "https://coryn.club/app/6-Caro Crown.jpg?v=1741034513",
     "name": "Caro Crown",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4545,6 +4573,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Choco Bear Ears",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4574,6 +4603,7 @@
     "imageUrl": "https://coryn.club/app/6-Choco Biscuit Bear.jpg?v=1741034514",
     "name": "Choco Biscuit Bear",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4607,6 +4637,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Choco Pen Head Accessory",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4634,6 +4665,7 @@
     "imageUrl": "https://coryn.club/app/6-Chocolate Beret.jpg?v=1741034514",
     "name": "Chocolate Beret",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4667,6 +4699,7 @@
     "imageUrl": "https://coryn.club/app/6-Chocolate Headband.jpg?v=1741034514",
     "name": "Chocolate Headband",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4696,6 +4729,7 @@
     "imageUrl": "https://coryn.club/app/6-Chocolate Pretzel.jpg?v=1741034514",
     "name": "Chocolate Pretzel",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4725,6 +4759,7 @@
     "imageUrl": "https://coryn.club/app/6-Chocolate Scarf.jpg?v=1741034514",
     "name": "Chocolate Scarf",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4787,6 +4822,7 @@
     "imageUrl": "https://coryn.club/app/6-Christmas Tree.jpg?v=1741034514",
     "name": "Christmas Tree",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4820,6 +4856,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Christmas Tree Cape",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5054,6 +5091,7 @@
     "imageUrl": "https://coryn.club/app/6-Clingy Snow Fox.jpg?v=1741034514",
     "name": "Clingy Snow Fox",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5455,6 +5493,7 @@
     "imageUrl": "https://coryn.club/app/6-Cookie Earrings.jpg?v=1741034514",
     "name": "Cookie Earrings",
     "type": "Additional",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5484,6 +5523,7 @@
     "imageUrl": "https://coryn.club/app/6-Cookie Head.jpg?v=1741034515",
     "name": "Cookie Head",
     "type": "Additional",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6368,6 +6408,7 @@
     "imageUrl": "https://coryn.club/app/6-Cupid Potum.jpg?v=1741034515",
     "name": "Cupid Potum",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6517,6 +6558,7 @@
     "imageUrl": "https://coryn.club/app/6-Cursed Hood of Death.jpg?v=1741034515",
     "name": "Cursed Hood of Death",
     "type": "Additional",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6708,6 +6750,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Dango Hairpin",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6859,6 +6902,7 @@
     "imageUrl": "https://coryn.club/app/6-Darling Crown.jpg?v=1741034515",
     "name": "Darling Crown",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6892,6 +6936,7 @@
     "imageUrl": "https://coryn.club/app/6-Darling Tiara.jpg?v=1741034515",
     "name": "Darling Tiara",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8029,6 +8074,7 @@
     "imageUrl": "https://coryn.club/app/6-Easter Balloons.jpg?v=1741034516",
     "name": "Easter Balloons",
     "type": "Additional",
+    "event": "Easter Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8058,6 +8104,7 @@
     "imageUrl": "https://coryn.club/app/6-Easter Bunny.jpg?v=1741034516",
     "name": "Easter Bunny",
     "type": "Additional",
+    "event": "Easter Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8091,6 +8138,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Easter Egg Pom Bag",
     "type": "Additional",
+    "event": "Easter Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8124,6 +8172,7 @@
     "imageUrl": "https://coryn.club/app/6-Easter Eggs.jpg?v=1741034516",
     "name": "Easter Eggs",
     "type": "Additional",
+    "event": "Easter Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8372,6 +8421,7 @@
     "imageUrl": "https://coryn.club/app/6-Eggshell Hat.jpg?v=1741034516",
     "name": "Eggshell Hat",
     "type": "Additional",
+    "event": "Easter Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8405,6 +8455,7 @@
     "imageUrl": "https://coryn.club/app/6-Eggshell Pants.jpg?v=1741034516",
     "name": "Eggshell Pants",
     "type": "Additional",
+    "event": "Easter Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8533,6 +8584,7 @@
     "imageUrl": "https://coryn.club/app/6-Engagement Crown.jpg?v=1741034516",
     "name": "Engagement Crown",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8566,6 +8618,7 @@
     "imageUrl": "https://coryn.club/app/6-Engagement Tiara.jpg?v=1741034516",
     "name": "Engagement Tiara",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9523,6 +9576,7 @@
     "imageUrl": "https://coryn.club/app/6-Fish Head.jpg?v=1741034517",
     "name": "Fish Head",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9612,6 +9666,7 @@
     "imageUrl": "https://coryn.club/app/6-Floating Pumpkin Lanterns.jpg?v=1741034517",
     "name": "Floating Pumpkin Lanterns",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9983,6 +10038,7 @@
     "imageUrl": "https://coryn.club/app/6-Fluffy Snow Hat.jpg?v=1741034517",
     "name": "Fluffy Snow Hat",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "MaxHP %",
@@ -10008,6 +10064,7 @@
     "imageUrl": "https://coryn.club/app/6-Fluffy Snow Owl.jpg?v=1741034517",
     "name": "Fluffy Snow Owl",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10041,6 +10098,7 @@
     "imageUrl": "https://coryn.club/app/6-Fluffy Snow Scarf.jpg?v=1741034517",
     "name": "Fluffy Snow Scarf",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -11033,6 +11091,7 @@
     "imageUrl": "https://coryn.club/app/6-Frog Hat.jpg?v=1741034518",
     "name": "Frog Hat",
     "type": "Additional",
+    "event": "Rainy Season Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11240,6 +11299,7 @@
     "imageUrl": "https://coryn.club/app/6-Fur Collar.jpg?v=1741034518",
     "name": "Fur Collar",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11269,6 +11329,7 @@
     "imageUrl": "https://coryn.club/app/6-Fur Hat.jpg?v=1741034518",
     "name": "Fur Hat",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11678,6 +11739,7 @@
     "imageUrl": "https://coryn.club/app/6-Ghost Candy.jpg?v=1741034518",
     "name": "Ghost Candy",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11711,6 +11773,7 @@
     "imageUrl": "https://coryn.club/app/6-Ghost Cape.jpg?v=1741034518",
     "name": "Ghost Cape",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11744,6 +11807,7 @@
     "imageUrl": "https://coryn.club/app/6-Ghost Zipper.jpg?v=1741034518",
     "name": "Ghost Zipper",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11777,6 +11841,7 @@
     "imageUrl": "https://coryn.club/app/6-Ghost's Sweets Basket.jpg?v=1741034518",
     "name": "Ghost's Sweets Basket",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11806,6 +11871,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Ghostfire Mask",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11837,6 +11903,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Ghostfire Shoulder Pad",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11995,6 +12062,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Gingerbread Man Santa",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12103,6 +12171,7 @@
     "imageUrl": "https://coryn.club/app/6-Gladiator's Helm.jpg?v=1741034519",
     "name": "Gladiator's Helm",
     "type": "Additional",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12136,6 +12205,7 @@
     "imageUrl": "https://coryn.club/app/6-Gladiator's Helm.jpg?v=1741034519",
     "name": "Gladiator's Helm",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12181,6 +12251,7 @@
     "imageUrl": "https://coryn.club/app/6-Gladiator's Helm.jpg?v=1741034519",
     "name": "Gladiator's Helm",
     "type": "Additional",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12226,6 +12297,7 @@
     "imageUrl": "https://coryn.club/app/6-Gloomy Pumpkin Head.jpg?v=1741034519",
     "name": "Gloomy Pumpkin Head",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12329,6 +12401,7 @@
     "imageUrl": "https://coryn.club/app/6-Golden Potum Hat.jpg?v=1741034519",
     "name": "Golden Potum Hat",
     "type": "Additional",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12493,6 +12566,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Gothic Choco Hat",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12626,6 +12700,7 @@
     "imageUrl": "https://coryn.club/app/6-Gothic Witch Hat.jpg?v=1741034519",
     "name": "Gothic Witch Hat",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12659,6 +12734,7 @@
     "imageUrl": "https://coryn.club/app/6-Gourd Flash Hanami Wine.jpg?v=1741034519",
     "name": "Gourd Flash Hanami Wine",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12717,6 +12793,7 @@
     "imageUrl": "https://coryn.club/app/6-Granny on Shoulder.jpg?v=1741034519",
     "name": "Granny on Shoulder",
     "type": "Additional",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12957,6 +13034,7 @@
     "imageUrl": "https://coryn.club/app/6-Guide Ghost.jpg?v=1741034519",
     "name": "Guide Ghost",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -13390,6 +13468,7 @@
     "imageUrl": "https://coryn.club/app/6-Halloween Hat.jpg?v=1741034519",
     "name": "Halloween Hat",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -13419,6 +13498,7 @@
     "imageUrl": "https://coryn.club/app/6-Halloween Teddy.jpg?v=1741034520",
     "name": "Halloween Teddy",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -13459,6 +13539,7 @@
     "imageUrl": "https://coryn.club/app/6-Halloween Umbrella.jpg?v=1741034520",
     "name": "Halloween Umbrella",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -13499,6 +13580,7 @@
     "imageUrl": "https://coryn.club/app/6-Hanami Lanterns.jpg?v=1741034520",
     "name": "Hanami Lanterns",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -13603,6 +13685,7 @@
     "imageUrl": "https://coryn.club/app/6-Happy Halloween.jpg?v=1741034520",
     "name": "Happy Halloween",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -13661,6 +13744,7 @@
     "imageUrl": "https://coryn.club/app/6-Head Plop Ghost.jpg?v=1741034520",
     "name": "Head Plop Ghost",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -14089,6 +14173,7 @@
     "imageUrl": "https://coryn.club/app/6-Headband.jpg?v=1741034520",
     "name": "Headband",
     "type": "Additional",
+    "event": "Golden Week Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -14143,6 +14228,7 @@
     "imageUrl": "https://coryn.club/app/6-Heart Beret.jpg?v=1741034520",
     "name": "Heart Beret",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -14172,6 +14258,7 @@
     "imageUrl": "https://coryn.club/app/6-Heart Chef Hat.jpg?v=1741034520",
     "name": "Heart Chef Hat",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -14201,6 +14288,7 @@
     "imageUrl": "https://coryn.club/app/6-Heart Chocolate Biscuit.jpg?v=1741034520",
     "name": "Heart Chocolate Biscuit",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -14230,6 +14318,7 @@
     "imageUrl": "https://coryn.club/app/6-Heart Earmuffs.jpg?v=1741034520",
     "name": "Heart Earmuffs",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -14259,6 +14348,7 @@
     "imageUrl": "https://coryn.club/app/6-Heart Eyes.jpg?v=1741034520",
     "name": "Heart Eyes",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -14288,6 +14378,7 @@
     "imageUrl": "https://coryn.club/app/6-Heart Knapsack.jpg?v=1741034520",
     "name": "Heart Knapsack",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -15353,6 +15444,7 @@
     "imageUrl": "https://coryn.club/app/6-Interesse Crown.jpg?v=1741034521",
     "name": "Interesse Crown",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -15386,6 +15478,7 @@
     "imageUrl": "https://coryn.club/app/6-Interesse Tiara.jpg?v=1741034521",
     "name": "Interesse Tiara",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -15419,6 +15512,7 @@
     "imageUrl": "https://coryn.club/app/6-Inzanio Cape.jpg?v=1741034521",
     "name": "Inzanio Cape",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -15497,6 +15591,7 @@
     "imageUrl": "https://coryn.club/app/6-Inzanio Plate Armor.jpg?v=1741034521",
     "name": "Inzanio Plate Armor",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -15820,6 +15915,7 @@
     "imageUrl": "https://coryn.club/app/6-Jewelry Crown.jpg?v=1741034522",
     "name": "Jewelry Crown",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -15853,6 +15949,7 @@
     "imageUrl": "https://coryn.club/app/6-Jewelry Tiara.jpg?v=1741034522",
     "name": "Jewelry Tiara",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -15952,6 +16049,7 @@
     "imageUrl": "https://coryn.club/app/6-Jingle Bells.jpg?v=1741034522",
     "name": "Jingle Bells",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -16078,6 +16176,7 @@
     "imageUrl": "https://coryn.club/app/6-Kinaco Scarf.jpg?v=1741034522",
     "name": "Kinaco Scarf",
     "type": "Additional",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17117,6 +17216,7 @@
     "imageUrl": "https://coryn.club/app/6-Long-Tailed Tit.jpg?v=1741034523",
     "name": "Long-Tailed Tit",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17204,6 +17304,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Love Cup Head Accessory",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17227,6 +17328,7 @@
     "imageUrl": "https://coryn.club/app/6-Love Letter Hat.jpg?v=1741034523",
     "name": "Love Letter Hat",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17260,6 +17362,7 @@
     "imageUrl": "https://coryn.club/app/6-Love Scarf.jpg?v=1741034523",
     "name": "Love Scarf",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17285,6 +17388,7 @@
     "imageUrl": "https://coryn.club/app/6-Lovely Chocolate.jpg?v=1741034523",
     "name": "Lovely Chocolate",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17314,6 +17418,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Lovestruck Heart",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17343,6 +17448,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Lovey-Dovey Heart L",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17370,6 +17476,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Lovey-Dovey Heart R",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17697,6 +17804,7 @@
     "imageUrl": "https://coryn.club/app/6-Mage Hat.jpg?v=1741034523",
     "name": "Mage Hat",
     "type": "Additional",
+    "event": "Golden Week Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17722,6 +17830,7 @@
     "imageUrl": "https://coryn.club/app/6-Mage Hat.jpg?v=1741034523",
     "name": "Mage Hat",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17747,6 +17856,7 @@
     "imageUrl": "https://coryn.club/app/6-Mage Hat.jpg?v=1741034523",
     "name": "Mage Hat",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17772,6 +17882,7 @@
     "imageUrl": "https://coryn.club/app/6-Mage Hat.jpg?v=1741034523",
     "name": "Mage Hat",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17797,6 +17908,7 @@
     "imageUrl": "https://coryn.club/app/6-Mage Hat.jpg?v=1741034523",
     "name": "Mage Hat",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -17822,6 +17934,7 @@
     "imageUrl": "https://coryn.club/app/6-Mage Hat.jpg?v=1741034523",
     "name": "Mage Hat",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -18186,6 +18299,7 @@
     "imageUrl": "https://coryn.club/app/6-Marine Headband.jpg?v=1741034523",
     "name": "Marine Headband",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -18219,6 +18333,7 @@
     "imageUrl": "https://coryn.club/app/6-Marine Visor.jpg?v=1741034523",
     "name": "Marine Visor",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -18338,6 +18453,7 @@
     "imageUrl": "https://coryn.club/app/6-Marriage Crown.jpg?v=1741034523",
     "name": "Marriage Crown",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -18371,6 +18487,7 @@
     "imageUrl": "https://coryn.club/app/6-Marriage Tiara.jpg?v=1741034523",
     "name": "Marriage Tiara",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -18607,6 +18724,7 @@
     "imageUrl": "https://coryn.club/app/6-Melty Chocolate Glasses.jpg?v=1741034523",
     "name": "Melty Chocolate Glasses",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Light resistance %",
@@ -20076,6 +20194,7 @@
     "imageUrl": "https://coryn.club/app/6-Night Mushroom Mask.jpg?v=1741034524",
     "name": "Night Mushroom Mask",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -20142,6 +20261,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Nin-Ninja Headscarf",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -20175,6 +20295,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Nin-Ninja Headscarf",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -20208,6 +20329,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Nin-Ninja Headscarf",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -20943,6 +21065,7 @@
     "imageUrl": "https://coryn.club/app/6-Ooze Helmet.jpg?v=1741034525",
     "name": "Ooze Helmet",
     "type": "Additional",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -20972,6 +21095,7 @@
     "imageUrl": "https://coryn.club/app/6-Ooze Helmet.jpg?v=1741034525",
     "name": "Ooze Helmet",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -21559,6 +21683,7 @@
     "imageUrl": "https://coryn.club/app/6-Patissia's Hat.jpg?v=1741034525",
     "name": "Patissia's Hat",
     "type": "Additional",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -21616,6 +21741,7 @@
     "imageUrl": "https://coryn.club/app/6-Persimmon Coryn Helmet.jpg?v=1741034525",
     "name": "Persimmon Coryn Helmet",
     "type": "Additional",
+    "event": "Autumn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -21938,6 +22064,7 @@
     "imageUrl": "https://coryn.club/app/6-Pile of Snow.jpg?v=1741034525",
     "name": "Pile of Snow",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -22167,6 +22294,7 @@
     "imageUrl": "https://coryn.club/app/6-Platinum Potum Hat.jpg?v=1741034526",
     "name": "Platinum Potum Hat",
     "type": "Additional",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -22249,6 +22377,7 @@
     "imageUrl": "https://coryn.club/app/6-Poinsettia Hair Ornament.jpg?v=1741034526",
     "name": "Poinsettia Hair Ornament",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -22390,6 +22519,7 @@
     "imageUrl": "https://coryn.club/app/6-Pom Knit Cap.jpg?v=1741034526",
     "name": "Pom Knit Cap",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -22570,6 +22700,7 @@
     "imageUrl": "https://coryn.club/app/6-Pomu the Witch.jpg?v=1741034526",
     "name": "Pomu the Witch",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -22639,6 +22770,7 @@
     "imageUrl": "https://coryn.club/app/6-Potum Backpack.jpg?v=1741034526",
     "name": "Potum Backpack",
     "type": "Additional",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -22688,6 +22820,7 @@
     "imageUrl": "https://coryn.club/app/6-Potum Backpack.jpg?v=1741034526",
     "name": "Potum Backpack",
     "type": "Additional",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -22845,6 +22978,7 @@
     "imageUrl": "https://coryn.club/app/6-Potum Ghost Behind U.jpg?v=1741034526",
     "name": "Potum Ghost Behind U",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -22878,6 +23012,7 @@
     "imageUrl": "https://coryn.club/app/6-Potum Hat.jpg?v=1741034526",
     "name": "Potum Hat",
     "type": "Additional",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -23427,6 +23562,7 @@
     "imageUrl": "https://coryn.club/app/6-Potum Hat.jpg?v=1741034526",
     "name": "Potum Hat",
     "type": "Additional",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -23907,6 +24043,7 @@
     "imageUrl": "https://coryn.club/app/6-Pumpkin Calyx.jpg?v=1741034527",
     "name": "Pumpkin Calyx",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -23936,6 +24073,7 @@
     "imageUrl": "https://coryn.club/app/6-Pumpkin Earrings.jpg?v=1741034527",
     "name": "Pumpkin Earrings",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -23965,6 +24103,7 @@
     "imageUrl": "https://coryn.club/app/6-Pumpkin Mask.jpg?v=1741034527",
     "name": "Pumpkin Mask",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -24002,6 +24141,7 @@
     "imageUrl": "https://coryn.club/app/6-Pumpkin Mask.jpg?v=1741034527",
     "name": "Pumpkin Mask",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -24430,6 +24570,7 @@
     "imageUrl": "https://coryn.club/app/6-Red Hanten.jpg?v=1741034527",
     "name": "Red Hanten",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -24488,6 +24629,7 @@
     "imageUrl": "https://coryn.club/app/6-Reindeer Beanie.jpg?v=1741034527",
     "name": "Reindeer Beanie",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -24517,6 +24659,7 @@
     "imageUrl": "https://coryn.club/app/6-Reindeer Headband.jpg?v=1741034527",
     "name": "Reindeer Headband",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -24550,6 +24693,7 @@
     "imageUrl": "https://coryn.club/app/6-Reindeer Mask.jpg?v=1741034527",
     "name": "Reindeer Mask",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25057,6 +25201,7 @@
     "imageUrl": "https://coryn.club/app/6-Ribbon.jpg?v=1741034528",
     "name": "Ribbon",
     "type": "Additional",
+    "event": "Golden Week Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25529,6 +25674,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sakura Beast Horn",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25562,6 +25708,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Bonsai.jpg?v=1741034528",
     "name": "Sakura Bonsai",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25589,6 +25736,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Branch Horns.jpg?v=1741034528",
     "name": "Sakura Branch Horns",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25618,6 +25766,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sakura Butterfly Hair Ornament",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [],
     "sources": [
       {
@@ -25634,6 +25783,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Cheek.jpg?v=1741034528",
     "name": "Sakura Cheek",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25667,6 +25817,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Chignon.jpg?v=1741034528",
     "name": "Sakura Chignon",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25692,6 +25843,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Drawstring Bag.jpg?v=1741034528",
     "name": "Sakura Drawstring Bag",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25721,6 +25873,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Fan.jpg?v=1741034528",
     "name": "Sakura Fan",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25750,6 +25903,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Fan Hair Clip.jpg?v=1741034528",
     "name": "Sakura Fan Hair Clip",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25779,6 +25933,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Hair Ornament.jpg?v=1741034528",
     "name": "Sakura Hair Ornament",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25824,6 +25979,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Ribbon.jpg?v=1741034528",
     "name": "Sakura Ribbon",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25853,6 +26009,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura School Cap.jpg?v=1741034528",
     "name": "Sakura School Cap",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25886,6 +26043,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Shamisen.jpg?v=1741034528",
     "name": "Sakura Shamisen",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25916,6 +26074,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Shoulder Pad.jpg?v=1741034528",
     "name": "Sakura Shoulder Pad",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25943,6 +26102,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Stole.jpg?v=1741034528",
     "name": "Sakura Stole",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -25972,6 +26132,7 @@
     "imageUrl": "https://coryn.club/app/6-Sakura Stole II.jpg?v=1741034528",
     "name": "Sakura Stole II",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26119,6 +26280,7 @@
     "imageUrl": "https://coryn.club/app/6-Santa Beard.jpg?v=1741034529",
     "name": "Santa Beard",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26152,6 +26314,7 @@
     "imageUrl": "https://coryn.club/app/6-Santa Hat.jpg?v=1741034529",
     "name": "Santa Hat",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26173,6 +26336,7 @@
     "imageUrl": "https://coryn.club/app/6-Santa Hood.jpg?v=1741034529",
     "name": "Santa Hood",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26210,6 +26374,7 @@
     "imageUrl": "https://coryn.club/app/6-Santa Hooded Cape.jpg?v=1741034529",
     "name": "Santa Hooded Cape",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26259,6 +26424,7 @@
     "imageUrl": "https://coryn.club/app/6-Santa Potum Bag.jpg?v=1741034529",
     "name": "Santa Potum Bag",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26292,6 +26458,7 @@
     "imageUrl": "https://coryn.club/app/6-Santa Potum Plushie.jpg?v=1741034529",
     "name": "Santa Potum Plushie",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26321,6 +26488,7 @@
     "imageUrl": "https://coryn.club/app/6-Santa Scarf.jpg?v=1741034529",
     "name": "Santa Scarf",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26350,6 +26518,7 @@
     "imageUrl": "https://coryn.club/app/6-Santa Skirt.jpg?v=1741034529",
     "name": "Santa Skirt",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26391,6 +26560,7 @@
     "imageUrl": "https://coryn.club/app/6-Satan Helmet.jpg?v=1741034529",
     "name": "Satan Helmet",
     "type": "Additional",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26709,6 +26879,7 @@
     "imageUrl": "https://coryn.club/app/6-Scholar's Glasses.jpg?v=1741034529",
     "name": "Scholar's Glasses",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26738,6 +26909,7 @@
     "imageUrl": "https://coryn.club/app/6-Scholar's Glasses.jpg?v=1741034529",
     "name": "Scholar's Glasses",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26767,6 +26939,7 @@
     "imageUrl": "https://coryn.club/app/6-Scholar's Glasses.jpg?v=1741034529",
     "name": "Scholar's Glasses",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26796,6 +26969,7 @@
     "imageUrl": "https://coryn.club/app/6-Scholar's Glasses.jpg?v=1741034529",
     "name": "Scholar's Glasses",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -26825,6 +26999,7 @@
     "imageUrl": "https://coryn.club/app/6-Scholar's Glasses.jpg?v=1741034529",
     "name": "Scholar's Glasses",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27125,6 +27300,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Shadow Horn",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27170,6 +27346,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Shadow Horn",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27215,6 +27392,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Shadow Horn",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27438,6 +27616,7 @@
     "imageUrl": "https://coryn.club/app/6-Shaved Ice Hat.jpg?v=1741034530",
     "name": "Shaved Ice Hat",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27500,6 +27679,7 @@
     "imageUrl": "https://coryn.club/app/6-Shiny Viridian Hair Ornament.jpg?v=1741034530",
     "name": "Shiny Viridian Hair Ornament",
     "type": "Additional",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27657,6 +27837,7 @@
     "imageUrl": "https://coryn.club/app/6-Skirt Belt.jpg?v=1741034530",
     "name": "Skirt Belt",
     "type": "Additional",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27924,6 +28105,7 @@
     "imageUrl": "https://coryn.club/app/6-Snow Rabbit.jpg?v=1741034530",
     "name": "Snow Rabbit",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27961,6 +28143,7 @@
     "imageUrl": "https://coryn.club/app/6-Snowboard.jpg?v=1741034530",
     "name": "Snowboard",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -27998,6 +28181,7 @@
     "imageUrl": "https://coryn.club/app/6-Snowboard Googles.jpg?v=1741034530",
     "name": "Snowboard Googles",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -28060,6 +28244,7 @@
     "imageUrl": "https://coryn.club/app/6-Snowflake Headband.jpg?v=1741034530",
     "name": "Snowflake Headband",
     "type": "Additional",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -28184,6 +28369,7 @@
     "imageUrl": "https://coryn.club/app/6-Snowman Kit.jpg?v=1741034530",
     "name": "Snowman Kit",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -28727,6 +28913,7 @@
     "imageUrl": "https://coryn.club/app/6-Spring Warbler.jpg?v=1741034531",
     "name": "Spring Warbler",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -28775,6 +28962,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Squirinja Head",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -29158,6 +29346,7 @@
     "imageUrl": "https://coryn.club/app/6-Strawberry Beret.jpg?v=1741034531",
     "name": "Strawberry Beret",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -29280,6 +29469,7 @@
     "imageUrl": "https://coryn.club/app/6-Summer Fest Potum Mask.jpg?v=1741034531",
     "name": "Summer Fest Potum Mask",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -29598,6 +29788,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sweetheart Choco Mask",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "STR %",
@@ -29749,6 +29940,7 @@
     "imageUrl": "https://coryn.club/app/6-Takoyaki Head.jpg?v=1741034532",
     "name": "Takoyaki Head",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -30349,6 +30541,7 @@
     "imageUrl": "https://coryn.club/app/6-Traffic Cone Earmuffs.jpg?v=1741034532",
     "name": "Traffic Cone Earmuffs",
     "type": "Additional",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -30799,6 +30992,7 @@
     "imageUrl": "https://coryn.club/app/6-Twilight Sakura Cape.jpg?v=1741034533",
     "name": "Twilight Sakura Cape",
     "type": "Additional",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31108,6 +31302,7 @@
     "imageUrl": "https://coryn.club/app/6-Unicorn Helm.jpg?v=1741034533",
     "name": "Unicorn Helm",
     "type": "Additional",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31149,6 +31344,7 @@
     "imageUrl": "https://coryn.club/app/6-Unicorn Helm.jpg?v=1741034533",
     "name": "Unicorn Helm",
     "type": "Additional",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31186,6 +31382,7 @@
     "imageUrl": "https://coryn.club/app/6-Unity Crown.jpg?v=1741034533",
     "name": "Unity Crown",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31219,6 +31416,7 @@
     "imageUrl": "https://coryn.club/app/6-Unity Tiara.jpg?v=1741034533",
     "name": "Unity Tiara",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31816,6 +32014,7 @@
     "imageUrl": "https://coryn.club/app/6-Warrior Helm.jpg?v=1741034533",
     "name": "Warrior Helm",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31841,6 +32040,7 @@
     "imageUrl": "https://coryn.club/app/6-Warrior Helm.jpg?v=1741034533",
     "name": "Warrior Helm",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31866,6 +32066,7 @@
     "imageUrl": "https://coryn.club/app/6-Warrior Helm.jpg?v=1741034533",
     "name": "Warrior Helm",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31891,6 +32092,7 @@
     "imageUrl": "https://coryn.club/app/6-Warrior Helm.jpg?v=1741034533",
     "name": "Warrior Helm",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -31916,6 +32118,7 @@
     "imageUrl": "https://coryn.club/app/6-Warrior Helm.jpg?v=1741034533",
     "name": "Warrior Helm",
     "type": "Additional",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32004,6 +32207,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Watermelon Head",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32060,6 +32264,7 @@
     "imageUrl": "https://coryn.club/app/6-Weather Doll.jpg?v=1741034533",
     "name": "Weather Doll",
     "type": "Additional",
+    "event": "Rainy Season Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32468,6 +32673,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Winking Gingerbread Man",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32495,6 +32701,7 @@
     "imageUrl": "https://coryn.club/app/6-Witch Cat on the Head.jpg?v=1741034534",
     "name": "Witch Cat on the Head",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32524,6 +32731,7 @@
     "imageUrl": "https://coryn.club/app/6-Witch's Hat.jpg?v=1741034534",
     "name": "Witch's Hat",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32757,6 +32965,7 @@
     "imageUrl": "https://coryn.club/app/6-Wrapping Ribbon II.jpg?v=1741034534",
     "name": "Wrapping Ribbon II",
     "type": "Additional",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32819,6 +33028,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Xmas Arm Warmers",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32842,6 +33052,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Xmas Cape",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32926,6 +33137,7 @@
     "imageUrl": "https://coryn.club/app/6-Xmas Ribbon.jpg?v=1741034534",
     "name": "Xmas Ribbon",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32955,6 +33167,7 @@
     "imageUrl": "https://coryn.club/app/6-Xmas Scarf.jpg?v=1741034534",
     "name": "Xmas Scarf",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -32984,6 +33197,7 @@
     "imageUrl": "https://coryn.club/app/6-Xmas Sock.jpg?v=1741034534",
     "name": "Xmas Sock",
     "type": "Additional",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33079,6 +33293,7 @@
     "imageUrl": "https://coryn.club/app/6-Yashiro Azuki's Dad's Mask.jpg?v=1741034534",
     "name": "Yashiro Azuki's Dad's Mask",
     "type": "Additional",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33224,6 +33439,7 @@
     "imageUrl": "https://coryn.club/app/6-Yashiro Mom Mask.jpg?v=1741034534",
     "name": "Yashiro Mom Mask",
     "type": "Additional",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33465,6 +33681,7 @@
     "imageUrl": "https://coryn.club/app/6-Yummy Cookie.jpg?v=1741034534",
     "name": "Yummy Cookie",
     "type": "Additional",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33523,6 +33740,7 @@
     "imageUrl": "https://coryn.club/app/6-Zega Mask.jpg?v=1741034535",
     "name": "Zega Mask",
     "type": "Additional",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33568,6 +33786,7 @@
     "imageUrl": "https://coryn.club/app/6-Zodiac Hat: Boar.jpg",
     "name": "Zodiac Hat: Boar",
     "type": "Additional",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "STR",
@@ -33617,6 +33836,7 @@
     "imageUrl": "https://coryn.club/app/6-Zodiac Hat: Dog.jpg",
     "name": "Zodiac Hat: Dog",
     "type": "Additional",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33648,6 +33868,7 @@
     "imageUrl": "https://coryn.club/app/6-Zodiac Hat: Ox.jpg",
     "name": "Zodiac Hat: Ox",
     "type": "Additional",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33685,6 +33906,7 @@
     "imageUrl": "https://coryn.club/app/6-Zodiac Hat: Rabbit.jpg",
     "name": "Zodiac Hat: Rabbit",
     "type": "Additional",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33722,6 +33944,7 @@
     "imageUrl": "https://coryn.club/app/6-Zodiac Hat: Rat.jpg",
     "name": "Zodiac Hat: Rat",
     "type": "Additional",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33753,6 +33976,7 @@
     "imageUrl": "https://coryn.club/app/6-Zodiac Hat: Rooster.jpg",
     "name": "Zodiac Hat: Rooster",
     "type": "Additional",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33790,6 +34014,7 @@
     "imageUrl": "https://coryn.club/app/6-Zodiac Hat: Tiger.jpg",
     "name": "Zodiac Hat: Tiger",
     "type": "Additional",
+    "event": "New Year Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33827,6 +34052,7 @@
     "imageUrl": "https://coryn.club/app/6-Zoe's Hat.jpg?v=1741034535",
     "name": "Zoe's Hat",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33883,6 +34109,7 @@
     "imageUrl": "https://coryn.club/app/6-Zombie Bunny Backpack.jpg?v=1741034535",
     "name": "Zombie Bunny Backpack",
     "type": "Additional",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -33987,6 +34214,7 @@
     "imageUrl": "https://i.ibb.co.com/5gKTqYpL/Killiam-s-Head.jpg",
     "name": "Killiam's Head",
     "type": "Additional",
+    "event": "Grieving Soul Collab Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -34017,6 +34245,7 @@
     "imageUrl": "https://i.ibb.co.com/CpN7Vz5m/Laughing-Bonehead.jpg",
     "name": "Laughing Bonehead",
     "type": "Additional",
+    "event": "Grieving Soul Collab Event",
     "stats": [
       {
         "stat": "Critical Rate",
@@ -34043,6 +34272,7 @@
     "imageUrl": "",
     "name": "Conqueror's Cape",
     "type": "Additional",
+    "event": "Adventurer's Peak Event",
     "stats": [
       {
         "stat": "Physical Resistance %",
@@ -34077,6 +34307,7 @@
     "imageUrl": "",
     "name": "Conqueror's Crown",
     "type": "Additional",
+    "event": "Adventurer's Peak Event",
     "stats": [
       {
         "stat": "STR %",
@@ -34193,6 +34424,7 @@
     "imageUrl": "https://i.ibb.co.com/Jjqz386W/Harmony-Tiara.jpg",
     "name": "Harmony Tiara",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -34218,6 +34450,7 @@
     "imageUrl": "https://i.ibb.co.com/PqHwC2s/Harmony-Crown.jpg",
     "name": "Harmony Crown",
     "type": "Additional",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -34287,12 +34520,25 @@
   },
   {
     "name": "Ripple Swim Ring",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/YFznnp4P/Ripple-Swim-Ring.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 60 },
-      { "stat": "Magic Resistance %", "amount": 20 },
-      { "stat": "Revive Time %", "amount": -20 },
-      { "stat": "Water Resistance %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 60
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Revive Time %",
+        "amount": -20
+      },
+      {
+        "stat": "Water Resistance %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -34304,12 +34550,25 @@
   },
   {
     "name": "Plumeria Sunglasses",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/CKJ3LWHZ/Plumeria-Sunglasses.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 1 },
-      { "stat": "Critical Rate", "amount": 27 },
-      { "stat": "Physical Pierce %", "amount": 15 },
-      { "stat": "Fire Resistance %", "amount": 10 }
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 27
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 15
+      },
+      {
+        "stat": "Fire Resistance %",
+        "amount": 10
+      }
     ],
     "sources": [
       {
@@ -34321,12 +34580,25 @@
   },
   {
     "name": "Neck Strap Sunglasses",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/j9jdC4TH/Neck-Strap-Sunglasses.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 1 },
-      { "stat": "DEX %", "amount": 12 },
-      { "stat": "Magic Pierce %", "amount": 15 },
-      { "stat": "Water Resistance %", "amount": 10 }
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "DEX %",
+        "amount": 12
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 15
+      },
+      {
+        "stat": "Water Resistance %",
+        "amount": 10
+      }
     ],
     "sources": [
       {
@@ -34338,13 +34610,29 @@
   },
   {
     "name": "Crab Hairband",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/676mWyRb/Crab-Hairband.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 63 },
-      { "stat": "ATK %", "amount": 12 },
-      { "stat": "DEX %", "amount": 6 },
-      { "stat": "Attack Speed %", "amount": 22 },
-      { "stat": "Reduce Dmg (Bowling) %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 63
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "DEX %",
+        "amount": 6
+      },
+      {
+        "stat": "Attack Speed %",
+        "amount": 22
+      },
+      {
+        "stat": "Reduce Dmg (Bowling) %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -34354,15 +34642,27 @@
     ],
     "date_adding": "08/08/2026 11:39"
   },
-
   {
     "name": "Shark Head",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/wFTYKqYy/Shark-Head.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 49 },
-      { "stat": "Short Range Damage %", "amount": 10 },
-      { "stat": "Attack Speed %", "amount": 15 },
-      { "stat": "Wind Resistance %", "amount": -10 }
+      {
+        "stat": "Base DEF",
+        "amount": 49
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 10
+      },
+      {
+        "stat": "Attack Speed %",
+        "amount": 15
+      },
+      {
+        "stat": "Wind Resistance %",
+        "amount": -10
+      }
     ],
     "sources": [
       {
@@ -34374,12 +34674,25 @@
   },
   {
     "name": "Crab Earrings",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/twQmdPS2/Crab-Earrings.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 1 },
-      { "stat": "MaxMP", "amount": 600 },
-      { "stat": "Dodge", "amount": 20 },
-      { "stat": "Dodge %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 600
+      },
+      {
+        "stat": "Dodge",
+        "amount": 20
+      },
+      {
+        "stat": "Dodge %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -34391,13 +34704,29 @@
   },
   {
     "name": "Sea Breeze Anklet",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/JFgyYQFw/Sea-Breeze-Anklet.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 1 },
-      { "stat": "Damage to Fire %", "amount": 12 },
-      { "stat": "Action Speed %", "amount": 5 },
-      { "stat": "Fire Resistance %", "amount": 15 },
-      { "stat": "Wind Resistance %", "amount": -20 }
+      {
+        "stat": "Base DEF",
+        "amount": 1
+      },
+      {
+        "stat": "Damage to Fire %",
+        "amount": 12
+      },
+      {
+        "stat": "Action Speed %",
+        "amount": 5
+      },
+      {
+        "stat": "Fire Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Wind Resistance %",
+        "amount": -20
+      }
     ],
     "sources": [
       {
@@ -34411,15 +34740,38 @@
     "imageUrl": "https://i.ibb.co.com/fGY97Cwd/Aba-s-Face.jpg",
     "name": "Aba's Face",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
-      { "stat": "Base DEF", "amount": 61 },
-      { "stat": "Short Range Damage %", "amount": 12 },
-      { "stat": "Physical Pierce %", "amount": 10 },
-      { "stat": "Wind Resistance %", "amount": -15 },
-      { "stat": "With Staffs: " },
-      { "stat": "Physical Pierce %", "amount": 10 },
-      { "stat": "With Knuckles: " },
-      { "stat": "Critical Rate", "amount": 15 }
+      {
+        "stat": "Base DEF",
+        "amount": 61
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Wind Resistance %",
+        "amount": -15
+      },
+      {
+        "stat": "With Staffs: "
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "With Knuckles: "
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 15
+      }
     ],
     "sources": [
       {
@@ -34433,15 +34785,38 @@
     "imageUrl": "https://i.ibb.co.com/MkpPBnx9/White-Shark-Thug-Cape.jpg",
     "name": "White Shark Thug Cape",
     "type": "Additional",
+    "event": "Summer Event",
     "stats": [
-      { "stat": "Base DEF", "amount": 185 },
-      { "stat": "ATK %", "amount": 12 },
-      { "stat": "Action Speed %", "amount": 5 },
-      { "stat": "Fire Resistance %", "amount": -15 },
-      { "stat": "With Two-Handed Swords: " },
-      { "stat": "Action Speed %", "amount": 2 },
-      { "stat": "With Light Armor: " },
-      { "stat": "Attack Speed %", "amount": 25 }
+      {
+        "stat": "Base DEF",
+        "amount": 185
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Action Speed %",
+        "amount": 5
+      },
+      {
+        "stat": "Fire Resistance %",
+        "amount": -15
+      },
+      {
+        "stat": "With Two-Handed Swords: "
+      },
+      {
+        "stat": "Action Speed %",
+        "amount": 2
+      },
+      {
+        "stat": "With Light Armor: "
+      },
+      {
+        "stat": "Attack Speed %",
+        "amount": 25
+      }
     ],
     "sources": [
       {
@@ -34456,11 +34831,25 @@
     "name": "Imius Tiara",
     "type": "Additional",
     "stats": [
-      { "stat": "Base DEF", "amount": 70 },
-      { "stat": "ATK %", "amount": 13 },
-      { "stat": "Stability %", "amount": 10 },
-      { "stat": "Tumble Unavailable" },
-      { "stat": "Long Range Damage %", "amount": -5 }
+      {
+        "stat": "Base DEF",
+        "amount": 70
+      },
+      {
+        "stat": "ATK %",
+        "amount": 13
+      },
+      {
+        "stat": "Stability %",
+        "amount": 10
+      },
+      {
+        "stat": "Tumble Unavailable"
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": -5
+      }
     ],
     "sources": [
       {
@@ -34475,15 +34864,40 @@
     "name": "Imius Halo",
     "type": "Additional",
     "stats": [
-      { "stat": "Anticipate %", "amount": 15 },
-      { "stat": "Ailment Resistance %", "amount": 15 },
-      { "stat": "Dark Resistance %", "amount": 30 },
-      { "stat": "With Shield: " },
-      { "stat": "Aggro %", "amount": 30 },
-      { "stat": "Anticipate %", "amount": 15 },
-      { "stat": "With Magic Tools: " },
-      { "stat": "Attack Speed", "amount": 600 },
-      { "stat": "Invincible Aid (sec)", "amount": 3 }
+      {
+        "stat": "Anticipate %",
+        "amount": 15
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 15
+      },
+      {
+        "stat": "Dark Resistance %",
+        "amount": 30
+      },
+      {
+        "stat": "With Shield: "
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 30
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 15
+      },
+      {
+        "stat": "With Magic Tools: "
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 600
+      },
+      {
+        "stat": "Invincible Aid (sec)",
+        "amount": 3
+      }
     ],
     "sources": [
       {
@@ -34498,10 +34912,22 @@
     "name": "Fire-Eater Crest",
     "type": "Additional",
     "stats": [
-      { "stat": "Base DEF", "amount": 21 },
-      { "stat": "MaxMP", "amount": 400 },
-      { "stat": "Attack Speed", "amount": 300 },
-      { "stat": "Earth Resistance %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 21
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 400
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 300
+      },
+      {
+        "stat": "Earth Resistance %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -34516,10 +34942,22 @@
     "name": "Magma Horns",
     "type": "Additional",
     "stats": [
-      { "stat": "Base DEF", "amount": 21 },
-      { "stat": "Short Range Damage %", "amount": 11 },
-      { "stat": "Guard Break %", "amount": 5 },
-      { "stat": "Earth Resistance %", "amount": 15 }
+      {
+        "stat": "Base DEF",
+        "amount": 21
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 11
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 5
+      },
+      {
+        "stat": "Earth Resistance %",
+        "amount": 15
+      }
     ],
     "sources": [
       {
@@ -34534,10 +34972,22 @@
     "name": "White Cape",
     "type": "Additional",
     "stats": [
-      { "stat": "Base DEF", "amount": 60 },
-      { "stat": "Cast Speed %", "amount": 25 },
-      { "stat": "Ailment Resistance %", "amount": 20 },
-      { "stat": "Evasion Recharge %", "amount": 30 }
+      {
+        "stat": "Base DEF",
+        "amount": 60
+      },
+      {
+        "stat": "Cast Speed %",
+        "amount": 25
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 30
+      }
     ],
     "sources": [
       {
@@ -34552,11 +35002,26 @@
     "name": "Fluffy Arm Cuffs",
     "type": "Additional",
     "stats": [
-      { "stat": "Base DEF", "amount": 68 },
-      { "stat": "ATK %", "amount": 12 },
-      { "stat": "STR %", "amount": 6 },
-      { "stat": "Attack Speed", "amount": 300 },
-      { "stat": "Stability %", "amount": -5 }
+      {
+        "stat": "Base DEF",
+        "amount": 68
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "STR %",
+        "amount": 6
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 300
+      },
+      {
+        "stat": "Stability %",
+        "amount": -5
+      }
     ],
     "sources": [
       {
@@ -34570,11 +35035,24 @@
     "imageUrl": "https://i.ibb.co.com/Qv7cHZHq/Petarie-Flower.jpg",
     "name": "Petarie Flower",
     "type": "Additional",
+    "event": "Autumn Event",
     "stats": [
-      { "stat": "Base DEF", "amount": 49 },
-      { "stat": "ATK %", "amount": 12 },
-      { "stat": "Natural HP Regen", "amount": 40 },
-      { "stat": "Natural MP Regen", "amount": 40 }
+      {
+        "stat": "Base DEF",
+        "amount": 49
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Natural HP Regen",
+        "amount": 40
+      },
+      {
+        "stat": "Natural MP Regen",
+        "amount": 40
+      }
     ],
     "sources": [
       {
@@ -34588,12 +35066,28 @@
     "imageUrl": "https://i.ibb.co.com/k2nvcX2n/Petarie-Hat.jpg",
     "name": "Petarie Hat",
     "type": "Additional",
+    "event": "Autumn Event",
     "stats": [
-      { "stat": "Base DEF", "amount": 74 },
-      { "stat": "Unsheathe Attack %", "amount": 12 },
-      { "stat": "AGI %", "amount": 8 },
-      { "stat": "Attack Speed %", "amount": 24 },
-      { "stat": "Fire Resistance %", "amount": -20 }
+      {
+        "stat": "Base DEF",
+        "amount": 74
+      },
+      {
+        "stat": "Unsheathe Attack %",
+        "amount": 12
+      },
+      {
+        "stat": "AGI %",
+        "amount": 8
+      },
+      {
+        "stat": "Attack Speed %",
+        "amount": 24
+      },
+      {
+        "stat": "Fire Resistance %",
+        "amount": -20
+      }
     ],
     "sources": [
       {
@@ -34607,12 +35101,28 @@
     "imageUrl": "https://i.ibb.co.com/fVwG0jhC/Petarie-Face.jpg",
     "name": "Petarie Face",
     "type": "Additional",
+    "event": "Autumn Event",
     "stats": [
-      { "stat": "Base DEF", "amount": 74 },
-      { "stat": "MaxMP", "amount": 500 },
-      { "stat": "Attack MP Recovery", "amount": 20 },
-      { "stat": "Pet EXP %", "amount": 10 },
-      { "stat": "Ailment Resistance %", "amount": -20 }
+      {
+        "stat": "Base DEF",
+        "amount": 74
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Attack MP Recovery",
+        "amount": 20
+      },
+      {
+        "stat": "Pet EXP %",
+        "amount": 10
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": -20
+      }
     ],
     "sources": [
       {
@@ -34622,125 +35132,210 @@
     ],
     "date_adding": "25/09/2026 21:00"
   },
-  [
-    {
-      "imageUrl": "https://i.ibb.co.com/qMNBZyGx/Cat-Ghosts.jpg",
-      "name": "Cat Ghosts",
-      "type": "Additional",
-      "event": "Halloween Event",
-      "stats": [
-        { "stat": "Base DEF", "amount": 45 },
-        { "stat": "Dodge %", "amount": 60 },
-        { "stat": "Attack Speed", "amount": 600 },
-        { "stat": "Action Speed %", "amount": 6 }
-      ],
-      "sources": [
-        {
-          "monster": "[NPC] Blacksmith : Zaldo",
-          "map": "Sofya City: Blacksmith"
-        }
-      ],
-      "date_adding": "01/11/2026 07:50"
-    },
-    {
-      "imageUrl": "https://i.ibb.co.com/0jWTnQGt/Horned-Hood.jpg",
-      "name": "Horned Hood",
-      "type": "Additional",
-      "event": "Halloween Event",
-      "stats": [
-        { "stat": "Base DEF", "amount": 123 },
-        { "stat": "ATK %", "amount": 12 },
-        { "stat": "Physical Pierce %", "amount": 10 },
-        { "stat": "Guard Break %", "amount": 5 },
-        { "stat": "Critical Rate %", "amount": -5 }
-      ],
-      "sources": [
-        {
-          "monster": "[NPC] Blacksmith : Zaldo",
-          "map": "Sofya City: Blacksmith"
-        }
-      ],
-      "date_adding": "01/11/2026 07:50"
-    },
-    {
-      "imageUrl": "https://i.ibb.co.com/Q34hC4X2/Veil-of-Roses.jpg",
-      "name": "Veil of Roses",
-      "type": "Additional",
-      "event": "Halloween Event",
-      "stats": [
-        { "stat": "Base DEF", "amount": 107 },
-        { "stat": "MATK %", "amount": 12 },
-        { "stat": "Critical Rate %", "amount": 25 },
-        { "stat": "Stability %", "amount": 8 },
-        { "stat": "Fire Resistance %", "amount": -10 }
-      ],
-      "sources": [
-        {
-          "monster": "[NPC] Blacksmith : Zaldo",
-          "map": "Sofya City: Blacksmith"
-        }
-      ],
-      "date_adding": "01/11/2026 07:50"
-    },
-    {
-      "imageUrl": "https://i.ibb.co.com/qYVqnk7R/Traveling-Cat.jpg",
-      "name": "Traveling Cat",
-      "type": "Additional",
-      "event": "Halloween Event",
-      "stats": [
-        { "stat": "Base DEF", "amount": 80 },
-        { "stat": "Attack Speed", "amount": 800 },
-        { "stat": "Cast Speed %", "amount": 80 },
-        { "stat": "Aggro %", "amount": -40 },
-        { "stat": "DEF %", "amount": -20 }
-      ],
-      "sources": [
-        {
-          "monster": "[NPC] Blacksmith : Zaldo",
-          "map": "Sofya City: Blacksmith"
-        }
-      ],
-      "date_adding": "01/11/2026 07:50"
-    },
-    {
-      "imageUrl": "https://i.ibb.co.com/WNYxmJfq/Bewitching-Cat-Tail.jpg",
-      "name": "Bewitching Cat Tail",
-      "type": "Additional",
-      "event": "Halloween Event",
-      "stats": [
-        { "stat": "Base DEF", "amount": 141 },
-        { "stat": "ATK %", "amount": 12 },
-        { "stat": "Attack Speed", "amount": 1000 },
-        { "stat": "Accuracy %", "amount": 20 },
-        { "stat": "Physical Resistance %", "amount": -15 }
-      ],
-      "sources": [
-        {
-          "monster": "[NPC] Blacksmith : Zaldo",
-          "map": "Sofya City: Blacksmith"
-        }
-      ],
-      "date_adding": "01/11/2026 07:50"
-    },
-    {
-      "imageUrl": "https://i.ibb.co.com/q3v6J2SL/Ghost-Backpack.jpg",
-      "name": "Ghost Backpack",
-      "type": "Additional",
-      "event": "Halloween Event",
-      "stats": [
-        { "stat": "Base DEF", "amount": 84 },
-        { "stat": "MaxHP", "amount": 2500 },
-        { "stat": "MaxMP", "amount": 500 },
-        { "stat": "Revive Time %", "amount": -20 },
-        { "stat": "Light Resistance %", "amount": -10 }
-      ],
-      "sources": [
-        {
-          "monster": "Cocoon (Lv271)",
-          "map": "Mopolica Tower 1F"
-        }
-      ],
-      "date_adding": "01/11/2026 07:50"
-    }
-  ]
+  {
+    "imageUrl": "https://i.ibb.co.com/qMNBZyGx/Cat-Ghosts.jpg",
+    "name": "Cat Ghosts",
+    "type": "Additional",
+    "event": "Halloween Event",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 45
+      },
+      {
+        "stat": "Dodge %",
+        "amount": 60
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 600
+      },
+      {
+        "stat": "Action Speed %",
+        "amount": 6
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/0jWTnQGt/Horned-Hood.jpg",
+    "name": "Horned Hood",
+    "type": "Additional",
+    "event": "Halloween Event",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 123
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 10
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": -5
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/Q34hC4X2/Veil-of-Roses.jpg",
+    "name": "Veil of Roses",
+    "type": "Additional",
+    "event": "Halloween Event",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 107
+      },
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": 25
+      },
+      {
+        "stat": "Stability %",
+        "amount": 8
+      },
+      {
+        "stat": "Fire Resistance %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/qYVqnk7R/Traveling-Cat.jpg",
+    "name": "Traveling Cat",
+    "type": "Additional",
+    "event": "Halloween Event",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 80
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 800
+      },
+      {
+        "stat": "Cast Speed %",
+        "amount": 80
+      },
+      {
+        "stat": "Aggro %",
+        "amount": -40
+      },
+      {
+        "stat": "DEF %",
+        "amount": -20
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/WNYxmJfq/Bewitching-Cat-Tail.jpg",
+    "name": "Bewitching Cat Tail",
+    "type": "Additional",
+    "event": "Halloween Event",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 141
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 1000
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": 20
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": -15
+      }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/q3v6J2SL/Ghost-Backpack.jpg",
+    "name": "Ghost Backpack",
+    "type": "Additional",
+    "event": "Halloween Event",
+    "stats": [
+      {
+        "stat": "Base DEF",
+        "amount": 84
+      },
+      {
+        "stat": "MaxHP",
+        "amount": 2500
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Revive Time %",
+        "amount": -20
+      },
+      {
+        "stat": "Light Resistance %",
+        "amount": -10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Cocoon (Lv271)",
+        "map": "Mopolica Tower 1F"
+      }
+    ],
+    "date_adding": "01/11/2026 07:50"
+  }
 ]

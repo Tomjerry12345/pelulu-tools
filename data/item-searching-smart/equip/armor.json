@@ -1879,6 +1879,7 @@
     "imageUrl": "https://coryn.club/app/8-Adventurer's Garb [Heavy-Female].jpg?v=1741034535",
     "name": "Adventurer's Garb",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1908,6 +1909,7 @@
     "imageUrl": "https://coryn.club/app/8-Adventurer's Garb [Heavy-Female].jpg?v=1741034535",
     "name": "Adventurer's Garb",
     "type": "Armor",
+    "event": "Golden Week Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2194,6 +2196,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Dress [Heavy-Female].jpg?v=1741034535",
     "name": "Anniversary Dress",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2227,6 +2230,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Dress [Heavy-Female].jpg?v=1741034535",
     "name": "Anniversary Dress",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2248,6 +2252,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb [Heavy-Female].jpg?v=1741034536",
     "name": "Anniversary Festive Garb",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2281,6 +2286,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb [Heavy-Female].jpg?v=1741034536",
     "name": "Anniversary Festive Garb",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2302,6 +2308,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb II [Heavy-Female].jpg?v=1741034535",
     "name": "Anniversary Festive Garb II",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2335,6 +2342,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb II [Heavy-Female].jpg?v=1741034535",
     "name": "Anniversary Festive Garb II",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2356,6 +2364,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb III [Heavy-Female].jpg?v=1741034535",
     "name": "Anniversary Festive Garb III",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2389,6 +2398,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb III [Heavy-Female].jpg?v=1741034535",
     "name": "Anniversary Festive Garb III",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2410,6 +2420,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb IV [Heavy-Female].jpg?v=1741034536",
     "name": "Anniversary Festive Garb IV",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2443,6 +2454,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb IV [Heavy-Female].jpg?v=1741034536",
     "name": "Anniversary Festive Garb IV",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2458,6 +2470,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb V [Normal-Male].jpg?v=1741034536",
     "name": "Anniversary Festive Garb V",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2491,6 +2504,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb V [Normal-Male].jpg?v=1741034536",
     "name": "Anniversary Festive Garb V",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2512,6 +2526,7 @@
     "imageUrl": "https://coryn.club/app/8-Anniversary Festive Garb V [Normal-Male].jpg?v=1741034536",
     "name": "Anniversary Festive Garb VI",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2545,6 +2560,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniversary Festive Garb VI",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2566,6 +2582,7 @@
     "imageUrl": "",
     "name": "Anniversary Festive Garb VII",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2600,6 +2617,7 @@
     "imageUrl": "",
     "name": "Anniversary Festive Garb VII",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2897,6 +2915,7 @@
     "imageUrl": "https://coryn.club/app/8-Armigma [Heavy-Female].jpg?v=1741034536",
     "name": "Armigma",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3110,6 +3129,7 @@
     "imageUrl": "https://coryn.club/app/8-B.B. Garb [Heavy-Female].jpg?v=1741034536",
     "name": "B.B. Garb",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3278,6 +3298,7 @@
     "imageUrl": "https://coryn.club/app/8-Bark Mail [Heavy-Female].jpg?v=1741034536",
     "name": "Bark Mail",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3319,6 +3340,7 @@
     "imageUrl": "https://coryn.club/app/8-Blancanine Armor [Heavy-Female].jpg?v=1741034537",
     "name": "Blancanine Armor",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3634,6 +3656,7 @@
     "imageUrl": "https://coryn.club/app/8-Brutal Dragon Armor [Heavy-Female].jpg?v=1741034537",
     "name": "Brutal Dragon Armor",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3667,6 +3690,7 @@
     "imageUrl": "https://coryn.club/app/8-Clyde Luxen [Heavy-Female].jpg?v=1741034537",
     "name": "Clyde Luxen",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3704,6 +3728,7 @@
     "imageUrl": "https://coryn.club/app/8-Comfy Pom Knit Sweater [Heavy-Female].jpg?v=1741034537",
     "name": "Comfy Pom Knit Sweater",
     "type": "Armor",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3757,6 +3782,7 @@
     "imageUrl": "https://coryn.club/app/8-Cool Summer Yukata [Heavy-Female].jpg?v=1741034537",
     "name": "Cool Summer Yukata",
     "type": "Armor",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3790,6 +3816,7 @@
     "imageUrl": "https://coryn.club/app/8-Cool Summer Yukata II [Heavy-Female].jpg?v=1741034537",
     "name": "Cool Summer Yukata II",
     "type": "Armor",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4119,6 +4146,7 @@
     "imageUrl": "https://coryn.club/app/8-Dragoon Mail [Heavy-Female].jpg?v=1741034538",
     "name": "Dragoon Mail",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4160,6 +4188,7 @@
     "imageUrl": "https://coryn.club/app/8-Dress of Wish [Heavy-Female].jpg?v=1741034538",
     "name": "Dress of Wish",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4445,6 +4474,7 @@
     "imageUrl": "https://coryn.club/app/8-Empress Mail [Heavy-Female].jpg?v=1741034538",
     "name": "Empress Mail",
     "type": "Armor",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4482,6 +4512,7 @@
     "imageUrl": "https://coryn.club/app/8-Erudite Uniform [Heavy-Female].jpg?v=1741034538",
     "name": "Erudite Uniform",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4523,6 +4554,7 @@
     "imageUrl": "https://coryn.club/app/8-Evil Garb of Death [Heavy-Female].jpg?v=1741034538",
     "name": "Evil Garb of Death",
     "type": "Armor",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5108,6 +5140,7 @@
     "imageUrl": "https://coryn.club/app/8-Fortistra [Heavy-Female].jpg?v=1741034539",
     "name": "Fortistra",
     "type": "Armor",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5322,6 +5355,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Gingerbread Man",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5357,6 +5391,7 @@
     "imageUrl": "https://coryn.club/app/8-Gladiator Armor [Heavy-Female].jpg?v=1741034539",
     "name": "Gladiator Armor",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5457,6 +5492,7 @@
     "imageUrl": "https://coryn.club/app/8-Gladiator Armor [Heavy-Female].jpg?v=1741034539",
     "name": "Gladiator Armor",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5617,6 +5653,7 @@
     "imageUrl": "https://coryn.club/app/8-Halloween Garb [Heavy-Female].jpg?v=1741034539",
     "name": "Halloween Garb",
     "type": "Armor",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5650,6 +5687,7 @@
     "imageUrl": "https://coryn.club/app/8-Halloween Garb II [Heavy-Female].jpg?v=1741034539",
     "name": "Halloween Garb II",
     "type": "Armor",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5679,6 +5717,7 @@
     "imageUrl": "https://coryn.club/app/8-Halloween Garb III [Heavy-Female].jpg?v=1741034539",
     "name": "Halloween Garb III",
     "type": "Armor",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6055,6 +6094,7 @@
     "imageUrl": "https://coryn.club/app/8-Iris Armor [Heavy-Female].jpg?v=1741034539",
     "name": "Iris Armor",
     "type": "Armor",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6178,6 +6218,7 @@
     "imageUrl": "https://coryn.club/app/8-Jumpsuit [Heavy-Female].jpg?v=1741034539",
     "name": "Jumpsuit",
     "type": "Armor",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6424,6 +6465,7 @@
     "imageUrl": "https://coryn.club/app/8-Killer Coat [Heavy-Female].jpg?v=1741034539",
     "name": "Killer Coat",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6560,6 +6602,7 @@
     "imageUrl": "https://coryn.club/app/8-Knight Armor [Heavy-Female].jpg?v=1741034539",
     "name": "Knight Armor",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6593,6 +6636,7 @@
     "imageUrl": "https://coryn.club/app/8-Laureate Outfit [Heavy-Female].jpg?v=1741034539",
     "name": "Laureate Outfit",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6683,6 +6727,7 @@
     "imageUrl": "https://coryn.club/app/8-Legendary Raven Garb [Heavy-Female].jpg?v=1741034540",
     "name": "Legendary Raven Garb",
     "type": "Armor",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7447,6 +7492,7 @@
     "imageUrl": "https://coryn.club/app/8-Maple Coat [Heavy-Female].jpg?v=1741034540",
     "name": "Maple Coat",
     "type": "Armor",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8101,6 +8147,7 @@
     "imageUrl": "https://coryn.club/app/8-Ooze Armor [Heavy-Female].jpg?v=1741034542",
     "name": "Ooze Armor",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8134,6 +8181,7 @@
     "imageUrl": "https://coryn.club/app/8-Ooze Armor [Heavy-Female].jpg?v=1741034542",
     "name": "Ooze Armor",
     "type": "Armor",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8857,6 +8905,7 @@
     "imageUrl": "https://coryn.club/app/8-Plate Armor [Heavy-Female].jpg?v=1741034542",
     "name": "Plate Armor",
     "type": "Armor",
+    "event": "Silver Coryn Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9100,6 +9149,7 @@
     "imageUrl": "https://coryn.club/app/8-Reindeer Suit [Heavy-Female].jpg?v=1741034543",
     "name": "Reindeer Suit",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9133,6 +9183,7 @@
     "imageUrl": "https://coryn.club/app/8-Resort Swimsuit [Heavy-Female].jpg?v=1741034543",
     "name": "Resort Swimsuit",
     "type": "Armor",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9199,6 +9250,7 @@
     "imageUrl": "https://coryn.club/app/8-Sacred Ice Armor [Heavy-Female].jpg?v=1741034543",
     "name": "Sacred Ice Armor",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9304,6 +9356,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono [Heavy-Female].jpg?v=1741034544",
     "name": "Sakura Kimono",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9349,6 +9402,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono [Heavy-Female].jpg?v=1741034544",
     "name": "Sakura Kimono",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9394,6 +9448,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono II [Heavy-Female].jpg?v=1741034543",
     "name": "Sakura Kimono II",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9439,6 +9494,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono II [Heavy-Female].jpg?v=1741034543",
     "name": "Sakura Kimono II",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9454,6 +9510,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono III [Heavy-Female].jpg?v=1741034543",
     "name": "Sakura Kimono III",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9499,6 +9556,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono III [Heavy-Female].jpg?v=1741034543",
     "name": "Sakura Kimono III",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9520,6 +9578,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono IV [Heavy-Female].jpg?v=1741034543",
     "name": "Sakura Kimono IV",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9561,6 +9620,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono IV [Heavy-Female].jpg?v=1741034543",
     "name": "Sakura Kimono IV",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9582,6 +9642,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono V [Heavy-Female].jpg?v=1741034544",
     "name": "Sakura Kimono V",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9619,6 +9680,7 @@
     "imageUrl": "https://coryn.club/app/8-Sakura Kimono VI [Heavy-Female].jpg?v=1741034544",
     "name": "Sakura Kimono VI",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9660,6 +9722,7 @@
     "imageUrl": "https://coryn.club/app/8-Santa Suit [Heavy-Female].jpg?v=1741034544",
     "name": "Santa Suit",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9689,6 +9752,7 @@
     "imageUrl": "https://coryn.club/app/8-Santa Suit II [Heavy-Female].jpg?v=1741034544",
     "name": "Santa Suit II",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9718,6 +9782,7 @@
     "imageUrl": "https://coryn.club/app/8-Santa Suit III [Heavy-Female].jpg?v=1741034544",
     "name": "Santa Suit III",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9747,6 +9812,7 @@
     "imageUrl": "https://coryn.club/app/8-Santa Suit IV [Heavy-Female].jpg?v=1741034544",
     "name": "Santa Suit IV",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9776,6 +9842,7 @@
     "imageUrl": "https://coryn.club/app/8-Santa Suit V [Heavy-Female].jpg?v=1741034544",
     "name": "Santa Suit V",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9805,6 +9872,7 @@
     "imageUrl": "https://coryn.club/app/8-Santa Suit VI [Heavy-Female].jpg?v=1741034544",
     "name": "Santa Suit VI",
     "type": "Armor",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -9834,6 +9902,7 @@
     "imageUrl": "https://coryn.club/app/8-Satan Armor [Heavy-Female].jpg?v=1741034544",
     "name": "Satan Armor",
     "type": "Armor",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10133,6 +10202,7 @@
     "imageUrl": "https://coryn.club/app/8-Seashell [Heavy-Female].jpg?v=1741034545",
     "name": "Seashell",
     "type": "Armor",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10178,6 +10248,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Shadow Suit",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10230,6 +10301,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Shadow Suit",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10282,6 +10354,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Shadow Suit",
     "type": "Armor",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10334,6 +10407,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Shark Swimwear",
     "type": "Armor",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10586,6 +10660,7 @@
     "imageUrl": "https://coryn.club/app/8-Snowwear [Heavy-Female].jpg?v=1741034545",
     "name": "Snowwear",
     "type": "Armor",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10627,6 +10702,7 @@
     "imageUrl": "https://coryn.club/app/8-Soda Swimsuit [Heavy-Female].jpg?v=1741034545",
     "name": "Soda Swimsuit",
     "type": "Armor",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10660,6 +10736,7 @@
     "imageUrl": "https://coryn.club/app/8-Soda Swimsuit [Heavy-Female].jpg?v=1741034545",
     "name": "Soda Swimsuit",
     "type": "Armor",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -10709,6 +10786,7 @@
     "imageUrl": "https://coryn.club/app/8-Soldier Armor [Heavy-Female].jpg?v=1741034545",
     "name": "Soldier Armor",
     "type": "Armor",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11339,6 +11417,7 @@
     "imageUrl": "https://coryn.club/app/8-Straye Garb [Heavy-Female].jpg?v=1741034546",
     "name": "Straye Garb",
     "type": "Armor",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11548,6 +11627,7 @@
     "imageUrl": "https://coryn.club/app/8-Tuxedo [Heavy-Female].jpg?v=1741034546",
     "name": "Tuxedo",
     "type": "Armor",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11702,6 +11782,7 @@
     "imageUrl": "https://coryn.club/app/8-Valentine's Day Apron [Heavy-Female].jpg?v=1741034546",
     "name": "Valentine's Day Apron",
     "type": "Armor",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11746,6 +11827,7 @@
     "imageUrl": "https://coryn.club/app/8-Valentine's Day Costume [Heavy-Female].jpg?v=1741034546",
     "name": "Valentine's Day Costume",
     "type": "Armor",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -11998,6 +12080,7 @@
     "imageUrl": "https://coryn.club/app/8-Wedding Dress [Heavy-Female].jpg?v=1741034547",
     "name": "Wedding Dress",
     "type": "Armor",
+    "event": "June Bride Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12256,6 +12339,7 @@
     "imageUrl": "https://coryn.club/app/8-Zega Onesie [Heavy-Female].jpg?v=1741034547",
     "name": "Zega Onesie",
     "type": "Armor",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12305,6 +12389,7 @@
     "imageUrl": "https://coryn.club/app/8-†Dark Syndicate† Vilment [Heavy-Female].jpg?v=1741034547",
     "name": "†Dark Syndicate† Vilment",
     "type": "Armor",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12353,6 +12438,7 @@
     "imageUrl": "https://coryn.club/app/8-†Dark Syndicate† Vilment [Heavy-Female].jpg?v=1741034547",
     "name": "†Dark Syndicate† Vilment",
     "type": "Armor",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12408,6 +12494,7 @@
     "imageUrl": "https://i.ibb.co.com/tp32kJHC/Vanguard-Armor.jpg",
     "name": "Vanguard Armor",
     "type": "Armor",
+    "event": "Adventurer's Peak Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12453,6 +12540,7 @@
     "imageUrl": "",
     "name": "Supreme Arm",
     "type": "Armor",
+    "event": "Adventurer's Peak Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12489,16 +12577,41 @@
   },
   {
     "name": "Ripple Beachwear",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/RG60qhJj/Ripple-Beachwear.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 99 },
-      { "stat": "MaxMP", "amount": 500 },
-      { "stat": "Damage to Fire %", "amount": 10 },
-      { "stat": "ATK %", "amount": 12 },
-      { "stat": "MATK %", "amount": 12 },
-      { "stat": "Attack Speed", "amount": 1000 },
-      { "stat": "Cast Speed %", "amount": 100 },
-      { "stat": "Wind Resistance %", "amount": -20 }
+      {
+        "stat": "Base DEF",
+        "amount": 99
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Damage to Fire %",
+        "amount": 10
+      },
+      {
+        "stat": "ATK %",
+        "amount": 12
+      },
+      {
+        "stat": "MATK %",
+        "amount": 12
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 1000
+      },
+      {
+        "stat": "Cast Speed %",
+        "amount": 100
+      },
+      {
+        "stat": "Wind Resistance %",
+        "amount": -20
+      }
     ],
     "sources": [
       {
@@ -12513,15 +12626,42 @@
     "name": "Imius Coat (Balance)",
     "type": "Armor",
     "stats": [
-      { "stat": "Base DEF", "amount": 205 },
-      { "stat": "MaxMP", "amount": 800 },
-      { "stat": "MATK %", "amount": 13 },
-      { "stat": "INT %", "amount": 10 },
-      { "stat": "Magic Pierce %", "amount": 25 },
-      { "stat": "Guard Break %", "amount": 20 },
-      { "stat": "Action Speed %", "amount": 3 },
-      { "stat": "Evasion Recharge %", "amount": 25 },
-      { "stat": "Light Resistance %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 205
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 800
+      },
+      {
+        "stat": "MATK %",
+        "amount": 13
+      },
+      {
+        "stat": "INT %",
+        "amount": 10
+      },
+      {
+        "stat": "Magic Pierce %",
+        "amount": 25
+      },
+      {
+        "stat": "Guard Break %",
+        "amount": 20
+      },
+      {
+        "stat": "Action Speed %",
+        "amount": 3
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Light Resistance %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -12536,15 +12676,42 @@
     "name": "Imius Coat (Soul)",
     "type": "Armor",
     "stats": [
-      { "stat": "Base DEF", "amount": 205 },
-      { "stat": "MaxMP", "amount": 800 },
-      { "stat": "ATK %", "amount": 13 },
-      { "stat": "STR %", "amount": 10 },
-      { "stat": "Physical Pierce %", "amount": 25 },
-      { "stat": "Anticipate %", "amount": 20 },
-      { "stat": "Action Speed %", "amount": 3 },
-      { "stat": "Evasion Recharge %", "amount": 25 },
-      { "stat": "Light Resistance %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 205
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 800
+      },
+      {
+        "stat": "ATK %",
+        "amount": 13
+      },
+      {
+        "stat": "STR %",
+        "amount": 10
+      },
+      {
+        "stat": "Physical Pierce %",
+        "amount": 25
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 20
+      },
+      {
+        "stat": "Action Speed %",
+        "amount": 3
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 25
+      },
+      {
+        "stat": "Light Resistance %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -12559,13 +12726,34 @@
     "name": "Imius Coat",
     "type": "Armor",
     "stats": [
-      { "stat": "Base DEF", "amount": 411 },
-      { "stat": "MaxMP", "amount": 800 },
-      { "stat": "Physical Resistance %", "amount": 20 },
-      { "stat": "Magic Resistance %", "amount": 20 },
-      { "stat": "Ailment Resistance %", "amount": 10 },
-      { "stat": "Anticipate %", "amount": 20 },
-      { "stat": "Light Resistance %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 411
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 800
+      },
+      {
+        "stat": "Physical Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Ailment Resistance %",
+        "amount": 10
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 20
+      },
+      {
+        "stat": "Light Resistance %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -12581,14 +12769,38 @@
     "type": "Body Armor",
     "event": "Halloween Event",
     "stats": [
-      { "stat": "Base DEF", "amount": 381 },
-      { "stat": "MaxMP", "amount": 500 },
-      { "stat": "Short Range Damage %", "amount": 12 },
-      { "stat": "Critical Rate", "amount": 40 },
-      { "stat": "Critical Rate", "amount": 40 },
-      { "stat": "Dodge %", "amount": 50 },
-      { "stat": "Absolute Dodge %", "amount": 15 },
-      { "stat": "Evasion Recharge %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 381
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 500
+      },
+      {
+        "stat": "Short Range Damage %",
+        "amount": 12
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 40
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 40
+      },
+      {
+        "stat": "Dodge %",
+        "amount": 50
+      },
+      {
+        "stat": "Absolute Dodge %",
+        "amount": 15
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 20
+      }
     ],
     "sources": [
       {

@@ -59,7 +59,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Limacina"]
+      "upgradeFor": [
+        "Limacina"
+      ]
     }
   },
   {
@@ -88,7 +90,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Red Ash Dragon Rudis"]
+      "upgradeFor": [
+        "Red Ash Dragon Rudis"
+      ]
     }
   },
   {
@@ -109,7 +113,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Platinum Potum"]
+      "upgradeFor": [
+        "Platinum Potum"
+      ]
     }
   },
   {
@@ -130,7 +136,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Boss Goblin"]
+      "upgradeFor": [
+        "Boss Goblin"
+      ]
     }
   },
   {
@@ -159,7 +167,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Caspy"]
+      "upgradeFor": [
+        "Caspy"
+      ]
     }
   },
   {
@@ -184,7 +194,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Rhinosaur"]
+      "upgradeFor": [
+        "Rhinosaur"
+      ]
     }
   },
   {
@@ -209,7 +221,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Guard Golem"]
+      "upgradeFor": [
+        "Guard Golem"
+      ]
     }
   },
   {
@@ -300,7 +314,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Ageladanios"]
+      "upgradeFor": [
+        "Ageladanios"
+      ]
     }
   },
   {
@@ -382,8 +398,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Seraph Machina"],
-      "upgradeInto": ["Aralago"]
+      "upgradeFor": [
+        "Seraph Machina"
+      ],
+      "upgradeInto": [
+        "Aralago"
+      ]
     }
   },
   {
@@ -426,7 +446,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Black Shadow"]
+      "upgradeFor": [
+        "Black Shadow"
+      ]
     }
   },
   {
@@ -473,8 +495,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Gravicep"],
-      "upgradeInto": ["Gioco"]
+      "upgradeFor": [
+        "Gravicep"
+      ],
+      "upgradeInto": [
+        "Gioco"
+      ]
     }
   },
   {
@@ -525,8 +551,12 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Blanc"],
-      "upgradeFor": ["Mithurna Lynx"]
+      "upgradeInto": [
+        "Blanc"
+      ],
+      "upgradeFor": [
+        "Mithurna Lynx"
+      ]
     }
   },
   {
@@ -560,7 +590,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Tappler"]
+      "upgradeFor": [
+        "Tappler"
+      ]
     }
   },
   {
@@ -607,7 +639,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Flare Volg"]
+      "upgradeFor": [
+        "Flare Volg"
+      ]
     }
   },
   {
@@ -658,7 +692,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Fanadon"]
+      "upgradeFor": [
+        "Fanadon"
+      ]
     }
   },
   {
@@ -753,8 +789,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Volotur"],
-      "upgradeInto": ["Tachy"]
+      "upgradeFor": [
+        "Volotur"
+      ],
+      "upgradeInto": [
+        "Tachy"
+      ]
     }
   },
   {
@@ -780,6 +820,7 @@
   {
     "name": "Melancia",
     "type": "Enhancer Crysta (Blue)",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Stability %",
@@ -801,7 +842,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Radibat"]
+      "upgradeFor": [
+        "Radibat"
+      ]
     }
   },
   {
@@ -944,8 +987,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Guignol"],
-      "upgradeInto": ["Piscruva"]
+      "upgradeFor": [
+        "Guignol"
+      ],
+      "upgradeInto": [
+        "Piscruva"
+      ]
     }
   },
   {
@@ -1032,7 +1079,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Aranea"]
+      "upgradeFor": [
+        "Aranea"
+      ]
     }
   },
   {
@@ -1078,6 +1127,7 @@
   {
     "name": "Dutannen",
     "type": "Enhancer Crysta (Blue)",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Accuracy %",
@@ -1111,7 +1161,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Shawle"]
+      "upgradeFor": [
+        "Shawle"
+      ]
     }
   },
   {
@@ -1138,7 +1190,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Salamander"]
+      "upgradeFor": [
+        "Salamander"
+      ]
     }
   },
   {
@@ -1209,13 +1263,18 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Minotaur"],
-      "upgradeInto": ["Wild Beast Lixi"]
+      "upgradeFor": [
+        "Minotaur"
+      ],
+      "upgradeInto": [
+        "Wild Beast Lixi"
+      ]
     }
   },
   {
     "name": "Panchos Kita Makura",
     "type": "Normal Crysta",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "Accuracy",
@@ -1281,8 +1340,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Tuscog"],
-      "upgradeInto": ["Torexesa"]
+      "upgradeFor": [
+        "Tuscog"
+      ],
+      "upgradeInto": [
+        "Torexesa"
+      ]
     }
   },
   {
@@ -1349,8 +1412,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Lyark Master Specialist"],
-      "upgradeInto": ["Wiltileaf"]
+      "upgradeFor": [
+        "Lyark Master Specialist"
+      ],
+      "upgradeInto": [
+        "Wiltileaf"
+      ]
     }
   },
   {
@@ -1421,8 +1488,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Odelon Machina"],
-      "upgradeInto": ["Lilicarolla"]
+      "upgradeFor": [
+        "Odelon Machina"
+      ],
+      "upgradeInto": [
+        "Lilicarolla"
+      ]
     }
   },
   {
@@ -1509,7 +1580,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Red Ash Dragon Rudis"]
+      "upgradeInto": [
+        "Red Ash Dragon Rudis"
+      ]
     }
   },
   {
@@ -1571,6 +1644,7 @@
   {
     "name": "Shawle",
     "type": "Normal Crysta",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Accuracy %",
@@ -1604,7 +1678,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Dutannen"]
+      "upgradeInto": [
+        "Dutannen"
+      ]
     }
   },
   {
@@ -1671,7 +1747,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Melancia"]
+      "upgradeInto": [
+        "Melancia"
+      ]
     }
   },
   {
@@ -1770,8 +1848,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["York"],
-      "upgradeInto": ["Black Shadow"]
+      "upgradeFor": [
+        "York"
+      ],
+      "upgradeInto": [
+        "Black Shadow"
+      ]
     }
   },
   {
@@ -1906,7 +1988,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Kuffania"]
+      "upgradeInto": [
+        "Kuffania"
+      ]
     }
   },
   {
@@ -1940,6 +2024,7 @@
   {
     "name": "Yashiro Azuki",
     "type": "Normal Crysta",
+    "event": "Yashiro Azuki Collab Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -2041,8 +2126,12 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Orictoceras"],
-      "crafting": ["[Book of Minstrel] 1 pcs/craft"]
+      "upgradeInto": [
+        "Orictoceras"
+      ],
+      "crafting": [
+        "[Book of Minstrel] 1 pcs/craft"
+      ]
     }
   },
   {
@@ -2105,8 +2194,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Big Coryn"],
-      "upgradeInto": ["Limacina"]
+      "upgradeFor": [
+        "Big Coryn"
+      ],
+      "upgradeInto": [
+        "Limacina"
+      ]
     }
   },
   {
@@ -2137,8 +2230,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Crimsosch"],
-      "crafting": ["[Book of Dancer] 1 pcs/craft"]
+      "upgradeFor": [
+        "Crimsosch"
+      ],
+      "crafting": [
+        "[Book of Dancer] 1 pcs/craft"
+      ]
     }
   },
   {
@@ -2160,6 +2257,7 @@
   {
     "name": "P. Avatar",
     "type": "Normal Crysta",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Fire resistance %",
@@ -2241,8 +2339,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Gigant Knight"],
-      "upgradeInto": ["Brassozard"]
+      "upgradeFor": [
+        "Gigant Knight"
+      ],
+      "upgradeInto": [
+        "Brassozard"
+      ]
     }
   },
   {
@@ -2289,8 +2391,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Metal Stinger"],
-      "upgradeInto": ["Ageladanios"]
+      "upgradeFor": [
+        "Metal Stinger"
+      ],
+      "upgradeInto": [
+        "Ageladanios"
+      ]
     }
   },
   {
@@ -2353,8 +2459,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Nurethoth"],
-      "upgradeInto": ["Guard Golem"]
+      "upgradeFor": [
+        "Nurethoth"
+      ],
+      "upgradeInto": [
+        "Guard Golem"
+      ]
     }
   },
   {
@@ -2485,7 +2595,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Tappler"]
+      "upgradeInto": [
+        "Tappler"
+      ]
     }
   },
   {
@@ -2632,8 +2744,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Brutal Dragon Decel"],
-      "upgradeInto": ["Tuscog"]
+      "upgradeFor": [
+        "Brutal Dragon Decel"
+      ],
+      "upgradeInto": [
+        "Tuscog"
+      ]
     }
   },
   {
@@ -2655,6 +2771,7 @@
   {
     "name": "Platinum Potum",
     "type": "Enhancer Crysta (Blue)",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "MaxHP %",
@@ -2692,8 +2809,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["King Potum"],
-      "upgradeInto": ["Cake Potum"]
+      "upgradeFor": [
+        "King Potum"
+      ],
+      "upgradeInto": [
+        "Cake Potum"
+      ]
     }
   },
   {
@@ -2736,8 +2857,12 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": ["Gespenst"],
-      "upgradeInto": ["Bullamius"]
+      "upgradeFor": [
+        "Gespenst"
+      ],
+      "upgradeInto": [
+        "Bullamius"
+      ]
     }
   },
   {
@@ -2787,6 +2912,7 @@
   {
     "name": "Super Night Mushroom",
     "type": "Normal Crysta",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -2816,7 +2942,9 @@
       }
     ],
     "usedFor": {
-      "crafting": ["Adamantite Charmstone 1 pcs/craft"]
+      "crafting": [
+        "Adamantite Charmstone 1 pcs/craft"
+      ]
     }
   },
   {
@@ -2879,7 +3007,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Blazingur"]
+      "upgradeInto": [
+        "Blazingur"
+      ]
     }
   },
   {
@@ -3202,12 +3332,15 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Lyark Master Specialist"]
+      "upgradeInto": [
+        "Lyark Master Specialist"
+      ]
     }
   },
   {
     "name": "Megiston",
     "type": "Normal Crysta",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "STR",
@@ -3249,7 +3382,9 @@
       }
     ],
     "usedFor": {
-      "crafting": ["Gladiator Armor 1 pcs/craft"]
+      "crafting": [
+        "Gladiator Armor 1 pcs/craft"
+      ]
     }
   },
   {
@@ -3312,7 +3447,10 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Guignol", "Nuthoreth"]
+      "upgradeInto": [
+        "Guignol",
+        "Nuthoreth"
+      ]
     }
   },
   {
@@ -3507,8 +3645,12 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Vevela"],
-      "crafting": ["[Book of Dancer] 1 pcs/craft"]
+      "upgradeInto": [
+        "Vevela"
+      ],
+      "crafting": [
+        "[Book of Dancer] 1 pcs/craft"
+      ]
     }
   },
   {
@@ -3595,7 +3737,9 @@
       }
     ],
     "usedFor": {
-      "crafting": ["[Book of Magic Warrior] 1 pcs/craft"]
+      "crafting": [
+        "[Book of Magic Warrior] 1 pcs/craft"
+      ]
     }
   },
   {
@@ -3754,7 +3898,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Rhinosaur"]
+      "upgradeInto": [
+        "Rhinosaur"
+      ]
     }
   },
   {
@@ -3817,7 +3963,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Platinum Potum"]
+      "upgradeInto": [
+        "Platinum Potum"
+      ]
     }
   },
   {
@@ -3896,7 +4044,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Volotur"]
+      "upgradeInto": [
+        "Volotur"
+      ]
     }
   },
   {
@@ -3935,7 +4085,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Salamander"]
+      "upgradeInto": [
+        "Salamander"
+      ]
     }
   },
   {
@@ -4006,7 +4158,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Charugon"]
+      "upgradeInto": [
+        "Charugon"
+      ]
     }
   },
   {
@@ -4201,7 +4355,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Amoeba Machina"]
+      "upgradeInto": [
+        "Amoeba Machina"
+      ]
     }
   },
   {
@@ -4240,7 +4396,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["York"]
+      "upgradeInto": [
+        "York"
+      ]
     }
   },
   {
@@ -4283,7 +4441,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Colon Boss"]
+      "upgradeInto": [
+        "Colon Boss"
+      ]
     }
   },
   {
@@ -4318,7 +4478,9 @@
       }
     ],
     "usedFor": {
-      "crafting": ["Weaken Talisman 8 pcs/craft"]
+      "crafting": [
+        "Weaken Talisman 8 pcs/craft"
+      ]
     }
   },
   {
@@ -4345,7 +4507,9 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": ["Seraph Machina"]
+      "upgradeInto": [
+        "Seraph Machina"
+      ]
     }
   },
   {
@@ -4517,14 +4681,31 @@
     "name": "Tachy",
     "type": "Advanced Crysta",
     "stats": [
-      { "stat": "ATK %", "amount": 5 },
-      { "stat": "Critical Damage", "amount": 3 },
-      { "stat": "STR %", "amount": 4 },
-      { "stat": "Accuracy %", "amount": -5 },
-      { "stat": "Critical Rate %", "amount": -10 }
+      {
+        "stat": "ATK %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Damage",
+        "amount": 3
+      },
+      {
+        "stat": "STR %",
+        "amount": 4
+      },
+      {
+        "stat": "Accuracy %",
+        "amount": -5
+      },
+      {
+        "stat": "Critical Rate %",
+        "amount": -10
+      }
     ],
     "usedFor": {
-      "upgradeFor": ["Brassozard"]
+      "upgradeFor": [
+        "Brassozard"
+      ]
     },
     "sources": [
       {
@@ -4540,13 +4721,27 @@
     "type": "Advanced Crysta",
     "event": "Halloween Event",
     "stats": [
-      { "stat": "Short Range Damage %", "amount": 10 },
-      { "stat": "Stability %", "amount": 5 },
-      { "stat": "Evasion Recharge %", "amount": 5 },
-      { "stat": "Long Range Damage %", "amount": -15 }
+      {
+        "stat": "Short Range Damage %",
+        "amount": 10
+      },
+      {
+        "stat": "Stability %",
+        "amount": 5
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 5
+      },
+      {
+        "stat": "Long Range Damage %",
+        "amount": -15
+      }
     ],
     "usedFor": {
-      "upgradeFor": ["Kuffania"]
+      "upgradeFor": [
+        "Kuffania"
+      ]
     },
     "sources": [
       {

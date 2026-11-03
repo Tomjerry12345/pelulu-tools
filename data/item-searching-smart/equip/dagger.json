@@ -36,6 +36,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Dagger",
     "type": "Dagger",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -65,6 +66,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Dagger II",
     "type": "Dagger",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -94,6 +96,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Dagger III",
     "type": "Dagger",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -123,6 +126,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Dagger IV",
     "type": "Dagger",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -456,6 +460,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Chocolate Knife",
     "type": "Dagger",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -707,6 +712,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Dewclaw Dagger",
     "type": "Dagger",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1171,6 +1177,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Icy Dagger",
     "type": "Dagger",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1240,6 +1247,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Kitchen Knife",
     "type": "Dagger",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1796,6 +1804,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Pearl Sakura Dagger",
     "type": "Dagger",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1950,6 +1959,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sakura Branch Dagger",
     "type": "Dagger",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1979,6 +1989,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sakura Princess Dagger",
     "type": "Dagger",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2171,6 +2182,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sorting Knife",
     "type": "Dagger",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2200,6 +2212,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sorting Knife",
     "type": "Dagger",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2229,6 +2242,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sorting Knife",
     "type": "Dagger",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2558,6 +2572,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Twilight Sakura Dagger",
     "type": "Dagger",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2591,6 +2606,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Tyrant Dagger",
     "type": "Dagger",
+    "event": "Hanami Event",
     "stats": [],
     "sources": [
       {
@@ -2634,6 +2650,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Wood Choco Dagger",
     "type": "Dagger",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2719,11 +2736,26 @@
     "event": "Halloween Event",
     "type": "Dagger",
     "stats": [
-      { "stat": "Base ATK", "amount": 275 },
-      { "stat": "Damage to Wind %", "amount": 5 },
-      { "stat": "Critical Rate", "amount": 10 },
-      { "stat": "Anticipate %", "amount": 3 },
-      { "stat": "Equipment for Evasion", "amount": 1 }
+      {
+        "stat": "Base ATK",
+        "amount": 275
+      },
+      {
+        "stat": "Damage to Wind %",
+        "amount": 5
+      },
+      {
+        "stat": "Critical Rate",
+        "amount": 10
+      },
+      {
+        "stat": "Anticipate %",
+        "amount": 3
+      },
+      {
+        "stat": "Equipment for Evasion",
+        "amount": 1
+      }
     ],
     "sources": [
       {

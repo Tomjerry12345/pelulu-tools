@@ -558,7 +558,7 @@ export default function ItemSearchingClient({
             <input
               type="text"
               className="w-full bg-white/5 border border-white/10 rounded-lg pl-9 pr-9 py-2 text-sm text-gray-200 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500/50 transition-all"
-              placeholder="Search by name, stat, monster, map, or upgrade..."
+              placeholder="Search by name, stat, monster, map, event or upgrade..."
               autoComplete="off"
               onChange={handleSearchChange}
             />
@@ -607,6 +607,12 @@ export default function ItemSearchingClient({
                   <span className="text-gray-500">By location: </span>
                   <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
                     name location
+                  </code>
+                </div>
+                <div>
+                  <span className="text-gray-500">By location: </span>
+                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                    name event
                   </code>
                 </div>
                 <div>

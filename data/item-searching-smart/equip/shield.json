@@ -3,6 +3,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Shield VI",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -62,6 +63,7 @@
     "imageUrl": "https://coryn.club/app/17-1st Anniv Shield.jpg?v=1741034500",
     "name": "1st Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -99,6 +101,7 @@
     "imageUrl": "https://coryn.club/app/17-1st Anniv Shield.jpg?v=1741034500",
     "name": "1st Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -132,6 +135,7 @@
     "imageUrl": "https://coryn.club/app/17-1st Anniv Shield.jpg?v=1741034500",
     "name": "1st Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -165,6 +169,7 @@
     "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
     "name": "2nd Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -202,6 +207,7 @@
     "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
     "name": "2nd Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -235,6 +241,7 @@
     "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
     "name": "2nd Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -268,6 +275,7 @@
     "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
     "name": "2nd Anniv Shield IV",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -301,6 +309,7 @@
     "imageUrl": "https://coryn.club/app/17-2nd Anniv Shield.jpg?v=1741034500",
     "name": "2nd Anniv Shield V",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -334,6 +343,7 @@
     "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
     "name": "3rd Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -371,6 +381,7 @@
     "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
     "name": "3rd Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -404,6 +415,7 @@
     "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
     "name": "3rd Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -437,6 +449,7 @@
     "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
     "name": "3rd Anniv Shield IV",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -470,6 +483,7 @@
     "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
     "name": "3rd Anniv Shield V",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -503,6 +517,7 @@
     "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
     "name": "3rd Anniv Shield VI",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -540,6 +555,7 @@
     "imageUrl": "https://coryn.club/app/17-3rd Anniv Shield.jpg?v=1741034500",
     "name": "3rd Anniv Shield VII",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -577,6 +593,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -614,6 +631,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -647,6 +665,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -680,6 +699,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield IV",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -713,6 +733,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield IX",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -750,6 +771,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield V",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -783,6 +805,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield VI",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -820,6 +843,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield VII",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -857,6 +881,7 @@
     "imageUrl": "https://coryn.club/app/17-4th Anniv Shield.jpg?v=1741034501",
     "name": "4th Anniv Shield VIII",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -894,6 +919,7 @@
     "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
     "name": "5th Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -939,6 +965,7 @@
     "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
     "name": "5th Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -980,6 +1007,7 @@
     "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
     "name": "5th Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1021,6 +1049,7 @@
     "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
     "name": "5th Anniv Shield IV",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1062,6 +1091,7 @@
     "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
     "name": "5th Anniv Shield V",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1103,6 +1133,7 @@
     "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
     "name": "5th Anniv Shield VI",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1144,6 +1175,7 @@
     "imageUrl": "https://coryn.club/app/17-5th Anniv Shield.jpg?v=1741034501",
     "name": "5th Anniv Shield VII",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1185,6 +1217,7 @@
     "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
     "name": "6th Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1230,6 +1263,7 @@
     "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
     "name": "6th Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1271,6 +1305,7 @@
     "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
     "name": "6th Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1312,6 +1347,7 @@
     "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
     "name": "6th Anniv Shield IV",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1353,6 +1389,7 @@
     "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
     "name": "6th Anniv Shield V",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1394,6 +1431,7 @@
     "imageUrl": "https://coryn.club/app/17-6th Anniv Shield.jpg?v=1741034501",
     "name": "6th Anniv Shield VI",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1435,6 +1473,7 @@
     "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
     "name": "7th Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1487,6 +1526,7 @@
     "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
     "name": "7th Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1535,6 +1575,7 @@
     "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
     "name": "7th Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1583,6 +1624,7 @@
     "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
     "name": "7th Anniv Shield IV",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1631,6 +1673,7 @@
     "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
     "name": "7th Anniv Shield V",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1679,6 +1722,7 @@
     "imageUrl": "https://coryn.club/app/17-7th Anniv Shield.jpg?v=1741034501",
     "name": "7th Anniv Shield VI",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1727,6 +1771,7 @@
     "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
     "name": "8th Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1775,6 +1820,7 @@
     "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
     "name": "8th Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1823,6 +1869,7 @@
     "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
     "name": "8th Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1871,6 +1918,7 @@
     "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
     "name": "8th Anniv Shield IV",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1919,6 +1967,7 @@
     "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
     "name": "8th Anniv Shield V",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1967,6 +2016,7 @@
     "imageUrl": "https://coryn.club/app/17-8th Anniv Shield.jpg?v=1741034501",
     "name": "8th Anniv Shield VI",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2015,6 +2065,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Shield",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2063,6 +2114,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Shield II",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2111,6 +2163,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Shield III",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2159,6 +2212,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Shield IV",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2207,6 +2261,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Shield V",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2255,6 +2310,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Shield VI",
     "type": "Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -2443,6 +2499,7 @@
     "imageUrl": "https://coryn.club/app/17-Beastlord Shield.jpg?v=1741034501",
     "name": "Beastlord Shield",
     "type": "Shield",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3822,6 +3879,7 @@
     "imageUrl": "https://coryn.club/app/17-Gingerbread Man Shield.jpg?v=1741034501",
     "name": "Gingerbread Man Shield",
     "type": "Shield",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4058,6 +4116,7 @@
     "imageUrl": "https://coryn.club/app/17-Heart Cookie Shield.jpg?v=1741034501",
     "name": "Heart Cookie Shield",
     "type": "Shield",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4095,6 +4154,7 @@
     "imageUrl": "https://coryn.club/app/17-Hero Shield (Pom).jpg?v=1741034501",
     "name": "Hero Shield (Pom)",
     "type": "Shield",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5011,6 +5071,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Maple's Shield",
     "type": "Shield",
+    "event": "BOFURI Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5140,6 +5201,7 @@
     "imageUrl": "https://coryn.club/app/17-Marble Shield.jpg?v=1741034502",
     "name": "Marble Shield",
     "type": "Shield",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5255,6 +5317,7 @@
     "imageUrl": "https://coryn.club/app/17-Mischievous Buckler.jpg?v=1741034502",
     "name": "Mischievous Buckler",
     "type": "Shield",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5474,6 +5537,7 @@
     "imageUrl": "https://coryn.club/app/17-Ooze Shield.jpg?v=1741034502",
     "name": "Ooze Shield",
     "type": "Shield",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5507,6 +5571,7 @@
     "imageUrl": "https://coryn.club/app/17-Peismataris.jpg?v=1741034502",
     "name": "Peismataris",
     "type": "Shield",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5540,6 +5605,7 @@
     "imageUrl": "https://coryn.club/app/17-Peismataris.jpg?v=1741034502",
     "name": "Peismataris",
     "type": "Shield",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6313,6 +6379,7 @@
     "imageUrl": "https://coryn.club/app/17-Seadevil Shield.jpg?v=1741034502",
     "name": "Seadevil Shield",
     "type": "Shield",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6619,6 +6686,7 @@
     "imageUrl": "https://coryn.club/app/17-Snow Bear Shield.jpg?v=1741034502",
     "name": "Snow Bear Shield",
     "type": "Shield",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6793,6 +6861,7 @@
     "imageUrl": "https://coryn.club/app/17-Sugar Cookie.jpg?v=1741034502",
     "name": "Sugar Cookie",
     "type": "Shield",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6830,6 +6899,7 @@
     "imageUrl": "https://coryn.club/app/17-Swirly Whirly Shield.jpg?v=1741034502",
     "name": "Swirly Whirly Shield",
     "type": "Shield",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -6972,6 +7042,7 @@
     "imageUrl": "https://coryn.club/app/17-Watermelon Shield.jpg?v=1741034502",
     "name": "Watermelon Shield",
     "type": "Shield",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7009,6 +7080,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7046,6 +7118,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7087,6 +7160,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7128,6 +7202,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7165,6 +7240,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7202,6 +7278,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7239,6 +7316,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7280,6 +7358,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7321,6 +7400,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7358,6 +7438,7 @@
     "imageUrl": "https://coryn.club/app/17-Windgrace Shield.jpg?v=1741034502",
     "name": "Windgrace Shield",
     "type": "Shield",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7493,6 +7574,7 @@
     "imageUrl": "https://coryn.club/app/17-Zahhak Shield.jpg?v=1741034502",
     "name": "Zahhak Shield",
     "type": "Shield",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7534,6 +7616,7 @@
     "imageUrl": "https://coryn.club/app/17-Zoe's Magic Book.jpg?v=1741034502",
     "name": "Zoe's Magic Book",
     "type": "Shield",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "MaxHP %",
@@ -7577,6 +7660,7 @@
   },
   {
     "name": "11th Anniv Shield",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7633,6 +7717,7 @@
   },
   {
     "name": "11th Anniv Shield II",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7689,6 +7774,7 @@
   },
   {
     "name": "11th Anniv Shield III",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7745,6 +7831,7 @@
   },
   {
     "name": "11th Anniv Shield IV",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7801,6 +7888,7 @@
   },
   {
     "name": "11th Anniv Shield V",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7857,6 +7945,7 @@
   },
   {
     "name": "11th Anniv Shield VI",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -7913,15 +8002,37 @@
   },
   {
     "name": "Lemon Shield",
+    "event": "Summer Event",
     "imageUrl": "https://i.ibb.co.com/39XYcrXb/Lemon-Shield.jpg",
     "stats": [
-      { "stat": "Base DEF", "amount": 155 },
-      { "stat": "Guard Recharge %", "amount": 65 },
-      { "stat": "Aggro %", "amount": 40 },
-      { "stat": "Magic Resistance %", "amount": 20 },
-      { "stat": "Magic Barrier", "amount": 6000 },
-      { "stat": "Barrier Cooldown %", "amount": 15 },
-      { "stat": "Water Resistance %", "amount": 10 }
+      {
+        "stat": "Base DEF",
+        "amount": 155
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 65
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 40
+      },
+      {
+        "stat": "Magic Resistance %",
+        "amount": 20
+      },
+      {
+        "stat": "Magic Barrier",
+        "amount": 6000
+      },
+      {
+        "stat": "Barrier Cooldown %",
+        "amount": 15
+      },
+      {
+        "stat": "Water Resistance %",
+        "amount": 10
+      }
     ],
     "sources": [
       {
@@ -7935,11 +8046,24 @@
     "imageUrl": "",
     "name": "Oyster Shell",
     "type": "Shield",
+    "event": "Autumn Event",
     "stats": [
-      { "stat": "Base DEF", "amount": 75 },
-      { "stat": "MaxHP %", "amount": 20 },
-      { "stat": "Aggro %", "amount": 100 },
-      { "stat": "Water Resistance %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 75
+      },
+      {
+        "stat": "MaxHP %",
+        "amount": 20
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 100
+      },
+      {
+        "stat": "Water Resistance %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -7954,11 +8078,26 @@
     "name": "Laurel Shield",
     "type": "Shield",
     "stats": [
-      { "stat": "Base DEF", "amount": 125 },
-      { "stat": "Guard Recharge %", "amount": 23 },
-      { "stat": "Guard Power %", "amount": 40 },
-      { "stat": "Attack Speed %", "amount": 10 },
-      { "stat": "Aggro %", "amount": 15 }
+      {
+        "stat": "Base DEF",
+        "amount": 125
+      },
+      {
+        "stat": "Guard Recharge %",
+        "amount": 23
+      },
+      {
+        "stat": "Guard Power %",
+        "amount": 40
+      },
+      {
+        "stat": "Attack Speed %",
+        "amount": 10
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 15
+      }
     ],
     "sources": [
       {

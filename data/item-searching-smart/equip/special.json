@@ -187,6 +187,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Bangle",
     "type": "Special",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -212,6 +213,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Bangle II",
     "type": "Special",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -237,6 +239,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Bangle III",
     "type": "Special",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -262,6 +265,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Ring",
     "type": "Special",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -287,6 +291,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Ring II",
     "type": "Special",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -312,6 +317,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Anniv Festive Ring III",
     "type": "Special",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -956,6 +962,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Chocolate Charm",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -973,6 +980,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Chocolate Charm II",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -990,6 +998,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Chocolate Charm III",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1011,6 +1020,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Chocolate Leaf Talisman",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -1032,6 +1042,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Chocolate Ring",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -1057,6 +1068,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Chocolate Ring II",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -1082,6 +1094,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Chocolate Ring III",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1111,6 +1124,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Cookie Ring",
     "type": "Special",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -1136,6 +1150,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Cookie Ring II",
     "type": "Special",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -1161,6 +1176,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Cookie Talisman",
     "type": "Special",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -1178,6 +1194,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Cookie Talisman II",
     "type": "Special",
+    "event": "White Day Event",
     "stats": [
       {
         "stat": "MaxHP",
@@ -1498,6 +1515,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Dark Shaman Talisman",
     "type": "Special",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -1676,6 +1694,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Day Sakura Charmstone",
     "type": "Special",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -2103,6 +2122,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Ghost Telescope",
     "type": "Special",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3198,6 +3218,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Mischievous Pocket Watch",
     "type": "Special",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3435,6 +3456,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Navida Talisman",
     "type": "Special",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "STR",
@@ -3480,6 +3502,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Night Sakura Charmstone",
     "type": "Special",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -3645,6 +3668,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Pico Cream Ring",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -3780,6 +3804,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Pumpkin Ring",
     "type": "Special",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "CSPD",
@@ -4165,6 +4190,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sacred Bell Talisman",
     "type": "Special",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4213,6 +4239,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sakura Bear Charmstone",
     "type": "Special",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4236,6 +4263,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Sakura Charmstone",
     "type": "Special",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -4529,6 +4557,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Seashell Choco Talisman",
     "type": "Special",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "MaxMP",
@@ -4573,6 +4602,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Smart Puppy Talisman",
     "type": "Special",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -4690,6 +4720,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Solar Ring",
     "type": "Special",
+    "event": "Rainy Season Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5547,6 +5578,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Tanuki Drum Talisman",
     "type": "Special",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base DEF",
@@ -5971,6 +6003,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "Yozakura Bangle",
     "type": "Special",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Physical Barrier",
@@ -6104,17 +6137,45 @@
   },
   {
     "name": "Talisman of Avarice",
+    "event": "Summer Event",
     "imageUrl": "",
     "stats": [
-      { "stat": "Base DEF", "amount": 0 },
-      { "stat": "MaxMP", "amount": 200 },
-      { "stat": "Damage to Fire %", "amount": 2 },
-      { "stat": "Damage to Water %", "amount": 2 },
-      { "stat": "Damage to Wind %", "amount": 2 },
-      { "stat": "Damage to Earth %", "amount": 2 },
-      { "stat": "Damage to Light %", "amount": 2 },
-      { "stat": "Damage to Dark %", "amount": 2 },
-      { "stat": "Revive Time %", "amount": 20 }
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 200
+      },
+      {
+        "stat": "Damage to Fire %",
+        "amount": 2
+      },
+      {
+        "stat": "Damage to Water %",
+        "amount": 2
+      },
+      {
+        "stat": "Damage to Wind %",
+        "amount": 2
+      },
+      {
+        "stat": "Damage to Earth %",
+        "amount": 2
+      },
+      {
+        "stat": "Damage to Light %",
+        "amount": 2
+      },
+      {
+        "stat": "Damage to Dark %",
+        "amount": 2
+      },
+      {
+        "stat": "Revive Time %",
+        "amount": 20
+      }
     ],
     "sources": [
       {
@@ -6130,10 +6191,22 @@
     "type": "Special Gear",
     "event": "Halloween Event",
     "stats": [
-      { "stat": "Base DEF", "amount": 0 },
-      { "stat": "MaxMP", "amount": 150 },
-      { "stat": "Aggro %", "amount": 15 },
-      { "stat": "Attack Speed", "amount": 600 }
+      {
+        "stat": "Base DEF",
+        "amount": 0
+      },
+      {
+        "stat": "MaxMP",
+        "amount": 150
+      },
+      {
+        "stat": "Aggro %",
+        "amount": 15
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 600
+      }
     ],
     "sources": [
       {

@@ -3,6 +3,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -32,6 +33,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -61,6 +63,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -90,6 +93,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [],
     "sources": [
       {
@@ -106,6 +110,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -135,6 +140,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -164,6 +170,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -231,6 +238,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "10th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [],
     "sources": [
       {
@@ -247,6 +255,7 @@
     "imageUrl": "https://coryn.club/app/4-1st Anniv Sword.jpg?v=1741034508",
     "name": "1st Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -288,6 +297,7 @@
     "imageUrl": "https://coryn.club/app/4-1st Anniv Sword.jpg?v=1741034508",
     "name": "1st Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -313,6 +323,7 @@
     "imageUrl": "https://coryn.club/app/4-1st Anniv Sword.jpg?v=1741034508",
     "name": "1st Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -350,6 +361,7 @@
     "imageUrl": "https://coryn.club/app/4-1st Anniv Sword.jpg?v=1741034508",
     "name": "1st Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -375,6 +387,7 @@
     "imageUrl": "https://coryn.club/app/4-1st Anniv Sword.jpg?v=1741034508",
     "name": "1st Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -412,6 +425,7 @@
     "imageUrl": "https://coryn.club/app/4-1st Anniv Sword.jpg?v=1741034508",
     "name": "1st Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -437,6 +451,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -478,6 +493,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -503,6 +519,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -540,6 +557,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -565,6 +583,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -602,6 +621,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -627,6 +647,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -664,6 +685,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -689,6 +711,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -726,6 +749,7 @@
     "imageUrl": "https://coryn.club/app/4-2nd Anniv Sword.jpg?v=1741034508",
     "name": "2nd Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -751,6 +775,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -792,6 +817,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -817,6 +843,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -854,6 +881,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -879,6 +907,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -916,6 +945,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -941,6 +971,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -978,6 +1009,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1003,6 +1035,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1040,6 +1073,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1065,6 +1099,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1106,6 +1141,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1131,6 +1167,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword VII",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1172,6 +1209,7 @@
     "imageUrl": "https://coryn.club/app/4-3rd Anniv Sword.jpg?v=1741034508",
     "name": "3rd Anniv Sword VII",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1197,6 +1235,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1238,6 +1277,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1263,6 +1303,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1300,6 +1341,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1325,6 +1367,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1362,6 +1405,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1387,6 +1431,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1424,6 +1469,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1449,6 +1495,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword IX",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1490,6 +1537,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword IX",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1515,6 +1563,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1552,6 +1601,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1577,6 +1627,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1618,6 +1669,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1643,6 +1695,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword VII",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1684,6 +1737,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword VII",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1709,6 +1763,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword VIII",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1750,6 +1805,7 @@
     "imageUrl": "https://coryn.club/app/4-4th Anniv Sword.jpg?v=1741034508",
     "name": "4th Anniv Sword VIII",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1775,6 +1831,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1820,6 +1877,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1845,6 +1903,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1886,6 +1945,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1911,6 +1971,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1952,6 +2013,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -1977,6 +2039,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2018,6 +2081,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2043,6 +2107,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2088,6 +2153,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2113,6 +2179,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2158,6 +2225,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2183,6 +2251,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword VII",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2228,6 +2297,7 @@
     "imageUrl": "https://coryn.club/app/4-5th Anniv Sword.jpg?v=1741034508",
     "name": "5th Anniv Sword VII",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2253,6 +2323,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2305,6 +2376,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2330,6 +2402,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2378,6 +2451,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2403,6 +2477,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2455,6 +2530,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2480,6 +2556,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2532,6 +2609,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2557,6 +2635,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2609,6 +2688,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2634,6 +2714,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2686,6 +2767,7 @@
     "imageUrl": "https://coryn.club/app/4-6th Anniv Sword.jpg?v=1741034508",
     "name": "6th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2711,6 +2793,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2764,6 +2847,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2793,6 +2877,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2842,6 +2927,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2871,6 +2957,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2920,6 +3007,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2949,6 +3037,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -2998,6 +3087,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3027,6 +3117,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3076,6 +3167,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3105,6 +3197,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3154,6 +3247,7 @@
     "imageUrl": "https://coryn.club/app/4-7th Anniv Sword.jpg?v=1741034508",
     "name": "7th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3183,6 +3277,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3232,6 +3327,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3261,6 +3357,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3310,6 +3407,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3339,6 +3437,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3388,6 +3487,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3417,6 +3517,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3466,6 +3567,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3495,6 +3597,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3544,6 +3647,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3573,6 +3677,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3622,6 +3727,7 @@
     "imageUrl": "https://coryn.club/app/4-8th Anniv Sword.jpg?v=1741034508",
     "name": "8th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3651,6 +3757,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3696,6 +3803,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3721,6 +3829,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3777,6 +3886,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3802,6 +3912,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3858,6 +3969,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3883,6 +3995,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3939,6 +4052,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -3964,6 +4078,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4020,6 +4135,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4045,6 +4161,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -4101,6 +4218,7 @@
     "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
     "name": "9th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5121,6 +5239,7 @@
     "imageUrl": "https://coryn.club/app/4-Brutal Dragon Sword.jpg?v=1741034508",
     "name": "Brutal Dragon Sword",
     "type": "1 Handed Sword",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5669,6 +5788,7 @@
     "imageUrl": "https://coryn.club/app/4-Choco Roll Hammer.jpg?v=1741034508",
     "name": "Choco Roll Hammer",
     "type": "1 Handed Sword",
+    "event": "Valentine's Day Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -5829,6 +5949,7 @@
     "imageUrl": "https://coryn.club/app/4-Clarity Rose.jpg?v=1741034508",
     "name": "Clarity Rose",
     "type": "1 Handed Sword",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -6285,6 +6406,7 @@
     "imageUrl": "https://coryn.club/app/4-Dark Dragon Fang Sword.jpg?v=1741034509",
     "name": "Dark Dragon Fang Sword",
     "type": "1 Handed Sword",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7085,6 +7207,7 @@
     "imageUrl": "https://coryn.club/app/4-Evgenis.jpg?v=1741034509",
     "name": "Evgenis",
     "type": "1 Handed Sword",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7125,6 +7248,7 @@
     "imageUrl": "https://coryn.club/app/4-Evgenis.jpg?v=1741034509",
     "name": "Evgenis",
     "type": "1 Handed Sword",
+    "event": "P. Avatar Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7352,6 +7476,7 @@
     "imageUrl": "https://coryn.club/app/4-Firework Stick.jpg?v=1741034509",
     "name": "Firework Stick",
     "type": "1 Handed Sword",
+    "event": "Summer Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -7555,6 +7680,7 @@
     "imageUrl": "https://coryn.club/app/4-Fruhschneid.jpg?v=1741034509",
     "name": "Fruhschneid",
     "type": "1 Handed Sword",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8150,6 +8276,7 @@
     "imageUrl": "https://coryn.club/app/4-Hero Sword (Pom).jpg?v=1741034509",
     "name": "Hero Sword (Pom)",
     "type": "1 Handed Sword",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8386,6 +8513,7 @@
     "imageUrl": "https://coryn.club/app/4-Ice Spirit Sword.jpg?v=1741034509",
     "name": "Ice Spirit Sword",
     "type": "1 Handed Sword",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -8443,6 +8571,7 @@
     "imageUrl": "https://coryn.club/app/4-Ice Spirit Sword.jpg?v=1741034509",
     "name": "Ice Spirit Sword",
     "type": "1 Handed Sword",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10242,6 +10371,7 @@
     "imageUrl": "https://coryn.club/app/4-Pearl Sakura Sword.jpg?v=1741034509",
     "name": "Pearl Sakura Sword",
     "type": "1 Handed Sword",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10402,6 +10532,7 @@
     "imageUrl": "https://coryn.club/app/4-Pom Pom Sword Mace.jpg?v=1741034509",
     "name": "Pom Pom Sword Mace",
     "type": "1 Handed Sword",
+    "event": "Download Celebration Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -10520,6 +10651,7 @@
     "imageUrl": "https://coryn.club/app/4-Proto Clarity Rose.jpg?v=1741034509",
     "name": "Proto Clarity Rose",
     "type": "1 Handed Sword",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11168,6 +11300,7 @@
     "imageUrl": "https://coryn.club/app/4-Sacred Sword Xmas.jpg?v=1741034509",
     "name": "Sacred Sword Xmas",
     "type": "1 Handed Sword",
+    "event": "Christmas Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11201,6 +11334,7 @@
     "imageUrl": "https://coryn.club/app/4-Sakura Kodachi.jpg?v=1741034509",
     "name": "Sakura Kodachi",
     "type": "1 Handed Sword",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11246,6 +11380,7 @@
     "imageUrl": "https://coryn.club/app/4-Sakura Kodachi.jpg?v=1741034509",
     "name": "Sakura Kodachi",
     "type": "1 Handed Sword",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11295,6 +11430,7 @@
     "imageUrl": "https://coryn.club/app/4-Sakura Lantern Sword.jpg?v=1741034509",
     "name": "Sakura Lantern Sword",
     "type": "1 Handed Sword",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11627,6 +11763,7 @@
     "imageUrl": "https://coryn.club/app/4-Seadevil Sword.jpg?v=1741034509",
     "name": "Seadevil Sword",
     "type": "1 Handed Sword",
+    "event": "High Difficulty Boss Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11904,6 +12041,7 @@
     "imageUrl": "https://coryn.club/app/4-Ski Pole Sword.jpg?v=1741034510",
     "name": "Ski Pole Sword",
     "type": "1 Handed Sword",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -11952,6 +12090,7 @@
     "imageUrl": "https://coryn.club/app/4-Snow Bear Sword.jpg?v=1741034510",
     "name": "Snow Bear Sword",
     "type": "1 Handed Sword",
+    "event": "Snowball Fight Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12104,6 +12243,7 @@
     "imageUrl": "https://coryn.club/app/4-Squash Mace.jpg?v=1741034510",
     "name": "Squash Mace",
     "type": "1 Handed Sword",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12157,6 +12297,7 @@
     "imageUrl": "https://coryn.club/app/4-Squash Mace.jpg?v=1741034510",
     "name": "Squash Mace",
     "type": "1 Handed Sword",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12210,6 +12351,7 @@
     "imageUrl": "https://coryn.club/app/4-Squash Mace.jpg?v=1741034510",
     "name": "Squash Mace",
     "type": "1 Handed Sword",
+    "event": "Halloween Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12263,6 +12405,7 @@
     "imageUrl": "https://coryn.club/app/4-Sunlight Saber.jpg?v=1741034510",
     "name": "Sunlight Saber",
     "type": "1 Handed Sword",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12316,6 +12459,7 @@
     "imageUrl": "https://coryn.club/app/4-Sunlight Saber.jpg?v=1741034510",
     "name": "Sunlight Saber",
     "type": "1 Handed Sword",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12369,6 +12513,7 @@
     "imageUrl": "https://coryn.club/app/4-Sunlight Saber.jpg?v=1741034510",
     "name": "Sunlight Saber",
     "type": "1 Handed Sword",
+    "event": "Hanami Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12853,6 +12998,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12894,6 +13040,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12946,6 +13093,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -12998,6 +13146,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13047,6 +13196,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13096,6 +13246,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13152,6 +13303,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13208,6 +13360,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13264,6 +13417,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13320,6 +13474,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13368,6 +13523,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13424,6 +13580,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13480,6 +13637,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13533,6 +13691,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13586,6 +13745,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13646,6 +13806,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13706,6 +13867,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -13766,6 +13928,7 @@
     "imageUrl": "https://coryn.club/app/4-Windgrace Sword.jpg?v=1741034510",
     "name": "Windgrace Sword",
     "type": "1 Handed Sword",
+    "event": "Hatsune Miku Collab Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14046,6 +14209,7 @@
     "imageUrl": "https://coryn.club/app/4-Zahhak Sword.jpg?v=1741034510",
     "name": "Zahhak Sword",
     "type": "1 Handed Sword",
+    "event": "Road of Megiston Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14095,6 +14259,7 @@
     "imageUrl": "https://i.ibb.co.com/JWgFqGTt/Historia.jpg",
     "name": "Historia",
     "type": "1 Handed Sword",
+    "event": "Grieving Soul Collab Event",
     "stats": [
       {
         "stat": "Light Element",
@@ -14172,6 +14337,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14229,6 +14395,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword II",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14286,6 +14453,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword III",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14343,6 +14511,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword IV",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14400,6 +14569,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword V",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14457,6 +14627,7 @@
   {
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword VI",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14515,6 +14686,7 @@
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14537,6 +14709,7 @@
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword II",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14559,6 +14732,7 @@
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword III",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14581,6 +14755,7 @@
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword IV",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14603,6 +14778,7 @@
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword V",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14625,6 +14801,7 @@
     "imageUrl": "https://i.ibb.co.com/sp7nJWmq/11th-Anniv-Sword.jpg",
     "name": "11th Anniv Sword VI",
     "type": "1 Handed Sword",
+    "event": "Anniversary Event",
     "stats": [
       {
         "stat": "Base ATK",
@@ -14648,11 +14825,26 @@
     "name": "Laurel Sword",
     "type": "1 Handed Sword",
     "stats": [
-      { "stat": "Base ATK", "amount": 550 },
-      { "stat": "Water Element", "amount": 1 },
-      { "stat": "ATK %", "amount": 10 },
-      { "stat": "Attack Speed", "amount": 300 },
-      { "stat": "Evasion Recharge %", "amount": 25 }
+      {
+        "stat": "Base ATK",
+        "amount": 550
+      },
+      {
+        "stat": "Water Element",
+        "amount": 1
+      },
+      {
+        "stat": "ATK %",
+        "amount": 10
+      },
+      {
+        "stat": "Attack Speed",
+        "amount": 300
+      },
+      {
+        "stat": "Evasion Recharge %",
+        "amount": 25
+      }
     ],
     "sources": [
       {
