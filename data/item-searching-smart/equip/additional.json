@@ -35357,5 +35357,25 @@
       }
     ],
     "date_adding": "03/11/2026 11:03"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/dipmkbg4p/image/upload/v1794568282/Starship_Pom.jpg",
+    "name": "Starship Pom",
+    "event": "Download Celebration Event",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 137 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "MATK %", "amount": 12 },
+      { "stat": "Attack Speed", "amount": 600 },
+      { "stat": "Cast Speed", "amount": 600 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "12/11/2026 19:00"
   }
 ]

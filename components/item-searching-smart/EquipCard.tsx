@@ -2,6 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
+import { AnimatePresence } from "motion/react";
+import * as m from "motion/react-m";
 import type { EquipItem } from "@/lib/item-filtering/types";
 import {
   equipIcon,
@@ -36,9 +38,13 @@ function ImageLightbox({
   }, [onClose]);
 
   return createPortal(
-    <div
+    <m.div
       className="fixed inset-0 z-9999 flex items-center justify-center bg-black/80 backdrop-blur-sm"
       onClick={onClose}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      transition={{ duration: 0.18 }}
     >
       {/* Close button */}
       <button
@@ -60,9 +66,13 @@ function ImageLightbox({
       </button>
 
       {/* Image container */}
-      <div
-        className="relative max-w-[90vw] max-h-[90vh] rounded-2xl overflow-hidden bg-[#13112a] border border-white/10 shadow-2xl p-4"
+      <m.div
+        className="relative max-w-[90vw] max-h-[90vh] rounded-2xl overflow-hidden bg-card border border-fg/10 shadow-2xl p-4"
         onClick={(e) => e.stopPropagation()}
+        initial={{ opacity: 0, scale: 0.92 }}
+        animate={{ opacity: 1, scale: 1 }}
+        exit={{ opacity: 0, scale: 0.95 }}
+        transition={{ type: "spring", stiffness: 380, damping: 30 }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -73,8 +83,8 @@ function ImageLightbox({
         <div className="mt-3 text-center text-sm font-medium text-gray-300">
           {alt}
         </div>
-      </div>
-    </div>,
+      </m.div>
+    </m.div>,
     document.body,
   );
 }
@@ -89,19 +99,22 @@ export default function EquipCard({ item }: Props) {
 
   return (
     <>
-      {lightboxOpen && item.imageUrl && (
-        <ImageLightbox
-          src={item.imageUrl}
-          alt={item.name ?? "Item image"}
-          onClose={() => setLightboxOpen(false)}
-        />
-      )}
+      <AnimatePresence>
+        {lightboxOpen && item.imageUrl && (
+          <ImageLightbox
+            key="lightbox"
+            src={item.imageUrl}
+            alt={item.name ?? "Item image"}
+            onClose={() => setLightboxOpen(false)}
+          />
+        )}
+      </AnimatePresence>
 
       <div
-        className={`rounded-xl border bg-[#13112a] cursor-pointer transition-all duration-200 hover:border-amber-600/40 hover:shadow-lg hover:shadow-amber-900/10 select-none ${
+        className={`card-in rounded-xl border bg-card cursor-pointer transition-all duration-200 hover:border-amber-600/40 hover:shadow-lg hover:shadow-amber-900/10 select-none ${
           expanded
             ? "border-amber-600/50 shadow-lg shadow-amber-900/10"
-            : "border-white/10"
+            : "border-fg/10"
         }`}
         onClick={() => setExpanded((v) => !v)}
       >
@@ -198,44 +211,29 @@ export default function EquipCard({ item }: Props) {
         </div>
 
         {/* Detail */}
-        {expanded && (
-          <div className="border-t border-white/10 px-3 pb-3 pt-3 flex flex-col gap-4">
-            <div>
-              <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
-                Stats
-              </div>
-              <table className="w-full text-xs">
-                <tbody>
-                  {sorted.map((s, i) => (
-                    <tr
-                      key={i}
-                      className="border-b border-white/5 last:border-0"
-                    >
-                      <td className="py-1 text-gray-300">{s.stat}</td>
-                      <td
-                        className={`py-1 text-right font-semibold ${(s.amount ?? 0) >= 0 ? "text-emerald-400" : "text-red-400"}`}
-                      >
-                        {(s.amount ?? 0) > 0 ? "+" : ""}
-                        {s.amount}
-                      </td>
-                    </tr>
-                  ))}
-                  {groups.map((g, gi) => (
-                    <React.Fragment key={`gh-${gi}`}>
-                      <tr>
-                        <td
-                          colSpan={2}
-                          className="py-1.5 text-[10px] font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-900/20 px-2 rounded"
-                        >
-                          {g.label}
-                        </td>
-                      </tr>
-                      {g.members.map((s, si) => (
+        <AnimatePresence initial={false}>
+          {expanded && (
+            <m.div
+              key="detail"
+              initial={{ height: 0, opacity: 0 }}
+              animate={{ height: "auto", opacity: 1 }}
+              exit={{ height: 0, opacity: 0 }}
+              transition={{ duration: 0.22, ease: "easeOut" }}
+              style={{ overflow: "hidden" }}
+            >
+              <div className="border-t border-fg/10 px-3 pb-3 pt-3 flex flex-col gap-4">
+                <div>
+                  <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
+                    Stats
+                  </div>
+                  <table className="w-full text-xs">
+                    <tbody>
+                      {sorted.map((s, i) => (
                         <tr
-                          key={`gm-${gi}-${si}`}
-                          className="border-b border-white/5 last:border-0"
+                          key={i}
+                          className="border-b border-fg/5 last:border-0"
                         >
-                          <td className="py-1 pl-2 text-gray-300">{s.stat}</td>
+                          <td className="py-1 text-gray-300">{s.stat}</td>
                           <td
                             className={`py-1 text-right font-semibold ${(s.amount ?? 0) >= 0 ? "text-emerald-400" : "text-red-400"}`}
                           >
@@ -244,40 +242,68 @@ export default function EquipCard({ item }: Props) {
                           </td>
                         </tr>
                       ))}
-                    </React.Fragment>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+                      {groups.map((g, gi) => (
+                        <React.Fragment key={`gh-${gi}`}>
+                          <tr>
+                            <td
+                              colSpan={2}
+                              className="py-1.5 text-[10px] font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-900/20 px-2 rounded"
+                            >
+                              {g.label}
+                            </td>
+                          </tr>
+                          {g.members.map((s, si) => (
+                            <tr
+                              key={`gm-${gi}-${si}`}
+                              className="border-b border-fg/5 last:border-0"
+                            >
+                              <td className="py-1 pl-2 text-gray-300">
+                                {s.stat}
+                              </td>
+                              <td
+                                className={`py-1 text-right font-semibold ${(s.amount ?? 0) >= 0 ? "text-emerald-400" : "text-red-400"}`}
+                              >
+                                {(s.amount ?? 0) > 0 ? "+" : ""}
+                                {s.amount}
+                              </td>
+                            </tr>
+                          ))}
+                        </React.Fragment>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
 
-            <div>
-              <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
-                Source
-              </div>
-              {item.sources && item.sources.length > 0 ? (
-                <div className="flex flex-col gap-2">
-                  {item.sources.map((s, i) => (
-                    <div
-                      key={i}
-                      className="rounded-lg bg-white/5 border border-white/10 px-3 py-2"
-                    >
-                      <div className="text-xs font-medium text-gray-200">
-                        {s.monster ?? s.name ?? "?"}
-                      </div>
-                      <div className="text-[11px] text-gray-500 mt-0.5">
-                        📍 {s.map ?? s.location ?? "?"}
-                      </div>
+                <div>
+                  <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
+                    Source
+                  </div>
+                  {item.sources && item.sources.length > 0 ? (
+                    <div className="flex flex-col gap-2">
+                      {item.sources.map((s, i) => (
+                        <div
+                          key={i}
+                          className="rounded-lg bg-fg/5 border border-fg/10 px-3 py-2"
+                        >
+                          <div className="text-xs font-medium text-gray-200">
+                            {s.monster ?? s.name ?? "?"}
+                          </div>
+                          <div className="text-[11px] text-gray-500 mt-0.5">
+                            📍 {s.map ?? s.location ?? "?"}
+                          </div>
+                        </div>
+                      ))}
                     </div>
-                  ))}
+                  ) : (
+                    <div className="text-xs text-gray-600 italic">
+                      No source data
+                    </div>
+                  )}
                 </div>
-              ) : (
-                <div className="text-xs text-gray-600 italic">
-                  No source data
-                </div>
-              )}
-            </div>
-          </div>
-        )}
+              </div>
+            </m.div>
+          )}
+        </AnimatePresence>
       </div>
     </>
   );

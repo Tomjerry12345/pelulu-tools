@@ -3344,5 +3344,25 @@
       }
     ],
     "date_adding": "08/08/2026 11:39"
+  },
+  {
+    "imageUrl": "",
+    "name": "Starship Potum",
+    "event": "Download Celebration Event",
+    "type": "Enhancer Crysta",
+    "stats": [
+      { "stat": "MATK %", "amount": 12 },
+      { "stat": "Critical Rate %", "amount": 40 },
+      { "stat": "Absolute Dodge %", "amount": 6 },
+      { "stat": "With One-Handed Swords:" },
+      { "stat": "INT %", "amount": 10 }
+    ],
+    "sources": [
+      {
+        "monster": "16 million Dls Battle (Lv 260)",
+        "map": "Goverment Office - Sofya City"
+      }
+    ],
+    "date_adding": "13/11/2026 18:00"
   }
 ]

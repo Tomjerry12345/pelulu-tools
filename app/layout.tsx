@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Nunito, Rajdhani } from "next/font/google";
 import "./globals.css";
+import MotionProvider from "@/components/motion/MotionProvider";
 
 const nunito = Nunito({
   subsets: ["latin"],
@@ -56,9 +57,14 @@ export default function RootLayout({
     <html
       lang="id"
       className="w-full"
+      suppressHydrationWarning
       style={{ margin: 0, padding: 0, width: "100%", overflowX: "hidden" }}
     >
       <head>
+        {/* Terapkan tema tersimpan / preferensi perangkat sebelum halaman tampil (anti-kedip) */}
+        <Script id="theme-init" strategy="beforeInteractive">
+          {`(function(){try{var t=localStorage.getItem('pelulu-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}})();`}
+        </Script>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-BKWPS7MV39"
           strategy="afterInteractive"
@@ -82,7 +88,7 @@ export default function RootLayout({
           overflowX: "hidden",
         }}
       >
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );

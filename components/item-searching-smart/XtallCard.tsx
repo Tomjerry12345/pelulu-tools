@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
+import { AnimatePresence } from "motion/react";
+import * as m from "motion/react-m";
 import type { XtallItem } from "@/lib/item-filtering/types";
 import {
   typeClass,
@@ -27,35 +29,35 @@ const TYPE_THEMES: Record<
   normal: {
     icon: "bg-sky-900/30 border-sky-700/40 text-sky-300",
     badge: "bg-sky-900/40 text-sky-300 border-sky-700/40",
-    border: "border-white/10 hover:border-sky-600/40",
+    border: "border-fg/10 hover:border-sky-600/40",
     borderActive: "border-sky-600/50",
     shadow: "hover:shadow-sky-900/10 shadow-sky-900/10",
   },
   weapon: {
     icon: "bg-red-900/30 border-red-700/40 text-red-300",
     badge: "bg-red-900/40 text-red-300 border-red-700/40",
-    border: "border-white/10 hover:border-red-600/40",
+    border: "border-fg/10 hover:border-red-600/40",
     borderActive: "border-red-600/50",
     shadow: "hover:shadow-red-900/10 shadow-red-900/10",
   },
   armor: {
     icon: "bg-emerald-900/30 border-emerald-700/40 text-emerald-300",
     badge: "bg-emerald-900/40 text-emerald-300 border-emerald-700/40",
-    border: "border-white/10 hover:border-emerald-600/40",
+    border: "border-fg/10 hover:border-emerald-600/40",
     borderActive: "border-emerald-600/50",
     shadow: "hover:shadow-emerald-900/10 shadow-emerald-900/10",
   },
   additional: {
     icon: "bg-orange-900/30 border-orange-700/40 text-orange-300",
     badge: "bg-orange-900/40 text-orange-300 border-orange-700/40",
-    border: "border-white/10 hover:border-orange-600/40",
+    border: "border-fg/10 hover:border-orange-600/40",
     borderActive: "border-orange-600/50",
     shadow: "hover:shadow-orange-900/10 shadow-orange-900/10",
   },
   special: {
     icon: "bg-fuchsia-900/30 border-fuchsia-700/40 text-fuchsia-300",
     badge: "bg-fuchsia-900/40 text-fuchsia-300 border-fuchsia-700/40",
-    border: "border-white/10 hover:border-fuchsia-600/40",
+    border: "border-fg/10 hover:border-fuchsia-600/40",
     borderActive: "border-fuchsia-600/50",
     shadow: "hover:shadow-fuchsia-900/10 shadow-fuchsia-900/10",
   },
@@ -75,7 +77,7 @@ export default function XtallCard({ item }: Props) {
 
   return (
     <div
-      className={`rounded-xl border bg-[#13112a] cursor-pointer transition-all duration-200 hover:shadow-lg select-none ${
+      className={`card-in rounded-xl border bg-card cursor-pointer transition-all duration-200 hover:shadow-lg select-none ${
         theme.border
       } ${theme.shadow} ${expanded ? `${theme.borderActive} shadow-lg` : ""}`}
       onClick={() => setExpanded((v) => !v)}
@@ -164,46 +166,30 @@ export default function XtallCard({ item }: Props) {
       </div>
 
       {/* Detail — visible when expanded */}
-      {expanded && (
-        <div className="border-t border-white/10 px-3 pb-3 pt-3 flex flex-col gap-4">
-          {/* Stats table */}
-          <div>
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
-              Stats
-            </div>
-            <table className="w-full text-xs">
-              <tbody>
-                {sorted.map((s, i) => (
-                  <tr key={i} className="border-b border-white/5 last:border-0">
-                    <td className="py-1 text-gray-300">{s.stat}</td>
-                    <td
-                      className={`py-1 text-right font-semibold ${
-                        (s.amount ?? 0) >= 0
-                          ? "text-emerald-400"
-                          : "text-red-400"
-                      }`}
-                    >
-                      {(s.amount ?? 0) > 0 ? "+" : ""}
-                      {s.amount}
-                    </td>
-                  </tr>
-                ))}
-                {groups.map((g, gi) => (
-                  <React.Fragment key={`g-${gi}`}>
-                    <tr>
-                      <td
-                        colSpan={2}
-                        className="py-1.5 text-[10px] font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-900/20 px-2 rounded"
-                      >
-                        {g.label}
-                      </td>
-                    </tr>
-                    {g.members.map((s, si) => (
+      <AnimatePresence initial={false}>
+        {expanded && (
+          <m.div
+            key="detail"
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.22, ease: "easeOut" }}
+            style={{ overflow: "hidden" }}
+          >
+            <div className="border-t border-fg/10 px-3 pb-3 pt-3 flex flex-col gap-4">
+              {/* Stats table */}
+              <div>
+                <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
+                  Stats
+                </div>
+                <table className="w-full text-xs">
+                  <tbody>
+                    {sorted.map((s, i) => (
                       <tr
-                        key={`gm-${gi}-${si}`}
-                        className="border-b border-white/5 last:border-0"
+                        key={i}
+                        className="border-b border-fg/5 last:border-0"
                       >
-                        <td className="py-1 pl-2 text-gray-300">{s.stat}</td>
+                        <td className="py-1 text-gray-300">{s.stat}</td>
                         <td
                           className={`py-1 text-right font-semibold ${
                             (s.amount ?? 0) >= 0
@@ -216,91 +202,125 @@ export default function XtallCard({ item }: Props) {
                         </td>
                       </tr>
                     ))}
-                  </React.Fragment>
-                ))}
-              </tbody>
-            </table>
-            {item.specialNote && (
-              <div className="mt-2 text-[11px] text-yellow-400 bg-yellow-900/20 border border-yellow-700/30 rounded-lg px-3 py-2">
-                ⚠ {item.specialNote}
-              </div>
-            )}
-          </div>
-
-          {/* Sources */}
-          <div>
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
-              Drop Source{(item.sources?.length ?? 0) > 1 ? "s" : ""}
-            </div>
-            {item.sources && item.sources.length > 0 ? (
-              <div className="flex flex-col gap-2">
-                {item.sources.map((s, i) => (
-                  <div
-                    key={i}
-                    className="rounded-lg bg-white/5 border border-white/10 px-3 py-2"
-                  >
-                    <div className="text-xs font-medium text-gray-200">
-                      {s.monster}
-                    </div>
-                    <div className="text-[11px] text-gray-500 mt-0.5">
-                      📍 {s.map}
-                    </div>
+                    {groups.map((g, gi) => (
+                      <React.Fragment key={`g-${gi}`}>
+                        <tr>
+                          <td
+                            colSpan={2}
+                            className="py-1.5 text-[10px] font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-900/20 px-2 rounded"
+                          >
+                            {g.label}
+                          </td>
+                        </tr>
+                        {g.members.map((s, si) => (
+                          <tr
+                            key={`gm-${gi}-${si}`}
+                            className="border-b border-fg/5 last:border-0"
+                          >
+                            <td className="py-1 pl-2 text-gray-300">
+                              {s.stat}
+                            </td>
+                            <td
+                              className={`py-1 text-right font-semibold ${
+                                (s.amount ?? 0) >= 0
+                                  ? "text-emerald-400"
+                                  : "text-red-400"
+                              }`}
+                            >
+                              {(s.amount ?? 0) > 0 ? "+" : ""}
+                              {s.amount}
+                            </td>
+                          </tr>
+                        ))}
+                      </React.Fragment>
+                    ))}
+                  </tbody>
+                </table>
+                {item.specialNote && (
+                  <div className="mt-2 text-[11px] text-yellow-400 bg-yellow-900/20 border border-yellow-700/30 rounded-lg px-3 py-2">
+                    ⚠ {item.specialNote}
                   </div>
-                ))}
+                )}
               </div>
-            ) : (
-              <div className="text-xs text-gray-600 italic">No source data</div>
-            )}
-          </div>
 
-          {/* Used For */}
-          {item.usedFor &&
-            ((item.usedFor.upgradeFor?.length ?? 0) > 0 ||
-              (item.usedFor.upgradeInto?.length ?? 0) > 0 ||
-              (item.usedFor.crafting?.length ?? 0) > 0 ||
-              (item.usedFor.furniture?.length ?? 0) > 0) && (
+              {/* Sources */}
               <div>
                 <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
-                  Used For
+                  Drop Source{(item.sources?.length ?? 0) > 1 ? "s" : ""}
                 </div>
-                <div className="flex flex-wrap gap-1.5">
-                  {(item.usedFor.upgradeFor ?? []).map((x, i) => (
-                    <span
-                      key={i}
-                      className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-blue-900/40 text-blue-300 border border-blue-700/40"
-                    >
-                      ↓ {x}
-                    </span>
-                  ))}
-                  {(item.usedFor.upgradeInto ?? []).map((x, i) => (
-                    <span
-                      key={i}
-                      className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-violet-900/40 text-violet-300 border border-violet-700/40"
-                    >
-                      ↑ {x}
-                    </span>
-                  ))}
-                  {(item.usedFor.crafting ?? []).map((x, i) => (
-                    <span
-                      key={i}
-                      className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-amber-900/40 text-amber-300 border border-amber-700/40"
-                    >
-                      🔨 {x}
-                    </span>
-                  ))}
-                  {(item.usedFor.furniture ?? []).map((x, i) => (
-                    <span
-                      key={i}
-                      className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-teal-900/40 text-teal-300 border border-teal-700/40"
-                    >
-                      🪑 {x}
-                    </span>
-                  ))}
-                </div>
+                {item.sources && item.sources.length > 0 ? (
+                  <div className="flex flex-col gap-2">
+                    {item.sources.map((s, i) => (
+                      <div
+                        key={i}
+                        className="rounded-lg bg-fg/5 border border-fg/10 px-3 py-2"
+                      >
+                        <div className="text-xs font-medium text-gray-200">
+                          {s.monster}
+                        </div>
+                        <div className="text-[11px] text-gray-500 mt-0.5">
+                          📍 {s.map}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="text-xs text-gray-600 italic">
+                    No source data
+                  </div>
+                )}
               </div>
-            )}
-        </div>
-      )}
+
+              {/* Used For */}
+              {item.usedFor &&
+                ((item.usedFor.upgradeFor?.length ?? 0) > 0 ||
+                  (item.usedFor.upgradeInto?.length ?? 0) > 0 ||
+                  (item.usedFor.crafting?.length ?? 0) > 0 ||
+                  (item.usedFor.furniture?.length ?? 0) > 0) && (
+                  <div>
+                    <div className="text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-2">
+                      Used For
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {(item.usedFor.upgradeFor ?? []).map((x, i) => (
+                        <span
+                          key={i}
+                          className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-blue-900/40 text-blue-300 border border-blue-700/40"
+                        >
+                          ↓ {x}
+                        </span>
+                      ))}
+                      {(item.usedFor.upgradeInto ?? []).map((x, i) => (
+                        <span
+                          key={i}
+                          className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-violet-900/40 text-violet-300 border border-violet-700/40"
+                        >
+                          ↑ {x}
+                        </span>
+                      ))}
+                      {(item.usedFor.crafting ?? []).map((x, i) => (
+                        <span
+                          key={i}
+                          className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-amber-900/40 text-amber-300 border border-amber-700/40"
+                        >
+                          🔨 {x}
+                        </span>
+                      ))}
+                      {(item.usedFor.furniture ?? []).map((x, i) => (
+                        <span
+                          key={i}
+                          className="inline-flex text-[11px] font-medium px-2 py-0.5 rounded-full bg-teal-900/40 text-teal-300 border border-teal-700/40"
+                        >
+                          🪑 {x}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+            </div>
+          </m.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

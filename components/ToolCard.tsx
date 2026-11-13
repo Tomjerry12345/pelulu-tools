@@ -2,6 +2,8 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { AnimatePresence } from "motion/react";
+import * as m from "motion/react-m";
 
 interface Tool {
   href: string;
@@ -14,7 +16,13 @@ interface Tool {
   lastUpdated?: string;
 }
 
-export default function ToolCard({ tool }: { tool: Tool }) {
+export default function ToolCard({
+  tool,
+  index = 0,
+}: {
+  tool: Tool;
+  index?: number;
+}) {
   const router = useRouter();
   const [loading, setLoading] = useState(false);
 
@@ -24,46 +32,62 @@ export default function ToolCard({ tool }: { tool: Tool }) {
   };
 
   return (
-    <div
+    <m.div
       onClick={handleClick}
-      className="group relative flex flex-col bg-[#0d1f2d] border border-[#1a3a52] rounded-xl p-5 overflow-hidden
-                 transition-all duration-200 hover:border-[#1a6fa8] hover:-translate-y-1 cursor-pointer select-none"
+      initial={{ opacity: 0, y: 16 }}
+      animate={{ opacity: 1, y: 0 }}
+      whileHover={{ y: -4 }}
+      whileTap={{ scale: 0.98 }}
+      transition={{
+        duration: 0.4,
+        delay: 0.1 + index * 0.08,
+        ease: [0.22, 1, 0.36, 1],
+      }}
+      className="group relative flex flex-col bg-panel border border-line rounded-xl p-5 overflow-hidden
+                 transition-colors duration-200 hover:border-[#1a6fa8] cursor-pointer select-none"
     >
       {/* top accent bar */}
       <span
-        className="absolute top-0 left-0 right-0 h-0.75 bg-linear-to-r from-[#1a6fa8] to-[#5ba8d4]
+        className="absolute top-0 left-0 right-0 h-0.75 bg-linear-to-r from-[#1a6fa8] to-accent-2
                    opacity-0 group-hover:opacity-100 transition-opacity duration-200"
       />
 
       {/* Loading overlay */}
-      {loading && (
-        <div className="absolute inset-0 bg-[#07111e]/80 backdrop-blur-sm flex items-center justify-center z-10 rounded-xl">
-          <div className="flex flex-col items-center gap-2">
-            <div className="w-6 h-6 border-2 border-[#5ba8d4] border-t-transparent rounded-full animate-spin" />
-            <span className="text-[11px] text-[#5ba8d4] font-semibold tracking-wide">
-              Loading...
-            </span>
-          </div>
-        </div>
-      )}
+      <AnimatePresence>
+        {loading && (
+          <m.div
+            key="loading"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.15 }}
+            className="absolute inset-0 bg-page/80 backdrop-blur-sm flex items-center justify-center z-10 rounded-xl"
+          >
+            <div className="flex flex-col items-center gap-2">
+              <div className="w-6 h-6 border-2 border-accent-2 border-t-transparent rounded-full animate-spin" />
+              <span className="text-[11px] text-accent-2 font-semibold tracking-wide">
+                Loading...
+              </span>
+            </div>
+          </m.div>
+        )}
+      </AnimatePresence>
 
       {/* Icon */}
       <div
-        className="w-11 h-11 rounded-[10px] bg-[#0a1929] border border-[#1a3a52]
+        className="w-11 h-11 rounded-[10px] bg-panel-2 border border-line
                    flex items-center justify-center mb-3.5 text-[22px]"
       >
         {tool.icon}
       </div>
 
       {/* Title */}
-      <div className="font-rajdhani font-bold text-[18px] text-[#c8dde8] mb-1.5 tracking-[0.5px]">
+      <div className="font-rajdhani font-bold text-[18px] text-ink mb-1.5 tracking-[0.5px]">
         {tool.title}
       </div>
 
       {/* Desc */}
-      <div className="text-[13px] text-[#7a9ab0] leading-relaxed">
-        {tool.desc}
-      </div>
+      <div className="text-[13px] text-ink-2 leading-relaxed">{tool.desc}</div>
 
       {/* Updates list */}
       {tool.updates && tool.updates.length > 0 && (
@@ -71,7 +95,7 @@ export default function ToolCard({ tool }: { tool: Tool }) {
           {tool.updates.map((item, i) => (
             <li
               key={i}
-              className="flex items-start gap-1.5 text-[11px] text-[#5a8aa0]"
+              className="flex items-start gap-1.5 text-[11px] text-ink-mid"
             >
               <span className="mt-0.75 text-[#1a6fa8] shrink-0">▸</span>
               <span>{item}</span>
@@ -86,21 +110,21 @@ export default function ToolCard({ tool }: { tool: Tool }) {
       {/* Bottom row: badge + last updated */}
       <div className="flex items-center justify-between mt-3.5 gap-2">
         {tool.badge === "ready" ? (
-          <span className="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#0a2e1a] text-[#4caf82] border border-[#1a5c38] tracking-[0.5px]">
+          <span className="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-ok-bg text-ok border border-ok-line tracking-[0.5px]">
             {tool.badgeText}
           </span>
         ) : (
-          <span className="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#1a2214] text-[#8ab454] border border-[#3a5218] tracking-[0.5px]">
+          <span className="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-warn-bg text-warn border border-warn-line tracking-[0.5px]">
             {tool.badgeText}
           </span>
         )}
 
         {tool.lastUpdated && (
-          <span className="text-[10px] text-[#3a5a72] shrink-0">
+          <span className="text-[10px] text-ink-3 shrink-0">
             Updated {tool.lastUpdated}
           </span>
         )}
       </div>
-    </div>
+    </m.div>
   );
 }

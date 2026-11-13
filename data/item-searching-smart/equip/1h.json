@@ -14853,5 +14853,28 @@
       }
     ],
     "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/dipmkbg4p/image/upload/v1794568536/Hero_Sword_Pom.jpg",
+    "name": "Hero Sword II (Pom)",
+    "type": "One-Handed Sword",
+    "event": "Download Celebration Event",
+    "stats": [
+      { "stat": "Base ATK", "amount": 730 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "STR %", "amount": 6 },
+      { "stat": "ATK UP (STR100%)", "amount": 1 },
+      { "stat": "MaxHP", "amount": 4000 },
+      { "stat": "ATK DOWN (VIT100%)", "amount": 1 },
+      { "stat": "Attack Speed", "amount": -9999 },
+      { "stat": "Equipment for Evasion (Dual Swords)", "amount": 1 }
+    ],
+    "sources": [
+      {
+        "monster": "16 million Dls Battle (Lv 260)",
+        "map": "Goverment Office - Sofya City"
+      }
+    ],
+    "date_adding": "13/11/2026 06:00"
   }
 ]

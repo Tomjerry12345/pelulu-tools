@@ -27,9 +27,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Don Profundo"
-      ]
+      "upgradeFor": ["Don Profundo"]
     }
   },
   {
@@ -54,12 +52,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega VIII"
-      ],
-      "upgradeInto": [
-        "Zega X"
-      ]
+      "upgradeFor": ["Zega VIII"],
+      "upgradeInto": ["Zega X"]
     }
   },
   {
@@ -84,12 +78,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega VII"
-      ],
-      "upgradeInto": [
-        "Zega IX"
-      ]
+      "upgradeFor": ["Zega VII"],
+      "upgradeInto": ["Zega IX"]
     }
   },
   {
@@ -110,9 +100,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Wicked Dragon Fazzino"
-      ]
+      "upgradeFor": ["Wicked Dragon Fazzino"]
     }
   },
   {
@@ -157,9 +145,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Megiston The Champion VII"
-      ]
+      "upgradeFor": ["Megiston The Champion VII"]
     }
   },
   {
@@ -185,9 +171,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Devil Dango"
-      ]
+      "upgradeFor": ["Devil Dango"]
     }
   },
   {
@@ -216,9 +200,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Cat Claw Guardkissa"
-      ]
+      "upgradeFor": ["Cat Claw Guardkissa"]
     }
   },
   {
@@ -243,9 +225,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega IX"
-      ]
+      "upgradeFor": ["Zega IX"]
     }
   },
   {
@@ -329,9 +309,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Xmas Princess in Black"
-      ]
+      "upgradeFor": ["Xmas Princess in Black"]
     }
   },
   {
@@ -359,9 +337,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Pomie Chan II"
-      ]
+      "upgradeFor": ["Pomie Chan II"]
     }
   },
   {
@@ -382,9 +358,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Miracle Potum"
-      ]
+      "upgradeFor": ["Miracle Potum"]
     }
   },
   {
@@ -405,9 +379,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Vlam the Flame Dragon"
-      ]
+      "upgradeFor": ["Vlam the Flame Dragon"]
     }
   },
   {
@@ -428,9 +400,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Vlam the Flame Dragon"
-      ]
+      "upgradeFor": ["Vlam the Flame Dragon"]
     }
   },
   {
@@ -452,9 +422,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Kuzto"
-      ]
+      "upgradeFor": ["Kuzto"]
     }
   },
   {
@@ -475,9 +443,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Trickster Dragon Mimyugon"
-      ]
+      "upgradeFor": ["Trickster Dragon Mimyugon"]
     }
   },
   {
@@ -514,9 +480,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Builder Golem"
-      ]
+      "upgradeFor": ["Builder Golem"]
     }
   },
   {
@@ -541,9 +505,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Clawed Iron Witch"
-      ]
+      "upgradeFor": ["Clawed Iron Witch"]
     }
   },
   {
@@ -571,9 +533,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Oculasignio"
-      ]
+      "upgradeFor": ["Oculasignio"]
     }
   },
   {
@@ -602,9 +562,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Devil Dango"
-      ]
+      "upgradeFor": ["Devil Dango"]
     }
   },
   {
@@ -649,16 +607,13 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Megiston the Champion VI"
-      ],
-      "upgradeInto": [
-        "Megiston the Champion VIII"
-      ]
+      "upgradeFor": ["Megiston the Champion VI"],
+      "upgradeInto": ["Megiston the Champion VIII"]
     }
   },
   {
     "name": "Hero Potum IV",
+    "event": "Download Celebration Event",
     "type": "Enhancer Crysta (Red)",
     "stats": [
       {
@@ -676,6 +631,16 @@
       {
         "stat": "Fractional Barrier %",
         "amount": 16
+      }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Hero Potum III"],
+      "upgradeInto": ["Hero Potum V"]
+    },
+    "sources": [
+      {
+        "monster": "16 million Dls Battle (Lv 240)",
+        "map": "Goverment Office - Sofya City"
       }
     ]
   },
@@ -701,9 +666,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Velum"
-      ]
+      "upgradeFor": ["Velum"]
     }
   },
   {
@@ -728,9 +691,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Vatran the Crimson Dragon"
-      ]
+      "upgradeInto": ["Vatran the Crimson Dragon"]
     }
   },
   {
@@ -757,9 +718,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Arbogazella"
-      ]
+      "upgradeFor": ["Arbogazella"]
     }
   },
   {
@@ -802,12 +761,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Irestida"
-      ],
-      "upgradeInto": [
-        "Kipina"
-      ]
+      "upgradeFor": ["Irestida"],
+      "upgradeInto": ["Kipina"]
     }
   },
   {
@@ -850,12 +805,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Hexter"
-      ],
-      "upgradeInto": [
-        "Doy"
-      ]
+      "upgradeFor": ["Hexter"],
+      "upgradeInto": ["Doy"]
     }
   },
   {
@@ -912,9 +863,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Armasite"
-      ]
+      "upgradeFor": ["Armasite"]
     }
   },
   {
@@ -974,12 +923,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Megiston the Champion V"
-      ],
-      "upgradeInto": [
-        "Megiston The Champion VII"
-      ]
+      "upgradeFor": ["Megiston the Champion V"],
+      "upgradeInto": ["Megiston The Champion VII"]
     }
   },
   {
@@ -1022,9 +967,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Repthon"
-      ]
+      "upgradeFor": ["Repthon"]
     }
   },
   {
@@ -1063,12 +1006,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Pisteus"
-      ],
-      "upgradeInto": [
-        "Rondine"
-      ]
+      "upgradeFor": ["Pisteus"],
+      "upgradeInto": ["Rondine"]
     }
   },
   {
@@ -1104,12 +1043,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Blancanine the White Fang"
-      ],
-      "upgradeInto": [
-        "Neo Mage Filecia"
-      ]
+      "upgradeFor": ["Blancanine the White Fang"],
+      "upgradeInto": ["Neo Mage Filecia"]
     }
   },
   {
@@ -1141,12 +1076,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega VI"
-      ],
-      "upgradeInto": [
-        "Zega VIII"
-      ]
+      "upgradeFor": ["Zega VI"],
+      "upgradeInto": ["Zega VIII"]
     }
   },
   {
@@ -1192,9 +1123,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Phantom Melody Margrave"
-      ]
+      "upgradeInto": ["Phantom Melody Margrave"]
     }
   },
   {
@@ -1245,12 +1174,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Pomie Chan"
-      ],
-      "upgradeInto": [
-        "Pomie Chan III"
-      ]
+      "upgradeFor": ["Pomie Chan"],
+      "upgradeInto": ["Pomie Chan III"]
     }
   },
   {
@@ -1298,9 +1223,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Hero Potum II"
-      ]
+      "upgradeFor": ["Hero Potum II"],
+      "upgradeInto": ["Hero Potum IV"]
     }
   },
   {
@@ -1339,12 +1263,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Vulture"
-      ],
-      "upgradeInto": [
-        "Bakuzan"
-      ]
+      "upgradeFor": ["Vulture"],
+      "upgradeInto": ["Bakuzan"]
     }
   },
   {
@@ -1400,12 +1320,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Megiston the Champion IV"
-      ],
-      "upgradeInto": [
-        "Megiston the Champion VI"
-      ]
+      "upgradeFor": ["Megiston the Champion IV"],
+      "upgradeInto": ["Megiston the Champion VI"]
     }
   },
   {
@@ -1433,9 +1349,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Armasite"
-      ]
+      "upgradeFor": ["Armasite"]
     }
   },
   {
@@ -1471,12 +1385,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Neo Maton Sword"
-      ],
-      "upgradeInto": [
-        "Shawkal"
-      ]
+      "upgradeFor": ["Neo Maton Sword"],
+      "upgradeInto": ["Shawkal"]
     }
   },
   {
@@ -1515,12 +1425,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Finstern the Dark Dragon"
-      ],
-      "upgradeInto": [
-        "Menti"
-      ]
+      "upgradeFor": ["Finstern the Dark Dragon"],
+      "upgradeInto": ["Menti"]
     }
   },
   {
@@ -1563,12 +1469,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Mardula"
-      ],
-      "upgradeInto": [
-        "Deformis"
-      ]
+      "upgradeFor": ["Mardula"],
+      "upgradeInto": ["Deformis"]
     }
   },
   {
@@ -1611,12 +1513,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Ultimate Machina"
-      ],
-      "upgradeInto": [
-        "Supreme Evil Crystal Beast"
-      ]
+      "upgradeFor": ["Ultimate Machina"],
+      "upgradeInto": ["Supreme Evil Crystal Beast"]
     }
   },
   {
@@ -1648,15 +1546,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega V"
-      ],
-      "upgradeInto": [
-        "Zega VII"
-      ],
-      "crafting": [
-        "Beastlord Sword 1 pcs/craft"
-      ]
+      "upgradeFor": ["Zega V"],
+      "upgradeInto": ["Zega VII"],
+      "crafting": ["Beastlord Sword 1 pcs/craft"]
     }
   },
   {
@@ -1739,10 +1631,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Fubbit",
-        "Sakura Dango"
-      ]
+      "upgradeInto": ["Fubbit", "Sakura Dango"]
     }
   },
   {
@@ -1769,9 +1658,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Doridodi"
-      ]
+      "upgradeInto": ["Doridodi"]
     }
   },
   {
@@ -1823,12 +1710,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Megiston the Champion III"
-      ],
-      "upgradeInto": [
-        "Megiston the Champion V"
-      ]
+      "upgradeFor": ["Megiston the Champion III"],
+      "upgradeInto": ["Megiston the Champion V"]
     }
   },
   {
@@ -1859,9 +1742,7 @@
       }
     ],
     "usedFor": {
-      "crafting": [
-        "Ocean Dancer 1 pcs/craft"
-      ]
+      "crafting": ["Ocean Dancer 1 pcs/craft"]
     }
   },
   {
@@ -1904,12 +1785,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zahhak Machina"
-      ],
-      "upgradeInto": [
-        "Queen Rosemee"
-      ]
+      "upgradeFor": ["Zahhak Machina"],
+      "upgradeInto": ["Queen Rosemee"]
     }
   },
   {
@@ -1956,12 +1833,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Shampy"
-      ],
-      "upgradeInto": [
-        "Vatudo"
-      ]
+      "upgradeFor": ["Shampy"],
+      "upgradeInto": ["Vatudo"]
     }
   },
   {
@@ -2029,12 +1902,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Hero Potum"
-      ],
-      "upgradeInto": [
-        "Hero Potum III"
-      ]
+      "upgradeFor": ["Hero Potum"],
+      "upgradeInto": ["Hero Potum III"]
     }
   },
   {
@@ -2077,12 +1946,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Gwaimol"
-      ],
-      "upgradeInto": [
-        "Don Profundo"
-      ]
+      "upgradeFor": ["Gwaimol"],
+      "upgradeInto": ["Don Profundo"]
     }
   },
   {
@@ -2156,12 +2021,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Mozto Machina"
-      ],
-      "upgradeInto": [
-        "Wicked Dragon Fazzino"
-      ]
+      "upgradeFor": ["Mozto Machina"],
+      "upgradeInto": ["Wicked Dragon Fazzino"]
     }
   },
   {
@@ -2208,12 +2069,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega IV"
-      ],
-      "upgradeInto": [
-        "Zega VI"
-      ]
+      "upgradeFor": ["Zega IV"],
+      "upgradeInto": ["Zega VI"]
     }
   },
   {
@@ -2261,12 +2118,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Megiston the Champion II"
-      ],
-      "upgradeInto": [
-        "Megiston the Champion IV"
-      ]
+      "upgradeFor": ["Megiston the Champion II"],
+      "upgradeInto": ["Megiston the Champion IV"]
     }
   },
   {
@@ -2310,12 +2163,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Megiston The Champion"
-      ],
-      "upgradeInto": [
-        "Megiston the Champion III"
-      ]
+      "upgradeFor": ["Megiston The Champion"],
+      "upgradeInto": ["Megiston the Champion III"]
     }
   },
   {
@@ -2354,12 +2203,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Tyrant Machina"
-      ],
-      "upgradeInto": [
-        "Trickster Dragon Mimyugon"
-      ]
+      "upgradeFor": ["Tyrant Machina"],
+      "upgradeInto": ["Trickster Dragon Mimyugon"]
     }
   },
   {
@@ -2402,12 +2247,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zolban"
-      ],
-      "upgradeInto": [
-        "Brass Dragon Reguita"
-      ]
+      "upgradeFor": ["Zolban"],
+      "upgradeInto": ["Brass Dragon Reguita"]
     }
   },
   {
@@ -2434,9 +2275,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Evil Magic Sword"
-      ]
+      "upgradeFor": ["Evil Magic Sword"]
     }
   },
   {
@@ -2516,9 +2355,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Springtime Sakura"
-      ]
+      "upgradeInto": ["Springtime Sakura"]
     }
   },
   {
@@ -2550,12 +2387,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega III"
-      ],
-      "upgradeInto": [
-        "Zega V"
-      ]
+      "upgradeFor": ["Zega III"],
+      "upgradeInto": ["Zega V"]
     }
   },
   {
@@ -2587,9 +2420,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Cat Claw Guardkissa"
-      ]
+      "upgradeInto": ["Cat Claw Guardkissa"]
     }
   },
   {
@@ -2616,9 +2447,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Florizard"
-      ]
+      "upgradeInto": ["Florizard"]
     }
   },
   {
@@ -2681,9 +2510,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Usasama the Necromancer"
-      ]
+      "upgradeFor": ["Usasama the Necromancer"]
     }
   },
   {
@@ -2719,9 +2546,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Ganglef"
-      ]
+      "upgradeFor": ["Ganglef"]
     }
   },
   {
@@ -2793,12 +2618,8 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Pedrio"
-      ],
-      "crafting": [
-        "Emotion Ticket D 1 pcs/craft"
-      ]
+      "upgradeInto": ["Pedrio"],
+      "crafting": ["Emotion Ticket D 1 pcs/craft"]
     }
   },
   {
@@ -2841,12 +2662,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Imitacia"
-      ],
-      "upgradeInto": [
-        "Oculasignio"
-      ]
+      "upgradeFor": ["Imitacia"],
+      "upgradeInto": ["Oculasignio"]
     }
   },
   {
@@ -2873,9 +2690,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Lapin The Necromancer"
-      ]
+      "upgradeFor": ["Lapin The Necromancer"]
     }
   },
   {
@@ -2918,12 +2733,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Imitator"
-      ],
-      "upgradeInto": [
-        "Velum"
-      ]
+      "upgradeFor": ["Imitator"],
+      "upgradeInto": ["Velum"]
     }
   },
   {
@@ -2955,12 +2766,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega II"
-      ],
-      "upgradeInto": [
-        "Zega IV"
-      ]
+      "upgradeFor": ["Zega II"],
+      "upgradeInto": ["Zega IV"]
     }
   },
   {
@@ -3063,9 +2870,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Pomie Chan II"
-      ]
+      "upgradeInto": ["Pomie Chan II"]
     }
   },
   {
@@ -3100,9 +2905,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Usasama the Necromancer II"
-      ]
+      "upgradeInto": ["Usasama the Necromancer II"]
     }
   },
   {
@@ -3145,12 +2948,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Evil Crystal Beast"
-      ],
-      "upgradeInto": [
-        "Irestida"
-      ]
+      "upgradeFor": ["Evil Crystal Beast"],
+      "upgradeInto": ["Irestida"]
     }
   },
   {
@@ -3226,9 +3025,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Hero Potum II"
-      ]
+      "upgradeInto": ["Hero Potum II"]
     }
   },
   {
@@ -3284,9 +3081,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Megiston the Champion II"
-      ]
+      "upgradeInto": ["Megiston the Champion II"]
     }
   },
   {
@@ -3366,12 +3161,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Pillar Golem"
-      ],
-      "upgradeInto": [
-        "Vlam the Flame Dragon"
-      ]
+      "upgradeFor": ["Pillar Golem"],
+      "upgradeInto": ["Vlam the Flame Dragon"]
     }
   },
   {
@@ -3414,12 +3205,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Black Knight of Delusion"
-      ],
-      "upgradeInto": [
-        "Hexter"
-      ]
+      "upgradeFor": ["Black Knight of Delusion"],
+      "upgradeInto": ["Hexter"]
     }
   },
   {
@@ -3462,9 +3249,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Clawed Iron Witch"
-      ]
+      "upgradeInto": ["Clawed Iron Witch"]
     }
   },
   {
@@ -3572,12 +3357,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Demon's Gate"
-      ],
-      "upgradeInto": [
-        "Pisteus"
-      ]
+      "upgradeFor": ["Demon's Gate"],
+      "upgradeInto": ["Pisteus"]
     }
   },
   {
@@ -3616,12 +3397,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Ganglef"
-      ],
-      "upgradeInto": [
-        "Vulture"
-      ]
+      "upgradeFor": ["Ganglef"],
+      "upgradeInto": ["Vulture"]
     }
   },
   {
@@ -3644,12 +3421,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Excavated Golem"
-      ],
-      "upgradeInto": [
-        "Meduso"
-      ]
+      "upgradeFor": ["Excavated Golem"],
+      "upgradeInto": ["Meduso"]
     }
   },
   {
@@ -3676,9 +3449,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Blood Smeared Crystal"
-      ]
+      "upgradeInto": ["Blood Smeared Crystal"]
     }
   },
   {
@@ -3714,12 +3485,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zega"
-      ],
-      "upgradeInto": [
-        "Zega III"
-      ]
+      "upgradeFor": ["Zega"],
+      "upgradeInto": ["Zega III"]
     }
   },
   {
@@ -3758,9 +3525,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Finstern the Dark Dragon"
-      ]
+      "upgradeInto": ["Finstern the Dark Dragon"]
     }
   },
   {
@@ -3799,9 +3564,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Mardula"
-      ]
+      "upgradeInto": ["Mardula"]
     }
   },
   {
@@ -3833,9 +3596,7 @@
       }
     ],
     "usedFor": {
-      "crafting": [
-        "Robust Charmstone 1 pcs/craft"
-      ]
+      "crafting": ["Robust Charmstone 1 pcs/craft"]
     }
   },
   {
@@ -3862,13 +3623,8 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Bubble Bogey",
-        "Usan the Ghost Master"
-      ],
-      "crafting": [
-        "[Book of Magic Warrior] 1 pcs/craft"
-      ]
+      "upgradeInto": ["Bubble Bogey", "Usan the Ghost Master"],
+      "crafting": ["[Book of Magic Warrior] 1 pcs/craft"]
     }
   },
   {
@@ -3919,9 +3675,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Repthon"
-      ]
+      "upgradeInto": ["Repthon"]
     }
   },
   {
@@ -3982,9 +3736,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Shampy"
-      ]
+      "upgradeInto": ["Shampy"]
     }
   },
   {
@@ -4027,9 +3779,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Gwaimol"
-      ]
+      "upgradeInto": ["Gwaimol"]
     }
   },
   {
@@ -4073,9 +3823,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Zega II"
-      ]
+      "upgradeInto": ["Zega II"]
     }
   },
   {
@@ -4102,9 +3850,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Weepy Colon"
-      ]
+      "upgradeInto": ["Weepy Colon"]
     }
   },
   {
@@ -4147,9 +3893,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Ultimate Machina"
-      ]
+      "upgradeInto": ["Ultimate Machina"]
     }
   },
   {
@@ -4192,9 +3936,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Ultra Potum"
-      ]
+      "upgradeInto": ["Ultra Potum"]
     }
   },
   {
@@ -4233,9 +3975,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Tyrant Machina"
-      ]
+      "upgradeInto": ["Tyrant Machina"]
     }
   },
   {
@@ -4270,9 +4010,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Builder Golem"
-      ]
+      "upgradeInto": ["Builder Golem"]
     }
   },
   {
@@ -4311,9 +4049,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Mozto Machina"
-      ]
+      "upgradeInto": ["Mozto Machina"]
     }
   },
   {
@@ -4388,9 +4124,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Vatudo"
-      ]
+      "upgradeFor": ["Vatudo"]
     },
     "date_adding": "18/07/2026 00:20"
   },
@@ -4417,9 +4151,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Lapin The Necromancer"
-      ]
+      "upgradeFor": ["Lapin The Necromancer"]
     },
     "sources": [
       {
@@ -4452,9 +4184,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Death Colon"
-      ]
+      "upgradeFor": ["Death Colon"]
     },
     "sources": [
       {
@@ -4495,9 +4225,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Pedrio"
-      ]
+      "upgradeFor": ["Pedrio"]
     },
     "sources": [
       {
@@ -4530,9 +4258,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Raging Dragon Bovinari"
-      ]
+      "upgradeFor": ["Raging Dragon Bovinari"]
     },
     "sources": [
       {
@@ -4541,5 +4267,27 @@
       }
     ],
     "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "Hero Potum V",
+    "event": "Download Celebration Event",
+    "type": "Enhancer Crysta",
+    "stats": [
+      { "stat": "MaxHP %", "amount": 14 },
+      { "stat": "Fractional Barrier %", "amount": 18 },
+      { "stat": "Accuracy %", "amount": 22 },
+      { "stat": "Aggro %", "amount": 26 }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Hero Potum IV"]
+    },
+    "sources": [
+      {
+        "monster": "16 million Dls Battle (Lv 260)",
+        "map": "Goverment Office - Sofya City"
+      }
+    ],
+    "date_adding": "13/11/2026 18:00"
   }
 ]

@@ -12092,5 +12092,27 @@
       }
     ],
     "date_adding": "25/09/2026 18:00"
+  },
+  {
+    "imageUrl": "",
+    "name": "Nebula",
+    "event": "Download Celebration Event",
+    "type": "Katana",
+    "stats": [
+      { "stat": "Base ATK", "amount": 292 },
+      { "stat": "Dark Element", "amount": 1 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "Physical Pierce %", "amount": 35 },
+      { "stat": "Cast Speed", "amount": 1200 },
+      { "stat": "Reduce Dmg (Meteor) %", "amount": 20 },
+      { "stat": "ATK UP (AGI250%)", "amount": 1 }
+    ],
+    "sources": [
+      {
+        "monster": "16 million Dls Battle (Lv 260)",
+        "map": "Goverment Office - Sofya City"
+      }
+    ],
+    "date_adding": "13/11/2026 10:00"
   }
 ]

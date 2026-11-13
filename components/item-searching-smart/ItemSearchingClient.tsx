@@ -24,6 +24,7 @@ import {
   buildXtallToken,
   buildEquipToken,
 } from "@/lib/item-filtering/utils";
+import ThemeToggle from "@/components/ThemeToggle";
 import XtallCard from "./XtallCard";
 import EquipCard from "./EquipCard";
 
@@ -70,7 +71,7 @@ const EQUIP_LABELS: Record<string, string> = {
 // ─── Chip variant styles ───────────────────────────────────────────────────
 const CHIP_VARIANTS: Record<string, { base: string; active: string }> = {
   all: {
-    base: "bg-white/5 text-gray-300 border border-white/10 hover:bg-white/10",
+    base: "bg-fg/5 text-gray-300 border border-fg/10 hover:bg-fg/10",
     active:
       "bg-indigo-600 text-white border-indigo-500 shadow-md shadow-indigo-900/40",
   },
@@ -85,7 +86,7 @@ const CHIP_VARIANTS: Record<string, { base: string; active: string }> = {
       "bg-amber-600 text-white border-amber-500 shadow-md shadow-amber-900/40",
   },
   "sub-all": {
-    base: "bg-white/5 text-gray-400 border border-white/10 hover:bg-white/10",
+    base: "bg-fg/5 text-gray-400 border border-fg/10 hover:bg-fg/10",
     active: "bg-slate-600 text-white border-slate-500",
   },
   "sub-normal": {
@@ -532,21 +533,24 @@ export default function ItemSearchingClient({
 
   // ─── Render ───────────────────────────────────────────────────────────────
   return (
-    <div className="min-h-screen bg-[#07111e] font-rajdhani">
+    <div className="min-h-screen bg-page font-rajdhani">
       {/* ── Fixed Header ── */}
       <div
         ref={headerRef}
-        className="fixed top-0 left-0 right-0 z-50 bg-[#07111e]/95 backdrop-blur-md border-b border-white/10 shadow-xl shadow-black/30"
+        className="fixed top-0 left-0 right-0 z-50 bg-page/95 backdrop-blur-md border-b border-fg/10 shadow-xl shadow-black/30"
       >
         <div className="max-w-7xl mx-auto px-4 py-3 flex flex-col gap-3">
           {/* Top row */}
           <div className="flex items-center justify-between gap-3">
-            <div className="flex items-center gap-2 font-semibold text-white text-lg tracking-tight">
+            <div className="flex items-center gap-2 font-semibold text-fg text-lg tracking-tight">
               <LogoSvg />
               Items Searching Smart
             </div>
-            <div className="text-xs font-medium text-indigo-300 bg-indigo-900/30 border border-indigo-700/40 rounded-full px-3 py-1">
-              {`${counts.all} Item${counts.all !== 1 ? "s" : ""} loaded`}
+            <div className="flex items-center gap-2">
+              <div className="text-xs font-medium text-indigo-300 bg-indigo-900/30 border border-indigo-700/40 rounded-full px-3 py-1">
+                {`${counts.all} Item${counts.all !== 1 ? "s" : ""} loaded`}
+              </div>
+              <ThemeToggle />
             </div>
           </div>
 
@@ -557,7 +561,7 @@ export default function ItemSearchingClient({
             </span>
             <input
               type="text"
-              className="w-full bg-white/5 border border-white/10 rounded-lg pl-9 pr-9 py-2 text-sm text-gray-200 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500/50 transition-all"
+              className="w-full bg-fg/5 border border-fg/10 rounded-lg pl-9 pr-9 py-2 text-sm text-gray-200 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500/50 transition-all"
               placeholder="Search by name, stat, monster, map, event or upgrade..."
               autoComplete="off"
               onChange={handleSearchChange}
@@ -581,52 +585,50 @@ export default function ItemSearchingClient({
               <div className="flex flex-wrap gap-x-6 gap-y-1.5">
                 <div>
                   <span className="text-gray-500">Single stat: </span>
-                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                  <code className="bg-fg/10 rounded px-1.5 py-0.5 text-indigo-200">
                     physical pierce
                   </code>
                 </div>
                 <div>
                   <span className="text-gray-500">Multiple stats: </span>
-                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                  <code className="bg-fg/10 rounded px-1.5 py-0.5 text-indigo-200">
                     physical pierce, critical rate
                   </code>
                 </div>
                 <div>
                   <span className="text-gray-500">By name: </span>
-                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                  <code className="bg-fg/10 rounded px-1.5 py-0.5 text-indigo-200">
                     name xtall
                   </code>
                 </div>
                 <div>
                   <span className="text-gray-500">By monster: </span>
-                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                  <code className="bg-fg/10 rounded px-1.5 py-0.5 text-indigo-200">
                     name monster
                   </code>
                 </div>
                 <div>
                   <span className="text-gray-500">By location: </span>
-                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                  <code className="bg-fg/10 rounded px-1.5 py-0.5 text-indigo-200">
                     name location
                   </code>
                 </div>
                 <div>
                   <span className="text-gray-500">By Event: </span>
-                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                  <code className="bg-fg/10 rounded px-1.5 py-0.5 text-indigo-200">
                     name event
                   </code>
                 </div>
                 <div>
                   <span className="text-gray-500">By upgrade: </span>
-                  <code className="bg-white/10 rounded px-1.5 py-0.5 text-indigo-200">
+                  <code className="bg-fg/10 rounded px-1.5 py-0.5 text-indigo-200">
                     type any crysta name to see its upgrade path
                   </code>
                 </div>
               </div>
               <div className="text-gray-500 text-[11px] mt-0.5">
                 Multiple terms separated by{" "}
-                <kbd className="bg-white/10 rounded px-1 text-gray-300">
-                  comma
-                </kbd>{" "}
+                <kbd className="bg-fg/10 rounded px-1 text-gray-300">comma</kbd>{" "}
                 will match items that have{" "}
                 <span className="text-indigo-300">ALL</span> the specified
                 stats.
@@ -813,7 +815,7 @@ export default function ItemSearchingClient({
               </div>
             ) : (
               <select
-                className="text-sm bg-[#07111e] border border-white/10 rounded-lg px-3 py-1.5 text-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 cursor-pointer"
+                className="text-sm bg-page border border-fg/10 rounded-lg px-3 py-1.5 text-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 cursor-pointer"
                 value={sort}
                 onChange={(e) => setSort(e.target.value as SortKey)}
               >
@@ -879,11 +881,11 @@ export default function ItemSearchingClient({
               {/* Section divider — Other Crystas */}
               {chains.length > 0 && nonChainXtall.length > 0 && (
                 <div className="col-span-full flex items-center gap-3 my-2">
-                  <div className="flex-1 h-px bg-white/10" />
+                  <div className="flex-1 h-px bg-fg/10" />
                   <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">
                     Other Crystas
                   </span>
-                  <div className="flex-1 h-px bg-white/10" />
+                  <div className="flex-1 h-px bg-fg/10" />
                 </div>
               )}
 
@@ -898,11 +900,11 @@ export default function ItemSearchingClient({
                     {isFirstEquip &&
                       (chains.length > 0 || nonChainXtall.length > 0) && (
                         <div className="col-span-full flex items-center gap-3 my-2">
-                          <div className="flex-1 h-px bg-white/10" />
+                          <div className="flex-1 h-px bg-fg/10" />
                           <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">
                             Equipment
                           </span>
-                          <div className="flex-1 h-px bg-white/10" />
+                          <div className="flex-1 h-px bg-fg/10" />
                         </div>
                       )}
                     {type === "xtall" ? (
@@ -922,14 +924,14 @@ export default function ItemSearchingClient({
       </div>
 
       {/* Footer */}
-      <div className="sticky bottom-0 bg-[#07111e]/95 backdrop-blur-md border-t border-white/10 text-center text-white/80 text-xs py-2">
+      <div className="sticky bottom-0 bg-page/95 backdrop-blur-md border-t border-fg/10 text-center text-fg/80 text-xs py-2">
         <p>
           {"Source from "}
           <a
             href="https://coryn.club"
             target="_blank"
             rel="noreferrer"
-            className="underline text-white"
+            className="underline text-fg"
           >
             Coryn Club
           </a>
@@ -938,7 +940,7 @@ export default function ItemSearchingClient({
             href="https://github.com/Tomjerry12345"
             target="_blank"
             rel="noreferrer"
-            className="underline text-white"
+            className="underline text-fg"
           >
             Ayanokoji Kyo
           </a>
@@ -976,7 +978,7 @@ function ChipButton({
     >
       {label}
       <span
-        className={`inline-flex items-center justify-center rounded-full px-1.5 py-0.5 text-[10px] font-semibold min-w-5 ${active ? "bg-white/20 text-white" : "bg-white/10 text-gray-400"}`}
+        className={`inline-flex items-center justify-center rounded-full px-1.5 py-0.5 text-[10px] font-semibold min-w-5 ${active ? "bg-white/20 text-white" : "bg-fg/10 text-gray-400"}`}
       >
         {count}
       </span>
@@ -1005,7 +1007,7 @@ function ChipButtonInline({
     >
       {label}
       <span
-        className={`inline-flex items-center justify-center rounded-full px-1.5 py-0.5 text-[10px] font-semibold min-w-5 ${active ? "bg-white/20 text-white" : "bg-white/10 text-gray-400"}`}
+        className={`inline-flex items-center justify-center rounded-full px-1.5 py-0.5 text-[10px] font-semibold min-w-5 ${active ? "bg-white/20 text-white" : "bg-fg/10 text-gray-400"}`}
       >
         {count}
       </span>
