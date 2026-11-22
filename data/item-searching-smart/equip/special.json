@@ -6215,5 +6215,23 @@
       }
     ],
     "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "",
+    "name": "Chalk Talisman",
+    "type": "Special Gear",
+    "stats": [
+      { "stat": "Base DEF", "amount": 0 },
+      { "stat": "MaxMP", "amount": 600 },
+      { "stat": "Critical Rate", "amount": 15 },
+      { "stat": "Evasion Recharge %", "amount": 10 }
+    ],
+    "sources": [
+      {
+        "monster": "Protonasus (Lv 292)",
+        "map": "Granizo Rocklands"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
   }
 ]

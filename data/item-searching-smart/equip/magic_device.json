@@ -13087,5 +13087,26 @@
       }
     ],
     "date_adding": "09/07/2026 18:43"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795320793/Glacigon_Wings_f6cuqt.jpg",
+    "name": "Glacigon Wings",
+    "type": "Magic Devices",
+    "stats": [
+      { "stat": "Base ATK", "amount": 355 },
+      { "stat": "Water Element", "amount": 1 },
+      { "stat": "Damage to Fire %", "amount": 10 },
+      { "stat": "Long Range Damage %", "amount": 12 },
+      { "stat": "MaxMP", "amount": 500 },
+      { "stat": "Magic Resistance %", "amount": 15 },
+      { "stat": "Fire Resistance %", "amount": 30 }
+    ],
+    "sources": [
+      {
+        "monster": "Glacigon the Azure Dragon",
+        "map": "Pakkasta Azurelands Depths"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
   }
 ]

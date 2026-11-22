@@ -12114,5 +12114,47 @@
       }
     ],
     "date_adding": "13/11/2026 10:00"
+  },
+  [
+    {
+      "imageUrl": "",
+      "name": "Jinrai",
+      "type": "Katana",
+      "stats": [
+        { "stat": "Base ATK", "amount": 220 },
+        { "stat": "Wind Element", "amount": 1 },
+        { "stat": "Unsheathe Attack %", "amount": 10 },
+        { "stat": "Accuracy %", "amount": 10 },
+        { "stat": "Reduce Dmg (Floor) %", "amount": 25 }
+      ],
+      "sources": [
+        {
+          "monster": "[NPC] Blacksmith : Zaldo",
+          "map": "Sofya City: Blacksmith"
+        }
+      ],
+      "date_adding": "22/11/2026 18:00"
+    }
+  ],
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795320015/Glacigon_Edge_kjldfb.jpg",
+    "name": "Glacigon Edge",
+    "type": "Katana",
+    "stats": [
+      { "stat": "Base ATK", "amount": 284 },
+      { "stat": "Water Element", "amount": 1 },
+      { "stat": "Damage to Fire %", "amount": 10 },
+      { "stat": "Short Range Damage %", "amount": 12 },
+      { "stat": "MaxMP", "amount": 500 },
+      { "stat": "Magic Resistance %", "amount": 15 },
+      { "stat": "Fire Resistance %", "amount": 30 }
+    ],
+    "sources": [
+      {
+        "monster": "Glacigon the Azure Dragon",
+        "map": "Pakkasta Azurelands Depths"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
   }
 ]

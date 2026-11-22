@@ -100,9 +100,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Baavgai"
-      ]
+      "upgradeFor": ["Baavgai"]
     }
   },
   {
@@ -138,9 +136,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Zapo"
-      ]
+      "upgradeFor": ["Zapo"]
     }
   },
   {
@@ -165,9 +161,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Eroded Pilz"
-      ]
+      "upgradeFor": ["Eroded Pilz"]
     }
   },
   {
@@ -222,9 +216,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Capo Profundo"
-      ]
+      "upgradeFor": ["Capo Profundo"]
     }
   },
   {
@@ -249,9 +241,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Black Velly"
-      ]
+      "upgradeFor": ["Black Velly"]
     }
   },
   {
@@ -298,9 +288,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Baavgai"
-      ]
+      "upgradeFor": ["Baavgai"]
     }
   },
   {
@@ -325,9 +313,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Canemofish"
-      ]
+      "upgradeFor": ["Canemofish"]
     }
   },
   {
@@ -374,9 +360,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Gordel"
-      ]
+      "upgradeFor": ["Gordel"]
     }
   },
   {
@@ -410,9 +394,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Super Death Mushroom"
-      ]
+      "upgradeFor": ["Super Death Mushroom"],
+      "upgradeInto": ["Boubouba"]
     }
   },
   {
@@ -459,9 +442,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Sibylares"
-      ]
+      "upgradeFor": ["Sibylares"]
     }
   },
   {
@@ -514,9 +495,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Gemma"
-      ]
+      "upgradeFor": ["Gemma"]
     }
   },
   {
@@ -601,12 +580,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Daddy Finpen"
-      ],
-      "upgradeInto": [
-        "Dark Spinebore"
-      ]
+      "upgradeFor": ["Daddy Finpen"],
+      "upgradeInto": ["Dark Spinebore"]
     }
   },
   {
@@ -695,9 +670,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Yule Cat"
-      ]
+      "upgradeFor": ["Yule Cat"]
     }
   },
   {
@@ -787,12 +760,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Arachnidemon"
-      ],
-      "upgradeInto": [
-        "Puiet"
-      ]
+      "upgradeFor": ["Arachnidemon"],
+      "upgradeInto": ["Puiet"]
     }
   },
   {
@@ -856,9 +825,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "DX Fighter"
-      ]
+      "upgradeFor": ["DX Fighter"]
     }
   },
   {
@@ -922,9 +889,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Dr. Leonardo"
-      ]
+      "upgradeFor": ["Dr. Leonardo"]
     }
   },
   {
@@ -959,9 +924,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Ferzen the Rock Dragon"
-      ]
+      "upgradeFor": ["Ferzen the Rock Dragon"]
     }
   },
   {
@@ -1001,13 +964,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Dreamy Scarlet Sakura"
-      ],
-      "upgradeInto": [
-        "Squirinja",
-        "Black Peach Ninja"
-      ]
+      "upgradeFor": ["Dreamy Scarlet Sakura"],
+      "upgradeInto": ["Squirinja", "Black Peach Ninja"]
     }
   },
   {
@@ -1042,9 +1000,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Kruztor"
-      ]
+      "upgradeFor": ["Kruztor"]
     }
   },
   {
@@ -1083,12 +1039,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Evil Shadow"
-      ],
-      "upgradeInto": [
-        "Glocke"
-      ]
+      "upgradeFor": ["Evil Shadow"],
+      "upgradeInto": ["Glocke"]
     }
   },
   {
@@ -1141,9 +1093,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Eroded Pilz"
-      ]
+      "upgradeFor": ["Eroded Pilz"]
     }
   },
   {
@@ -1191,9 +1141,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Bemoz"
-      ]
+      "upgradeInto": ["Bemoz"]
     }
   },
   {
@@ -1220,9 +1168,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Thug Golem"
-      ]
+      "upgradeFor": ["Thug Golem"]
     }
   },
   {
@@ -1261,12 +1207,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Mom Fluck"
-      ],
-      "upgradeInto": [
-        "Biskyva"
-      ]
+      "upgradeFor": ["Mom Fluck"],
+      "upgradeInto": ["Biskyva"]
     }
   },
   {
@@ -1300,9 +1242,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Forestia"
-      ]
+      "upgradeFor": ["Forestia"]
     }
   },
   {
@@ -1398,9 +1338,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "DX Fighter II"
-      ]
+      "upgradeInto": ["DX Fighter II"]
     }
   },
   {
@@ -1496,9 +1434,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Dr. Leonardo II"
-      ]
+      "upgradeInto": ["Dr. Leonardo II"]
     }
   },
   {
@@ -1538,9 +1474,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Usami"
-      ]
+      "upgradeFor": ["Usami"]
     }
   },
   {
@@ -1575,12 +1509,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Sapphire Roga"
-      ],
-      "upgradeInto": [
-        "Walican"
-      ]
+      "upgradeFor": ["Sapphire Roga"],
+      "upgradeInto": ["Walican"]
     }
   },
   {
@@ -1627,9 +1557,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Gopherga"
-      ]
+      "upgradeInto": ["Gopherga"]
     }
   },
   {
@@ -1668,12 +1596,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Pyxtica"
-      ],
-      "upgradeInto": [
-        "Meteora"
-      ]
+      "upgradeFor": ["Pyxtica"],
+      "upgradeInto": ["Meteora"]
     }
   },
   {
@@ -1761,12 +1685,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Mimesia"
-      ],
-      "upgradeInto": [
-        "Baavgai"
-      ]
+      "upgradeFor": ["Mimesia"],
+      "upgradeInto": ["Baavgai"]
     }
   },
   {
@@ -1801,9 +1721,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Kruztor II"
-      ]
+      "upgradeInto": ["Kruztor II"]
     }
   },
   {
@@ -1859,12 +1777,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Noeliel the Ice Statue"
-      ],
-      "upgradeInto": [
-        "Gegner"
-      ]
+      "upgradeFor": ["Noeliel the Ice Statue"],
+      "upgradeInto": ["Gegner"]
     }
   },
   {
@@ -1918,9 +1832,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Zapo"
-      ]
+      "upgradeInto": ["Zapo"]
     }
   },
   {
@@ -1945,9 +1857,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Junocs"
-      ]
+      "upgradeInto": ["Junocs"]
     },
     "sources": [
       {
@@ -2000,9 +1910,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Yuveria"
-      ]
+      "upgradeFor": ["Yuveria"]
     }
   },
   {
@@ -2029,9 +1937,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Demonic Quasar"
-      ]
+      "upgradeFor": ["Demonic Quasar"]
     }
   },
   {
@@ -2062,9 +1968,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Demonic Eye"
-      ]
+      "upgradeInto": ["Demonic Eye"]
     }
   },
   {
@@ -2091,9 +1995,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Skelerow"
-      ]
+      "upgradeInto": ["Skelerow"]
     }
   },
   {
@@ -2128,12 +2030,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Ornlarf"
-      ],
-      "upgradeInto": [
-        "Ferzen the Rock Dragon"
-      ]
+      "upgradeFor": ["Ornlarf"],
+      "upgradeInto": ["Ferzen the Rock Dragon"]
     }
   },
   {
@@ -2172,9 +2070,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Black Velly"
-      ]
+      "upgradeInto": ["Black Velly"]
     }
   },
   {
@@ -2213,12 +2109,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Cerberus"
-      ],
-      "upgradeInto": [
-        "Gemma"
-      ]
+      "upgradeFor": ["Cerberus"],
+      "upgradeInto": ["Gemma"]
     }
   },
   {
@@ -2261,9 +2153,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Filrocas"
-      ]
+      "upgradeInto": ["Filrocas"]
     }
   },
   {
@@ -2290,9 +2180,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Galegon"
-      ]
+      "upgradeInto": ["Galegon"]
     }
   },
   {
@@ -2364,12 +2252,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Cerabes"
-      ],
-      "upgradeInto": [
-        "Dreamy Scarlet Sakura"
-      ]
+      "upgradeFor": ["Cerabes"],
+      "upgradeInto": ["Dreamy Scarlet Sakura"]
     }
   },
   {
@@ -2453,12 +2337,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Noeliel"
-      ],
-      "upgradeInto": [
-        "Yule Cat"
-      ]
+      "upgradeFor": ["Noeliel"],
+      "upgradeInto": ["Yule Cat"]
     }
   },
   {
@@ -2538,12 +2418,8 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Noeliel the Ice Statue"
-      ],
-      "crafting": [
-        "Noeliel Talisman 1 pcs/craft"
-      ]
+      "upgradeInto": ["Noeliel the Ice Statue"],
+      "crafting": ["Noeliel Talisman 1 pcs/craft"]
     }
   },
   {
@@ -2578,12 +2454,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Ifrid"
-      ],
-      "upgradeInto": [
-        "Gordel"
-      ]
+      "upgradeFor": ["Ifrid"],
+      "upgradeInto": ["Gordel"]
     }
   },
   {
@@ -2700,12 +2572,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Usakichi"
-      ],
-      "upgradeInto": [
-        "Usamochi"
-      ]
+      "upgradeFor": ["Usakichi"],
+      "upgradeInto": ["Usamochi"]
     }
   },
   {
@@ -2793,9 +2661,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Usami"
-      ]
+      "upgradeInto": ["Usami"]
     }
   },
   {
@@ -2858,9 +2724,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Colon Commander"
-      ]
+      "upgradeFor": ["Colon Commander"]
     }
   },
   {
@@ -2895,12 +2759,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Iconos"
-      ],
-      "upgradeInto": [
-        "Sapphire Roga"
-      ]
+      "upgradeFor": ["Iconos"],
+      "upgradeInto": ["Sapphire Roga"]
     }
   },
   {
@@ -2927,15 +2787,9 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Jade Raptor"
-      ],
-      "upgradeInto": [
-        "Dandolion"
-      ],
-      "crafting": [
-        "[Book of Darkness] 1 pcs/craft"
-      ]
+      "upgradeFor": ["Jade Raptor"],
+      "upgradeInto": ["Dandolion"],
+      "crafting": ["[Book of Darkness] 1 pcs/craft"]
     }
   },
   {
@@ -2990,12 +2844,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Tortuga"
-      ],
-      "upgradeInto": [
-        "Capo Profundo"
-      ]
+      "upgradeFor": ["Tortuga"],
+      "upgradeInto": ["Capo Profundo"]
     }
   },
   {
@@ -3030,9 +2880,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Mom Fluck"
-      ]
+      "upgradeInto": ["Mom Fluck"]
     }
   },
   {
@@ -3067,12 +2915,8 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Boss Roga"
-      ],
-      "upgradeInto": [
-        "Ornlarf"
-      ]
+      "upgradeFor": ["Boss Roga"],
+      "upgradeInto": ["Ornlarf"]
     }
   },
   {
@@ -3104,12 +2948,8 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Mimesia"
-      ],
-      "crafting": [
-        "Prajna Charmstone 1 pcs/craft"
-      ]
+      "upgradeInto": ["Mimesia"],
+      "crafting": ["Prajna Charmstone 1 pcs/craft"]
     }
   },
   {
@@ -3148,9 +2988,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Pyxtica"
-      ]
+      "upgradeInto": ["Pyxtica"]
     }
   },
   {
@@ -3193,9 +3031,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Super Death Mushroom"
-      ]
+      "upgradeInto": ["Super Death Mushroom"]
     }
   },
   {
@@ -3222,9 +3058,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Daddy Finpen"
-      ]
+      "upgradeInto": ["Daddy Finpen"]
     }
   },
   {
@@ -3263,9 +3097,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Glaucius"
-      ]
+      "upgradeInto": ["Glaucius"]
     }
   },
   {
@@ -3288,9 +3120,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Goleps"
-      ]
+      "upgradeInto": ["Goleps"]
     }
   },
   {
@@ -3325,9 +3155,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Iconos"
-      ]
+      "upgradeInto": ["Iconos"]
     }
   },
   {
@@ -3406,9 +3234,7 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Arnold II"
-      ]
+      "upgradeInto": ["Arnold II"]
     },
     "date_adding": "28/05/2026 19:00"
   },
@@ -3464,12 +3290,8 @@
       }
     ],
     "usedFor": {
-      "upgradeInto": [
-        "Crashing Lightning"
-      ],
-      "upgradeFor": [
-        "Arnold"
-      ]
+      "upgradeInto": ["Crashing Lightning"],
+      "upgradeFor": ["Arnold"]
     },
     "date_adding": "28/05/2026 19:10"
   },
@@ -3525,9 +3347,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Arnold II"
-      ]
+      "upgradeFor": ["Arnold II"]
     },
     "date_adding": "28/05/2026 19:20"
   },
@@ -3559,9 +3379,7 @@
       }
     ],
     "usedFor": {
-      "upgradeFor": [
-        "Phantom Wisp"
-      ]
+      "upgradeFor": ["Phantom Wisp"]
     },
     "sources": [
       {
@@ -3570,5 +3388,27 @@
       }
     ],
     "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "",
+    "name": "Boubouba",
+    "type": "Advanced Crysta",
+    "stats": [
+      { "stat": "MaxMP", "amount": 600 },
+      { "stat": "Attack MP Recovery", "amount": 5 },
+      { "stat": "Cast Speed", "amount": 400 },
+      { "stat": "With Light Armor:" },
+      { "stat": "Stability %", "amount": 7 }
+    ],
+    "usedFor": {
+      "upgradeFor": ["Dandolion"]
+    },
+    "sources": [
+      {
+        "monster": "Boubouba (Lv 347)",
+        "map": "Pakkasta Azurelands Area 3"
+      }
+    ],
+    "date_adding": "22/11/2026 18:01"
   }
 ]

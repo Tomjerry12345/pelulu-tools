@@ -7455,6 +7455,7 @@
   {
     "imageUrl": "https://coryn.club/app/6-DL Memorial Badge.jpg?v=1741034516",
     "name": "DL Memorial Badge",
+    "event": "Download Celebration Event",
     "type": "Additional",
     "stats": [
       {
@@ -7476,6 +7477,12 @@
       {
         "stat": "Pet EXP %",
         "amount": 10
+      }
+    ],
+    "sources": [
+      {
+        "monster": "Gift from Event Download Celebration Event",
+        "map": ""
       }
     ]
   },
@@ -35377,5 +35384,97 @@
       }
     ],
     "date_adding": "12/11/2026 19:00"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795320304/Perfume_Pendant_hqxyiu.jpg",
+    "name": "Perfume Pendant",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 29 },
+      { "stat": "MATK %", "amount": 13 },
+      { "stat": "INT %", "amount": 6 },
+      { "stat": "Cast Speed %", "amount": 35 },
+      { "stat": "Physical Resistance %", "amount": -10 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795319969/Waist-Tied_Shirt_hrc3ay.jpg",
+    "name": "Waist-Tied Shirt",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 120 },
+      { "stat": "Attack Speed %", "amount": 40 },
+      { "stat": "Anticipate %", "amount": 20 },
+      { "stat": "Neutral Resistance %", "amount": 30 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795320923/Helmet_with_Goggles_occvku.jpg",
+    "name": "Helmet with Goggles",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 190 },
+      { "stat": "Long Range Damage %", "amount": 12 },
+      { "stat": "DEX %", "amount": 8 },
+      { "stat": "Accuracy %", "amount": 10 },
+      { "stat": "Evasion Recharge %", "amount": -20 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795315919/Fishbone_Headpiece_axznyv.jpg",
+    "name": "Fishbone Headpiece",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 29 },
+      { "stat": "Water Resistance %", "amount": 20 },
+      { "stat": "Fire Resistance %", "amount": 20 },
+      { "stat": "DEF %", "amount": -20 }
+    ],
+    "sources": [
+      {
+        "monster": "Turquoise Lionfish (Lv 291)",
+        "map": "Granizo Rocklands"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795315919/Jelly_on_the_Head_dmeued.jpg",
+    "name": "Jelly on the Head",
+    "type": "Additional",
+    "stats": [
+      { "stat": "Base DEF", "amount": 60 },
+      { "stat": "MaxMP", "amount": 500 },
+      { "stat": "Attack MP Recovery", "amount": 10 },
+      { "stat": "Physical Resistance %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Bouba (Lv 293)",
+        "map": "Granizo Rocklands"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
   }
 ]

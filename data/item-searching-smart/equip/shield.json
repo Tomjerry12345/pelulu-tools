@@ -8128,5 +8128,24 @@
       }
     ],
     "date_adding": "03/11/2026 11:03"
+  },
+  {
+    "imageUrl": "",
+    "name": "Laurel Shield",
+    "type": "Shield",
+    "stats": [
+      { "stat": "Base DEF", "amount": 125 },
+      { "stat": "Guard Recharge %", "amount": 23 },
+      { "stat": "Guard Power %", "amount": 40 },
+      { "stat": "Attack Speed %", "amount": 5 },
+      { "stat": "Aggro %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
   }
 ]

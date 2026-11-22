@@ -101,7 +101,7 @@
     ]
   },
   {
-    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795321601/Parea_Staff_menknd.jpg",
     "name": "Parea Staff",
     "type": "Staff",
     "stats": [
@@ -13644,5 +13644,53 @@
       }
     ],
     "date_adding": "25/09/2026 21:00"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795321601/Parea_Staff_menknd.jpg",
+    "name": "Parea Staff",
+    "type": "Staff",
+    "stats": [
+      { "stat": "Base ATK", "amount": 692 },
+      { "stat": "Dark Element", "amount": 1 },
+      { "stat": "Damage to Neutral %", "amount": 30 },
+      { "stat": "MATK %", "amount": 12 },
+      { "stat": "Cast Speed %", "amount": 10 },
+      { "stat": "Critical Rate", "amount": 10 },
+      { "stat": "Guard Break %", "amount": 30 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/v66Zm2vp/Feather-Staff.jpg",
+    "name": "Feather Staff",
+    "type": "Staff",
+    "stats": [
+      { "stat": "Base ATK", "amount": 550 },
+      { "stat": "Light Element", "amount": 1 },
+      { "stat": "MATK %", "amount": 10 },
+      { "stat": "Critical Rate %", "amount": 30 },
+      { "stat": "Evasion Recharge %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Bonkuma (Lv 299)",
+        "map": "Pakkasta Azurelands Area 1"
+      },
+      {
+        "monster": "Bonkuma (Lv 300)",
+        "map": "Pakkasta Azurelands Area 2"
+      },
+      {
+        "monster": "Bonkuma (Lv 301)",
+        "map": "Pakkasta Azurelands Area 3"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
   }
 ]

@@ -81,7 +81,7 @@
     ]
   },
   {
-    "imageUrl": "https://coryn.club/images/PH-Dark.png?v=1773691180",
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795321676/Parea_Knuckles_syctok.jpg",
     "name": "Parea Knuckles",
     "type": "Knuckles",
     "stats": [
@@ -13574,5 +13574,87 @@
       }
     ],
     "date_adding": "25/09/2026 21:00"
+  },
+  [
+    {
+      "imageUrl": "",
+      "name": "Parea Knuckles",
+      "type": "Knuckle",
+      "stats": [
+        { "stat": "Base ATK", "amount": 484 },
+        { "stat": "Dark Element", "amount": 1 },
+        { "stat": "Damage to Neutral %", "amount": 30 },
+        { "stat": "ATK %", "amount": 12 },
+        { "stat": "Attack Speed %", "amount": 10 },
+        { "stat": "Critical Rate", "amount": 10 },
+        { "stat": "Anticipate %", "amount": 30 }
+      ],
+      "sources": [
+        {
+          "monster": "[NPC] Blacksmith : Zaldo",
+          "map": "Sofya City: Blacksmith"
+        }
+      ],
+      "date_adding": "22/11/2026 18:00"
+    },
+    {
+      "imageUrl": "",
+      "name": "Don Knuckles",
+      "type": "Knuckle",
+      "stats": [
+        { "stat": "Base ATK", "amount": 385 },
+        { "stat": "Earth Element", "amount": 1 },
+        { "stat": "Short Range Damage %", "amount": 10 },
+        { "stat": "Accuracy %", "amount": 15 },
+        { "stat": "Physical Resistance %", "amount": 25 }
+      ],
+      "sources": [
+        {
+          "monster": "[NPC] Blacksmith : Zaldo",
+          "map": "Sofya City: Blacksmith"
+        }
+      ],
+      "date_adding": "22/11/2026 18:00"
+    }
+  ],
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795321676/Parea_Knuckles_syctok.jpg",
+    "name": "Parea Knuckles",
+    "type": "Knuckle",
+    "stats": [
+      { "stat": "Base ATK", "amount": 484 },
+      { "stat": "Dark Element", "amount": 1 },
+      { "stat": "Damage to Neutral %", "amount": 30 },
+      { "stat": "ATK %", "amount": 12 },
+      { "stat": "Attack Speed %", "amount": 10 },
+      { "stat": "Critical Rate", "amount": 10 },
+      { "stat": "Anticipate %", "amount": 30 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
+  },
+  {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795319991/Solid_Knuckles_ukpooa.jpg",
+    "name": "Solid Knuckles",
+    "type": "Knuckle",
+    "stats": [
+      { "stat": "Base ATK", "amount": 385 },
+      { "stat": "Earth Element", "amount": 1 },
+      { "stat": "Short Range Damage %", "amount": 10 },
+      { "stat": "Accuracy %", "amount": 15 },
+      { "stat": "Physical Resistance %", "amount": 25 }
+    ],
+    "sources": [
+      {
+        "monster": "[NPC] Blacksmith : Zaldo",
+        "map": "Sofya City: Blacksmith"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
   }
 ]

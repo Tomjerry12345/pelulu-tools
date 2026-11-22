@@ -12984,5 +12984,32 @@
       }
     ],
     "date_adding": "01/11/2026 07:50"
+  },
+  {
+    "imageUrl": "https://i.ibb.co.com/bjR82B5x/Onix-Bow.jpg",
+    "name": "Onyx Bow",
+    "type": "Bow",
+    "stats": [
+      { "stat": "Base ATK", "amount": 331 },
+      { "stat": "Dark Element", "amount": 1 },
+      { "stat": "ATK %", "amount": 10 },
+      { "stat": "Attack Speed", "amount": 500 },
+      { "stat": "Physical Resistance %", "amount": 20 }
+    ],
+    "sources": [
+      {
+        "monster": "Acernix (Lv 297)",
+        "map": "Pakkasta Azurelands Area 1"
+      },
+      {
+        "monster": "Acernix (Lv 298)",
+        "map": "Pakkasta Azurelands Area 2"
+      },
+      {
+        "monster": "Acernix (Lv 298)",
+        "map": "Pakkasta Azurelands Area 3"
+      }
+    ],
+    "date_adding": "22/11/2026 18:00"
   }
 ]
