@@ -8001,9 +8001,9 @@
     "date_adding": "09/07/2026 18:33"
   },
   {
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795660614/Lemon-Shield_zcaqpf.avif",
     "name": "Lemon Shield",
     "event": "Summer Event",
-    "imageUrl": "https://i.ibb.co.com/39XYcrXb/Lemon-Shield.jpg",
     "stats": [
       {
         "stat": "Base DEF",
@@ -8108,7 +8108,7 @@
     "date_adding": "25/09/2026 18:00"
   },
   {
-    "imageUrl": "https://i.ibb.co.com/LXqK0B4v/Big-Cat-Cookie.jpg",
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795661578/Big_Cat_Cookie_ndavlk.avif",
     "name": "Big Cat Cookie",
     "type": "Shield",
     "event": "Halloween Event",

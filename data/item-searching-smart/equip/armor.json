@@ -12491,7 +12491,7 @@
     ]
   },
   {
-    "imageUrl": "https://i.ibb.co.com/tp32kJHC/Vanguard-Armor.jpg",
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795661670/Vanguard-Armor_wt8vo7.avif",
     "name": "Vanguard Armor",
     "type": "Armor",
     "event": "Adventurer's Peak Event",
@@ -12578,7 +12578,7 @@
   {
     "name": "Ripple Beachwear",
     "event": "Summer Event",
-    "imageUrl": "https://i.ibb.co.com/RG60qhJj/Ripple-Beachwear.jpg",
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795661673/Ripple-Beachwear_hjtidb.avif",
     "stats": [
       {
         "stat": "Base DEF",
@@ -12764,7 +12764,7 @@
     "date_adding": "16/09/2026 10:35"
   },
   {
-    "imageUrl": "https://i.ibb.co.com/3JpYVrW/Halloween-Garb-V.jpg",
+    "imageUrl": "https://res.cloudinary.com/df4fpjc1l/image/upload/v1795661671/Halloween_Garb_V_jhj935.avif",
     "name": "Halloween Garb V",
     "type": "Body Armor",
     "event": "Halloween Event",
