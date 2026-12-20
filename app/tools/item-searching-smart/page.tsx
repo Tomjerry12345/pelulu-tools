@@ -6,8 +6,10 @@ import { unstable_cache } from "next/cache";
 
 export const metadata: Metadata = {
   title: "Item Searching Smart - Pelulu Tools",
-  description: "",
-  keywords: "",
+  description:
+    "Search and filter Toram Online equipment and crystas by stats, item type, and more.",
+  keywords:
+    "toram online, item search, equipment, xtall, crysta, toram tools, stat filter",
 };
 
 const DATA_DIR = path.join(process.cwd(), "data", "item-searching-smart");

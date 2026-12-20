@@ -11,18 +11,34 @@ type ItemRecord = {
   [key: string]: unknown;
 };
 
-function guardLocalhost(req: NextRequest) {
-  const host = req.headers.get("host") ?? "";
-  const hostname = host.split(":")[0];
-  const isLocal =
-    hostname === "localhost" || hostname === "127.0.0.1" || hostname === "::1";
-  if (!isLocal) {
-    return NextResponse.json(
-      { error: "Forbidden: hanya bisa diakses dari localhost" },
-      { status: 403 },
-    );
+function guardDevOnly() {
+  // Hanya aktif saat `npm run dev`. Di production endpoint ini dianggap tidak ada.
+  if (process.env.NODE_ENV !== "development") {
+    return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
   return null;
+}
+
+// Cari item: pakai index dari UI bila namanya masih cocok (nama kembar itu normal),
+// kalau tidak cocok berarti file berubah sejak daftar dimuat -> "stale".
+// Tanpa index, jatuh ke pencarian nama (item pertama yang cocok).
+function locateRecord(
+  records: ItemRecord[],
+  name: string,
+  index?: number,
+): number | "stale" {
+  const target = name.toLowerCase();
+  if (typeof index === "number" && index >= 0) {
+    return records[index]?.name?.toLowerCase() === target ? index : "stale";
+  }
+  return records.findIndex((d) => d.name?.toLowerCase() === target);
+}
+
+function staleResponse() {
+  return NextResponse.json(
+    { error: "Data sudah berubah, muat ulang daftar lalu coba lagi" },
+    { status: 409 },
+  );
 }
 
 function resolveFilePath(
@@ -49,7 +65,7 @@ async function writeJson(filePath: string, data: ItemRecord[]): Promise<void> {
 }
 
 export async function GET(req: NextRequest) {
-  const guard = guardLocalhost(req);
+  const guard = guardDevOnly();
   if (guard) return guard;
 
   const { searchParams } = new URL(req.url);
@@ -73,7 +89,7 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
-  const guard = guardLocalhost(req);
+  const guard = guardDevOnly();
   if (guard) return guard;
 
   let body: { category: "xtall" | "equip"; file: string; item: unknown };
@@ -132,14 +148,14 @@ export async function POST(req: NextRequest) {
 }
 
 export async function DELETE(req: NextRequest) {
-  const guard = guardLocalhost(req);
+  const guard = guardDevOnly();
   if (guard) return guard;
 
   let body: {
     category: "xtall" | "equip";
     file: string;
     name: string;
-    index: number;
+    index?: number;
   };
 
   try {
@@ -165,51 +181,37 @@ export async function DELETE(req: NextRequest) {
   }
 
   const data = await readJson(filePath);
-  if (index !== undefined && index >= 0 && index < data.length) {
-    data.splice(index, 1);
-  } else {
-    // fallback ke nama
-    const idx = data.findIndex(
-      (d) => d.name?.toLowerCase() === name.toLowerCase(),
+
+  const idx = locateRecord(data, name, index);
+  if (idx === "stale") return staleResponse();
+  if (idx === -1) {
+    return NextResponse.json(
+      { error: `Item "${name}" tidak ditemukan` },
+      { status: 404 },
     );
-    if (idx === -1)
-      return NextResponse.json(
-        { error: `Item "${name}" tidak ditemukan` },
-        { status: 404 },
-      );
-    data.splice(idx, 1);
   }
 
-  const before = data.length;
-  const filtered = data.filter(
-    (d) => d.name?.toLowerCase() !== name.toLowerCase(),
-  );
-
-  // if (filtered.length === before) {
-  //   return NextResponse.json(
-  //     { error: `Item "${name}" tidak ditemukan` },
-  //     { status: 404 },
-  //   );
-  // }
-
-  await writeJson(filePath, filtered);
+  // Hanya satu item yang dihapus: nama yang sama boleh muncul berkali-kali di satu file.
+  data.splice(idx, 1);
+  await writeJson(filePath, data);
   revalidatePath("/tools/item-searching-smart");
 
   return NextResponse.json({
     success: true,
     message: `Item "${name}" berhasil dihapus`,
-    removed: before - filtered.length,
+    removed: 1,
   });
 }
 
 export async function PUT(req: NextRequest) {
-  const guard = guardLocalhost(req);
+  const guard = guardDevOnly();
   if (guard) return guard;
 
   let body: {
     category: "xtall" | "equip";
     file: string;
     originalName: string;
+    index?: number;
     item: unknown;
   };
   try {
@@ -221,7 +223,7 @@ export async function PUT(req: NextRequest) {
     );
   }
 
-  const { category, file: fileKey, originalName, item } = body;
+  const { category, file: fileKey, originalName, item, index } = body;
   if (!category || !fileKey || !originalName || !item) {
     return NextResponse.json(
       { error: "category, file, originalName, dan item diperlukan" },
@@ -235,9 +237,8 @@ export async function PUT(req: NextRequest) {
   }
 
   const records = await readJson(filePath);
-  const idx = records.findIndex(
-    (d) => d.name?.toLowerCase() === originalName.toLowerCase(),
-  );
+  const idx = locateRecord(records, originalName, index);
+  if (idx === "stale") return staleResponse();
 
   if (idx === -1) {
     return NextResponse.json(

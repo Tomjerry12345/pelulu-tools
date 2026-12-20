@@ -1,6 +1,25 @@
 {
   "name": "pelulu-tools",
   "version": "0.1.0",
+  "description": "Free fan-made web tools for Toram Online: EXP calculator and smart item & crysta search.",
+  "author": {
+    "name": "Andri Alfiandi",
+    "url": "https://github.com/Tomjerry12345"
+  },
+  "license": "MIT",
+  "homepage": "https://pelulu-tools.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tomjerry12345/pelulu-tools.git"
+  },
+  "keywords": [
+    "toram-online",
+    "toram",
+    "game-tools",
+    "exp-calculator",
+    "item-search",
+    "nextjs"
+  ],
   "private": true,
   "scripts": {
     "dev": "next dev",

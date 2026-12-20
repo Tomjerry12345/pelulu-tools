@@ -4,8 +4,7 @@ import { useState } from "react";
 import { AnimatePresence } from "motion/react";
 import * as m from "motion/react-m";
 
-const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbyXjflh2kLXD9aF0cYvWrmSDMf4t0B65DsiKltIzs9PubPjrq7eOTIuwXLsBLgxuRcf/exec";
+const GOOGLE_SCRIPT_URL = process.env.NEXT_PUBLIC_CONTACT_URL ?? "";
 
 type FormType = "Bug Report" | "Feature Request" | "Suggestion" | "Other";
 
@@ -27,6 +26,12 @@ export default function ContactBubble() {
 
   const handleSubmit = async () => {
     if (!name.trim() || !message.trim()) return;
+
+    if (!GOOGLE_SCRIPT_URL) {
+      setStatus("error");
+      setTimeout(() => setStatus("idle"), 3000);
+      return;
+    }
 
     setStatus("loading");
     try {

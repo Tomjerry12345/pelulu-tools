@@ -1,16 +1,9 @@
-import { headers } from "next/headers";
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import AdminClient from "./AdminClient";
 
-export default async function AdminPage() {
-  const headersList = await headers();
-  const host = headersList.get("host") ?? "";
-  const hostname = host.split(":")[0];
-
-  const isLocal =
-    hostname === "localhost" || hostname === "127.0.0.1" || hostname === "::1";
-
-  if (!isLocal) redirect("/");
+// Panel admin hanya aktif saat `npm run dev` (lokal). Di production -> 404.
+export default function AdminPage() {
+  if (process.env.NODE_ENV !== "development") notFound();
 
   return <AdminClient />;
 }

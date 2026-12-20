@@ -10,21 +10,11 @@ const MQ_FILE = path.join(
   "mqData.json",
 );
 
-// ─── Localhost guard ──────────────────────────────────────────────────────
-function isLocalhost(req: NextRequest): boolean {
-  const host = req.headers.get("host") ?? "";
-  const hostname = host.split(":")[0];
-  return (
-    hostname === "localhost" || hostname === "127.0.0.1" || hostname === "::1"
-  );
-}
-
-function guardLocalhost(req: NextRequest) {
-  if (!isLocalhost(req)) {
-    return NextResponse.json(
-      { error: "Forbidden: hanya bisa diakses dari localhost" },
-      { status: 403 },
-    );
+// ─── Dev-only guard ───────────────────────────────────────────────────────
+// Hanya aktif saat `npm run dev`. Di production endpoint ini dianggap tidak ada.
+function guardDevOnly() {
+  if (process.env.NODE_ENV !== "development") {
+    return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
   return null;
 }
@@ -41,8 +31,8 @@ async function writeMq(data: MqEntry[]): Promise<void> {
 }
 
 // ─── GET: list semua MQ data ───────────────────────────────────────────────
-export async function GET(req: NextRequest) {
-  const guard = guardLocalhost(req);
+export async function GET() {
+  const guard = guardDevOnly();
   if (guard) return guard;
 
   const data = await readMq();
@@ -54,7 +44,7 @@ export async function GET(req: NextRequest) {
 // afterId: id entry yang akan jadi posisi insert (insert setelah entry ini)
 // Kalau afterId tidak diisi, append di akhir chapter terakhir
 export async function POST(req: NextRequest) {
-  const guard = guardLocalhost(req);
+  const guard = guardDevOnly();
   if (guard) return guard;
 
   let body: { entry: MqEntry; afterId?: string };
@@ -129,7 +119,7 @@ export async function POST(req: NextRequest) {
 // ─── PUT: update MQ entry berdasarkan id ─────────────────────────────────
 // Body: { originalId: string, entry: MqEntry }
 export async function PUT(req: NextRequest) {
-  const guard = guardLocalhost(req);
+  const guard = guardDevOnly();
   if (guard) return guard;
 
   let body: { originalId: string; entry: MqEntry };
@@ -173,7 +163,7 @@ export async function PUT(req: NextRequest) {
 // ─── DELETE: hapus MQ entry berdasarkan id ───────────────────────────────
 // Body: { id: string }
 export async function DELETE(req: NextRequest) {
-  const guard = guardLocalhost(req);
+  const guard = guardDevOnly();
   if (guard) return guard;
 
   let body: { id: string };

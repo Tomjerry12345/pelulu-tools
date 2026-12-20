@@ -66,10 +66,6 @@ const XTALL_TYPES = [
 function fileToLabel(f: string) {
   return f.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 }
-function fmtXp(xp: number | ""): string {
-  if (xp === "") return "— (chapter header)";
-  return xp.toLocaleString("id-ID");
-}
 
 // ─── Shared sub-components ────────────────────────────────────────────────
 function StatFields({
@@ -901,7 +897,18 @@ function ItemsPanel() {
     setFormStats([]);
     setFormSources([]);
     setEditOriginalName("");
+    setEditOriginalIndex(-1);
     setMsg(null);
+  }
+
+  // Pilihan edit/hapus terikat ke file yang sedang dibuka: kosongkan saat pindah file,
+  // supaya index lama tidak dipakai di file lain.
+  function clearSelection() {
+    setEditOriginalName("");
+    setEditOriginalIndex(-1);
+    setDeleteTarget("");
+    setDeleteTargetIndex(-1);
+    setConfirmDelete(false);
   }
 
   function startEdit(item: ItemData, index: number) {
@@ -993,6 +1000,7 @@ function ItemsPanel() {
           category,
           file: fileKey,
           originalName: editOriginalName,
+          index: editOriginalIndex,
           item,
         }),
       });
@@ -1034,6 +1042,7 @@ function ItemsPanel() {
       if (!res.ok) throw new Error(json.error);
       setMsg({ type: "ok", text: json.message });
       setDeleteTarget("");
+      setDeleteTargetIndex(-1);
       setConfirmDelete(false);
       loadItems();
     } catch (e: unknown) {
@@ -1061,7 +1070,10 @@ function ItemsPanel() {
             {(["xtall", "equip"] as Category[]).map((c) => (
               <button
                 key={c}
-                onClick={() => setCategory(c)}
+                onClick={() => {
+                  clearSelection();
+                  setCategory(c);
+                }}
                 className={`px-3 py-1.5 rounded text-sm font-medium transition-colors ${category === c ? "bg-[#5ba8d4] text-[#07111e]" : "bg-[#0d1e2e] text-[#7a9ab0] border border-[#1a3a52] hover:border-[#5ba8d4]"}`}
               >
                 {c === "xtall" ? "Crystal" : "Equipment"}
@@ -1075,7 +1087,10 @@ function ItemsPanel() {
           </label>
           <select
             value={fileKey}
-            onChange={(e) => setFileKey(e.target.value)}
+            onChange={(e) => {
+              clearSelection();
+              setFileKey(e.target.value);
+            }}
             className="px-3 py-1.5 rounded bg-[#0d1e2e] border border-[#1a3a52] text-[#c8dde8] text-sm"
           >
             {fileOptions.map((f) => (
@@ -1217,7 +1232,7 @@ function ItemsPanel() {
                     {filteredItems.map((it, i) => (
                       <div
                         key={`${it.name}-${i}`}
-                        onClick={() => startEdit(it, i)}
+                        onClick={() => startEdit(it, items.indexOf(it))}
                         className="flex items-center justify-between px-3 py-2 rounded bg-[#0d1e2e] border border-[#1a3a52] hover:border-[#5ba8d4] cursor-pointer"
                       >
                         <div>
@@ -1351,11 +1366,11 @@ function ItemsPanel() {
                     key={`${it.name}-${i}`}
                     onClick={() => {
                       setDeleteTarget(it.name);
-                      setDeleteTargetIndex(i);
+                      setDeleteTargetIndex(items.indexOf(it));
                       setConfirmDelete(false);
                       setMsg(null);
                     }}
-                    className={`flex items-center justify-between px-3 py-2 rounded border cursor-pointer transition-colors ${deleteTarget === it.name ? "bg-red-900/20 border-red-700/50 text-red-300" : "bg-[#0d1e2e] border-[#1a3a52] text-[#c8dde8] hover:border-red-700/50"}`}
+                    className={`flex items-center justify-between px-3 py-2 rounded border cursor-pointer transition-colors ${deleteTargetIndex === items.indexOf(it) ? "bg-red-900/20 border-red-700/50 text-red-300" : "bg-[#0d1e2e] border-[#1a3a52] text-[#c8dde8] hover:border-red-700/50"}`}
                   >
                     <span className="text-sm">{it.name}</span>
                     {it.type && (
